@@ -1,0 +1,33 @@
+
+#lobby{position:absolute;inset:0;isolation:isolate;background-size:cover;background-position:center;z-index:21;pointer-events:auto}
+#lobby[hidden]{display:none}
+#lobby .screen:before{pointer-events:none}
+#lobby .screen{background:radial-gradient(ellipse,#204b38,#0b241d 64%,#061410);animation:warmup .82s var(--ease) both;transform-origin:center}
+@keyframes warmup{0%{scale:.01 .003;opacity:.02;filter:brightness(6)}15%{scale:.86 .015;opacity:1;filter:brightness(4)}43%{scale:1 .85}100%{scale:1;filter:none}}
+.foyercontrols{text-align:center;position:relative;width:95%;z-index:3}
+.foyercontrols .stationline{font:600 1.12cqw var(--ui);letter-spacing:.33em;color:#ffdc96}
+.foyercontrols .logotype{font-size:8.22cqw;margin-top:1.17cqw;margin-left:-.81cqw;line-height:1;text-shadow:0 -.055cqw #ffffad,0 .05cqw #c39549,0 .12cqw #81571e,0 .21cqw #6f420f,0 .31cqw #57320c,0 .35cqw .6cqw #090403}
+#lobby .welcome{font-size:2.16cqw;margin:1.2cqw auto 2.18cqw;color:#fff1d0;letter-spacing:-.04em}
+#lobby .welcome i{color:#ffdda9}
+#lobby button{appearance:none;cursor:pointer;color:#ffecca;background:none;border:none;padding:0;font:500 1.47cqw var(--ui);text-shadow:0 .075cqw .15cqw #000}
+#lobby button:hover{color:#ffcf7b}
+#lobby button:focus-visible{outline:.12cqw solid #ffde8e;outline-offset:.31cqw}
+#lobby button.launch{font:bold 1.6cqw var(--ui);padding:.91cqw 1.72cqw 1cqw;background:linear-gradient(#c03429,#831d16);border-radius:.72cqw;color:#fffce2;border:.12cqw solid #f6c881;box-shadow:inset 0 .06cqw #edc781,0 .18cqw #54230f,0 .24cqw .58cqw #030d0988;transition:filter .23s,scale .23s}
+#lobby button.launch:hover{filter:brightness(1.16);scale:1.025}
+#lobby .launch span{font-weight:500;color:#ffe8ba;padding-left:1.22cqw;margin-left:.82cqw;border-left:.08cqw solid #ffedb977}
+#lobby button:active{scale:.96}
+#lobby .preset{display:flex;justify-content:center;gap:2.2cqw;margin-top:1.92cqw}
+#lobby .preset button{font-size:1.26cqw;font-weight:400;display:flex;align-items:center;gap:.45cqw}
+#lobby .preset b{border:.08cqw solid #fce4ae8c;border-radius:.27cqw;font:600 1.04cqw/1.4 var(--ui);min-width:1.48cqw}
+.lobbyglow{position:absolute;inset:0;background:radial-gradient(circle at 12% 23%,#ffca744a,transparent 5%),radial-gradient(circle at 5% 55%,#ffda7329,transparent 9%),radial-gradient(circle at 79.24% 69.1%,#e8ac5521,transparent 6%);animation:lighttv 3s infinite alternate;mix-blend-mode:screen;pointer-events:none}
+@keyframes lighttv{0%,40%{opacity:.15}80%,100%{opacity:1}}
+.winterlock{position:absolute;right:0;top:0;width:13.9%;height:52%;pointer-events:none;overflow:hidden;mask-image:linear-gradient(to bottom,#000 67%,transparent)}
+.winterlock:after,.winterlock:before{content:"";position:absolute;inset:-100% -60% 0 0;background-image:radial-gradient(circle at 7% 10%,#fff9 .08cqw,transparent .19cqw),radial-gradient(circle at 37% 78%,#fff6 .07cqw,transparent .14cqw),radial-gradient(circle at 74% 53%,#fffd .1cqw,transparent .15cqw);background-size:6cqw 7cqw;animation:outside 7s infinite linear}
+.winterlock:after{animation-duration:11s;animation-delay:-6s;opacity:.68;scale:1.3}
+@keyframes outside{from{translate:0 0}to{translate:-6cqw 21cqw}}
+#stage .carshow[data-car-state=done] .cs-device{animation:weightless 6.8s ease-in-out infinite alternate}
+#stage .carshow[data-car-state=done] .cs-glass{animation:glimpse 7.2s 2s infinite both}
+@keyframes weightless{to{translate:0 -.9cqw;rotate:1.6deg}}
+@keyframes glimpse{0%,63%{left:-97%}97%,100%{left:125%}}
+@media(prefers-reduced-motion:reduce){#lobby *,#lobby .screen{animation:none!important}}
+

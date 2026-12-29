@@ -1,0 +1,98 @@
+/* Artboard coordinates use a 1600 × 900 stage. */
+.voyage[data-trip] {
+  --vt-ink:#fff1db;--vt-gold:#f3ca87;--vt-ui:"Segoe UI",Arial,sans-serif;
+  --vt-out:cubic-bezier(.19,.8,.23,1);--vt-pan:cubic-bezier(.44,.02,.14,1);
+  --vt-photo:1.14s var(--vt-pan);--vt-step:.57s var(--vt-out);
+  position:absolute;inset:0;width:100%;height:100%;overflow:hidden;isolation:isolate;
+  color:var(--vt-ink);background:#0b2019;pointer-events:none;container-type:inline-size;
+}
+.voyage .vt-landscape,.voyage .vt-dusk,.voyage .vt-haze,.voyage .vt-light,.voyage .vt-negatives,.voyage .vt-flight {position:absolute;inset:0;width:100%;height:100%}
+.voyage .vt-landscape {background-size:cover;background-position:center;transform:scale(1.016);transition:transform 2.2s var(--vt-out)}
+.voyage .vt-dusk{background:linear-gradient(90deg,rgba(7,23,17,.35) 0%,rgba(5,18,13,.33) 48%,transparent 90%),linear-gradient(0deg,#050a08bc,transparent 40%,transparent 75%,#090d0782);box-shadow:inset 0 0 7cqw #0005}
+.voyage .vt-haze {background:radial-gradient(ellipse at 91% 24%,rgba(255,190,96,.16),transparent 48%);mix-blend-mode:screen;animation:vt-warmth 5s ease-in-out alternate infinite}
+.voyage[data-travel-phase="1"] .vt-landscape{transform:scale(1.052) translateX(-.95%)}
+.voyage[data-travel-phase="2"] .vt-landscape{transform:scale(1.01)}
+.voyage .vt-message{position:absolute;left:6.25%;top:19.6%;width:35.5%;height:59%;text-shadow:0 .23cqw 1.15cqw #050c0c88}
+.voyage .vt-kicker{width:100%;font:600 1.39cqw/1.3 var(--vt-ui);color:var(--vt-gold);letter-spacing:.19em;text-transform:uppercase}
+.voyage .vt-kicker span{color:#deb579a8;margin:0 .38em}
+.voyage .vt-question,.voyage .vt-answer{position:absolute;top:15.8%;left:0;transition:opacity .36s ease,transform var(--vt-step);width:100%;transform-origin:4% 40%}
+.voyage .vt-head,.voyage .vt-location{font:400 7.6cqw/.94 Georgia,"Times New Roman",serif;letter-spacing:-.054em}
+.voyage .vt-head em,.voyage .vt-location{font-family:Georgia,"Times New Roman",serif;font-style:italic;color:var(--vt-gold)}
+.voyage .vt-verse,.voyage .vt-note{position:relative;width:93%;margin-top:2.55cqw;font:400 2.05cqw/1.34 var(--vt-ui);letter-spacing:-.021em;text-wrap:balance}
+.voyage .vt-help,.voyage .vt-clue{position:absolute;inset:0 0 auto;transition:transform .57s var(--vt-out),opacity .31s ease}
+.voyage .vt-help{opacity:0;transform:translateY(1.6cqw)}
+.voyage[data-travel-phase="1"] .vt-clue{transform:translateY(-1.3cqw);opacity:0}
+.voyage[data-travel-phase="1"] .vt-help{transform:none;opacity:1;transition-delay:.24s}
+.voyage .vt-answer{opacity:0;transform:translateY(2cqw) rotateX(-14deg);top:26%}
+.voyage .vt-location{font-size:6.75cqw;line-height:1.06;white-space:nowrap}
+.voyage[data-trip="2"] .vt-location{font-size:5.75cqw}
+.voyage[data-travel-phase="2"] .vt-question{opacity:0;transform:translateY(-1.75cqw) rotateX(14deg)}
+.voyage[data-travel-phase="2"] .vt-answer{transform:none;opacity:1;transition:transform .9s .47s var(--vt-out),opacity .55s .48s ease}
+.voyage[data-travel-phase="2"] .vt-note{animation:vt-caption .93s .79s var(--vt-out) both}
+.voyage .vt-flight{color:var(--vt-gold);overflow:visible}
+.voyage .vt-plane{filter:drop-shadow(0 3px 2px #050c0ccb) drop-shadow(0 0 10px #ffc77366)}
+.voyage .vt-negatives{perspective:126cqw;perspective-origin:66% 50%;transform-style:flat}
+.voyage .vt-sleeve{position:absolute;left:47.6%;top:15%;width:38.5cqw;height:40.25cqw;transform:rotate(-7.2deg);padding:.57cqw;
+  background:repeating-linear-gradient(126deg,#92271e 0 .8cqw,#f9ecda .83cqw 1.5cqw,#34616a 1.53cqw 2.33cqw,#f9ecda 2.35cqw 3cqw);
+  box-shadow:0 1.65cqw 2.5cqw #0009,0 .2cqw .4cqw #0006;transition:transform var(--vt-photo),opacity .48s ease}
+.voyage .vt-sleeve:before{content:"";display:block;width:100%;height:100%;background:linear-gradient(43deg,#decbad 48%,#ceba9f 49%,#ebd9bf 50%)}
+.voyage[data-travel-phase="1"] .vt-sleeve{transform:rotate(-10deg) translate(-.65cqw,.2cqw)}
+.voyage[data-travel-phase="2"] .vt-sleeve{opacity:0;transform:translate(-4cqw,1cqw) rotateY(-37deg) rotateZ(-19deg) scale(.63)}
+.voyage .vt-card{
+  position:absolute;left:0;top:0;width:var(--vt-w);height:var(--vt-h);
+  transform:translate3d(var(--vt-cen),var(--vt-row),0) translate(-50%,-50%) rotateZ(var(--vt-angle));
+  transition:transform var(--vt-photo),width var(--vt-photo),height var(--vt-photo);
+}
+.voyage .vt-card-0{z-index:4}
+.voyage .vt-card-1{z-index:2}
+.voyage .vt-card-2{z-index:3}
+.voyage .vt-paper{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding-top:.75cqw;overflow:hidden;
+  background:linear-gradient(139deg,#e4d2bc,#fff5e3 18%,#fff9ee 70%,#e9ddc5 98%,#f7e6cb);
+  border-radius:.08cqw;box-shadow:0 .085cqw .075cqw #bda688,0 .2cqw .2cqw #190d0860,0 .53cqw 1.1cqw #11080680,0 2.1cqw 3.7cqw #140a0588;
+  transform:translateZ(0);backface-visibility:hidden;transform-origin:55% 65%;
+}
+.voyage .vt-negative{position:relative;isolation:isolate;overflow:hidden;height:var(--vt-photo-h);width:var(--vt-photo-w);flex:none;background:#dec99d;
+  transition:width var(--vt-photo),height var(--vt-photo)}
+.voyage .vt-negative:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 .06cqw #28180e43,inset 0 0 2cqw #2417090d;background:linear-gradient(128deg,#ffe4b117 5%,transparent 54%,#ffd1750c)}
+.voyage .vt-negative img{position:absolute;left:0;top:0;width:100%;height:auto;display:block;max-width:none;transform-origin:top left;
+  transform:translate3d(var(--vt-tx),var(--vt-ty),0) scale(var(--vt-zoom));transition:transform var(--vt-photo);backface-visibility:hidden}
+.voyage .vt-caption {position:relative;display:grid;place-items:center;flex:1;width:100%;overflow:hidden;text-align:center;white-space:nowrap;font:italic var(--vt-font)/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.022em;color:#3b342c;transition:font-size var(--vt-photo)}
+.voyage .vt-paper:after{content:"";position:absolute;inset:-35% -85%;transform:translateX(-42%) rotate(-26deg);pointer-events:none;
+  background:linear-gradient(90deg,transparent 38%,#fffaf00a 43%,#fff8eb52 48%,#fffaf044 51%,transparent 57%);opacity:0;mix-blend-mode:screen}
+.voyage .vt-ticket{position:absolute;top:0;left:0;width:14.2cqw;height:11.5cqw;filter:drop-shadow(0 .42cqw .59cqw #160d0990);opacity:0;visibility:hidden}
+.voyage .vt-ticket-stock{width:100%;height:100%;position:absolute;inset:0;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,.6% 76%,0 72%,.45% 45%,0 32%);
+  background:linear-gradient(128deg,#e2c89c,#fff0cd 52%,#e5c99c);border:.08cqw solid #eed5ad;box-shadow:inset 0 0 .55cqw #b3834380}
+.voyage .vt-ticket-stock:before{content:"";position:absolute;inset:.38cqw;border:.07cqw solid #9f774f65}
+.voyage .vt-ticket-in{position:absolute;inset:0}
+.voyage .vt-seal{color:#a52627;position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:multiply;transform:rotate(-4deg)}
+.voyage[data-travel-phase="2"] .vt-ticket{opacity:1;visibility:visible}
+.voyage .vt-light{background:linear-gradient(140deg,#ffdda54a,transparent 28%,#fff8c812);mix-blend-mode:screen;opacity:0}
+@media (prefers-reduced-motion:no-preference) {
+  .voyage[data-travel-phase="0"] .vt-kicker,.voyage[data-travel-phase="0"] .vt-question{animation:vt-caption .87s var(--vt-out) both}
+  .voyage[data-travel-phase="0"] .vt-question{animation-delay:.1s}
+  .voyage[data-travel-phase="0"] .vt-negatives{animation:vt-opening 1.01s var(--vt-out) both}
+  .voyage[data-travel-phase="0"] .vt-card-0 .vt-paper:after{animation:vt-sheen 1.21s .19s ease-out both}
+  .voyage[data-travel-phase="1"] .vt-card-0 .vt-paper{animation:vt-focus 1.23s ease-in-out both}
+  .voyage[data-travel-phase="1"] .vt-card-0 .vt-paper:after{animation:vt-shimmer 1.04s .02s ease-out both}
+  .voyage[data-travel-phase="2"] .vt-card-0 .vt-paper{animation:vt-release 1.37s ease-in-out both}
+  .voyage[data-travel-phase="2"] .vt-card-1 .vt-paper{animation:vt-lift 1.32s ease-in-out both}
+  .voyage[data-travel-phase="2"] .vt-card-2 .vt-paper{animation:vt-lift 1.43s .095s ease-in-out both}
+  .voyage[data-travel-phase="2"] .vt-caption{animation:vt-caption .62s .87s ease-out both}
+  .voyage[data-travel-phase="2"] .vt-paper:after{animation:vt-sheen 1.4s .21s ease-out both}
+  .voyage[data-travel-phase="2"] .vt-ticket-stock{animation:vt-ticket .6s .77s var(--vt-out) both}
+  .voyage[data-travel-phase="2"] .vt-ticket-in{animation:vt-impact .52s 1.2s ease-out both}
+  .voyage[data-travel-phase="2"] .vt-light{animation:vt-light 1.1s .39s ease-out both}
+}
+.voyage.vt-instant *{animation:none!important;transition:none!important}
+@keyframes vt-caption{from{transform:translateY(1.36cqw);opacity:0}to{transform:none;opacity:1}}
+@keyframes vt-opening{0%{opacity:0;transform:perspective(100cqw) translate3d(12cqw,20cqw,15cqw) rotateX(25deg) rotateZ(13deg)}70%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes vt-focus{0%,100%{transform:none}37%{transform:perspective(120cqw) translateZ(5cqw) rotateY(-5deg) rotateX(3deg)}74%{transform:perspective(120cqw) translateZ(1.05cqw) rotateY(2deg)}}
+@keyframes vt-release{0%,100%{transform:none}23%{transform:perspective(110cqw) translate3d(.15cqw,-.6cqw,4cqw) rotateY(8deg) rotateX(4deg)}67%{transform:perspective(110cqw) translateZ(2cqw) rotateX(-2deg) rotateY(-4deg)}}
+@keyframes vt-lift{0%,100%{transform:none}30%{transform:perspective(90cqw) translate3d(0,-.7cqw,1.2cqw) rotateY(-10deg)}80%{transform:perspective(90cqw) rotateY(3deg)}}
+@keyframes vt-sheen{0%{transform:translateX(-42%) rotate(-26deg);opacity:0}35%{opacity:1}100%{transform:translateX(41%) rotate(-26deg);opacity:0}}
+@keyframes vt-shimmer{0%{transform:translateX(44%) rotate(22deg);opacity:0}46%{opacity:.94}100%{transform:translateX(-43%) rotate(22deg);opacity:0}}
+@keyframes vt-ticket{from{opacity:0;transform:translate(7cqw,4cqw) rotate(18deg) scale(.65)}to{opacity:1;transform:none}}
+@keyframes vt-impact{0%{opacity:0;transform:scale(1.7) rotate(-6deg);filter:blur(.55cqw)}36%{opacity:0;transform:scale(1.09);filter:blur(.14cqw)}40%{opacity:1;transform:scale(.97)}58%{transform:scale(1.025)}100%{opacity:1;transform:none;filter:none}}
+@keyframes vt-warmth{0%{opacity:.46}100%{opacity:.9}}
+@keyframes vt-light{0%,100%{opacity:0}13%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.voyage[data-trip] *,.voyage[data-trip] *:after,.voyage[data-trip] *:before{animation:none!important;transition:none!important}}

@@ -1,0 +1,98 @@
+/* The stills live in the same 16:9 coordinate space as the optical effects. */
+.carshow {
+  position:absolute; inset:0; overflow:hidden; isolation:isolate;
+  background:#060202; color:#fff2d5; font:400 2cqw/1.2 Georgia,"Times New Roman",serif;
+  text-align:left; pointer-events:none; user-select:none;
+}
+.carshow *, .carshow *::before, .carshow *::after {box-sizing:border-box; transition:none; animation:none}
+.carshow .cs-plane {display:block; position:absolute; inset:0; width:100%; height:100%}
+.carshow img.cs-plane {object-fit:fill; max-width:none; max-height:none; margin:0; padding:0; border:0; border-radius:0}
+.carshow .cs-car {transform-origin:50% 49%; isolation:isolate; overflow:hidden}
+.carshow .cs-scan {
+  mix-blend-mode:screen; filter:brightness(1.55) saturate(.85);
+  mask:linear-gradient(102deg,transparent 38%,#0003 44%,#000 50%,#0003 59%,transparent 64%) 100% 50% / 310% 100% no-repeat;
+  -webkit-mask:linear-gradient(102deg,transparent 38%,#0003 44%,#000 50%,#0003 59%,transparent 64%) 100% 50% / 310% 100% no-repeat;
+}
+.carshow .cs-falloff {
+  background:radial-gradient(ellipse 70% 57% at 50% 54%,transparent 49%,#0900025c 83%,#050103ad 100%);
+}
+.carshow .cs-lamp, .carshow .cs-halo, .carshow .cs-streak, .carshow .cs-spark {
+  position:absolute; mix-blend-mode:screen; pointer-events:none;
+}
+.carshow .cs-lamp {
+  width:22%; height:39.111%; opacity:0;
+  background:radial-gradient(ellipse closest-side,#fff 0%,#fffdea 2%,#ffe0a8b8 5%,#ffad5180 11%,#ff95321f 30%,transparent 85%);
+}
+.carshow .cs-lamp::before,.carshow .cs-lamp::after,.carshow .cs-spark::before,.carshow .cs-spark::after {
+  content:"";position:absolute;inset:0 -80%;background:radial-gradient(ellipse 50% 1.25%,#fffde0 0%,#ffddaecd 14%,#ffae6880 38%,transparent 100%);
+}
+.carshow .cs-lamp::after {transform:rotate(-2deg) scale(.77,4); opacity:.29}
+.carshow .cs-tail {
+  background:radial-gradient(ellipse closest-side,#fffbd9,#ff522de3 3%,#ff200966 14%,#ff260820 39%,transparent 80%);
+}
+.carshow .cs-tail::before, .carshow .cs-tail::after {filter:hue-rotate(-24deg) saturate(3);opacity:.66}
+.carshow .cs-spark {
+  width:8cqw; height:8cqw; opacity:0;
+  background:radial-gradient(ellipse closest-side,#fffff7 1%,#fff9cb 5%,#ffc87090 16%,transparent 76%);
+}
+.carshow .cs-spark::before {transform:rotate(-12deg)}
+.carshow .cs-spark::after {transform:rotate(78deg) scale(.56,1)}
+.carshow .cs-intro {
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  text-align:center;text-shadow:0 .3cqw 2.8cqw #140000;
+}
+.carshow .cs-overline {
+  color:#f4ce8e; text-transform:uppercase; letter-spacing:.3em;
+  font:600 1.28cqw/1.35 "Segoe UI",Arial,sans-serif;
+}
+.carshow .cs-intro .cs-overline {margin-bottom:1.6cqw}
+.carshow .cs-name {
+  font:italic 400 8.4cqw/1.09 Georgia,"Times New Roman",serif; letter-spacing:-.05em;
+  color:#ffe4af;
+}
+.carshow .cs-stage {isolation:isolate}
+.carshow .cs-stage-light {
+  background:linear-gradient(90deg,#120205d9 0%,#18040790 33%,transparent 65%),
+    radial-gradient(ellipse at 70% 46%,transparent 12%,#1c040545 82%,#10010390);
+}
+.carshow .cs-halo {
+  inset:0;
+  background:radial-gradient(ellipse 28% 50% at 70% 48%,#ffd88cde 0%,#fdb15266 40%,#ed6b391c 70%,transparent),
+    radial-gradient(ellipse 20% 4% at 70% 84%,#ffd18288,transparent);
+}
+.carshow .cs-floor {
+  position:absolute; left:49%; top:80%; width:42%;height:9%;
+  background:radial-gradient(ellipse closest-side,#080002ed,#12010285 55%,transparent);
+}
+.carshow .cs-device {
+  position:absolute; left:55.7%; top:17.5%; width:28.6cqw; height:34.78cqw;
+  overflow:hidden; border-radius:10.6% / 8.7%;
+  box-shadow:0 .08cqw .12cqw #ffdbb763,0 1.3cqw 3.6cqw #210209ba,0 0 3cqw #fead643b;
+  background:#20030a;
+}
+/* Crop the black surround of the supplied 900px square product photograph. */
+.carshow .cs-device img {
+  position:absolute; display:block; left:-43.36%; top:-31.20%; width:186.72%; height:153.32%;
+  max-width:none;max-height:none; padding:0; margin:0; border:0; border-radius:0; object-fit:fill;
+}
+.carshow .cs-glass {
+  position:absolute; top:0; left:-95%; width:80%; height:100%; mix-blend-mode:screen;
+  background:linear-gradient(90deg,transparent,#fff1d50b 28%,#fffcea2e 54%,#fff8dc44 58%,#fff7d327 60%,transparent);
+  transform:skew(-23deg);
+}
+.carshow .cs-wishes {position:absolute;left:8.1%; top:49%; width:45%;transform:translateY(-50%);text-shadow:0 .2cqw 1.4cqw #1a0008b5}
+.carshow .cs-title {
+  font:400 9.2cqw/1.15 Georgia,"Times New Roman",serif;
+  letter-spacing:-.055em;color:#ffdda2;margin:.86cqw 0 1.6cqw -0.4cqw;
+}
+.carshow .cs-note {font:italic 400 3.32cqw/1.14 Georgia,"Times New Roman",serif;letter-spacing:-.028em;color:#fff0d6}
+.carshow .cs-streak {
+  inset:0; opacity:0; background:
+    radial-gradient(ellipse 78% 1% at 50% 50%,#fffdf2 0%,#fff9d6 11%,#ffca79af 42%,transparent 74%),
+    radial-gradient(ellipse 44% 5% at 50% 50%,#ffecdbaa,#ff9b4e55 36%,transparent);
+}
+.carshow .cs-wash {
+  background:radial-gradient(ellipse 64% 72% at 50% 50%,#fffbed,#ffeec7 16%,#ffc774 40%,#da723d77 70%,transparent);
+  mix-blend-mode:screen;
+}
+.carshow .cs-dust {mix-blend-mode:screen; pointer-events:none}

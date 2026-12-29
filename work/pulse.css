@@ -1,0 +1,55 @@
+.pulse .back{filter:saturate(.98) brightness(.89)}
+.pulse-host{
+  position:absolute;inset:0;overflow:hidden;isolation:isolate;pointer-events:none;
+  color:#fff5d7;text-align:center;white-space:nowrap;
+  background:linear-gradient(0deg,#0e050320 0%,transparent 34%),radial-gradient(ellipse 52% 74% at 50% 55%,#38140688,#17050420 62%,transparent 85%);
+}
+.pulse-host canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pulse-host .zp-top,.pulse-host .zp-command,.pulse-host .zp-foot{
+  width:100%;position:absolute;left:0;line-height:1;text-shadow:0 .15cqw .85cqw #150701;
+}
+.pulse-host .zp-top{top:4.5%}
+.pulse-host .zp-round{
+  display:flex;align-items:center;justify-content:center;gap:1.4cqw;
+  font:700 1.35cqw/1.25 var(--ui,"Segoe UI",Arial,sans-serif);
+  color:#ffd58e;letter-spacing:.22em;text-transform:uppercase;
+}
+.pulse-host .zp-round:before,.pulse-host .zp-round:after{
+  content:"";width:7.5cqw;height:.15cqw;min-height:1px;
+  background:linear-gradient(90deg,transparent,#f2bd67);
+}
+.pulse-host .zp-round:after{transform:scaleX(-1)}
+.pulse-host .zp-title{
+  margin-top:.72cqw;
+  font:italic 5.72cqw/1.04 Georgia,"Times New Roman",serif;
+  letter-spacing:-.047em;
+  color:#fff4d6;text-shadow:0 .1cqw #b88046,0 .21cqw #542404,0 .35cqw 1.1cqw #130402;
+}
+.pulse-host .zp-command{
+  top:46.6%;transform:translateY(-50%);display:flex;align-items:center;
+  flex-direction:column;justify-content:center;
+}
+.pulse-host .zp-hit{
+  position:relative;display:block;
+  font:900 7.05cqw/.98 "Arial Black","Segoe UI Black","Segoe UI",Arial,sans-serif;
+  letter-spacing:-.03em;padding-right:.04em;transform-origin:50% 57%;
+  color:#fff2ae;text-shadow:0 .08cqw #fffbd0,0 .18cqw #d58932,0 .33cqw #904512,0 .52cqw #602606,0 .68cqw .55cqw #140301;
+}
+.pulse-host .zp-hit:after{
+  content:attr(data-word);position:absolute;inset:0;
+  background:linear-gradient(#fffadd 20%,#ffd775 51%,#ffbd59 58%,#fff2b5 86%);
+  color:transparent;background-clip:text;-webkit-background-clip:text;text-shadow:none;
+}
+.pulse-host .zp-hit[data-face="1"]:after{background-image:linear-gradient(#fff7e1 14%,#ffccaf 52%,#ff895e 54%,#ffe2b0 87%)}
+.pulse-host .zp-hit[data-face="2"]:after{background-image:linear-gradient(#effff6 14%,#b6ffe3 52%,#58dcad 54%,#c6ffda 87%)}
+.pulse-host .zp-hit[data-face="2"]{text-shadow:0 .08cqw #effff0,0 .18cqw #419a74,0 .33cqw #176b57,0 .52cqw #063a37,0 .68cqw .55cqw #090f09}
+.pulse-host .zp-hit[data-face="1"]{text-shadow:0 .08cqw #fff7df,0 .18cqw #db6031,0 .33cqw #8e2419,0 .52cqw #6b1009,0 .68cqw .55cqw #190404}
+.pulse-host .zp-caption{
+  font:600 2.04cqw/1.15 var(--ui,"Segoe UI",Arial,sans-serif);
+  margin-top:1.36cqw;letter-spacing:-.022em;color:#fff3dc;
+}
+.pulse-host .zp-caption:empty,.pulse-host .zp-hit:empty{display:none}
+.pulse-host .zp-foot{
+  top:81%;font:italic 3.32cqw/1.22 Georgia,"Times New Roman",serif;
+  letter-spacing:-.024em;color:#ffe5b6;
+}

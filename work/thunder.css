@@ -1,0 +1,37 @@
+/* The same transparent plate sits behind the host's title and, after the
+   cut, behind the product and winner's name. It never receives input. */
+.carshow .zt-optics{
+  position:absolute;inset:0;display:block;width:100%;height:100%;
+  pointer-events:none;mix-blend-mode:screen;user-select:none;
+}
+.carshow .cs-stage .zt-optics{
+  mask-image:radial-gradient(ellipse 32% 33% at 26% 49%,#0003 0%,#0005 53%,#000 96%);
+}
+/* Give the flash space to fade to zero while the original reveal is still
+   scaling up. A gradient wider than its own plane would show a hard box. */
+.carshow.zt-lit .cs-wash{
+  inset:-25%;width:150%;height:150%;
+  background:radial-gradient(ellipse 42.667% 48% at 50% 50%,#fffbed,#ffeec7 16%,#ffc774 40%,#da723d77 70%,transparent);
+}
+.carshow.zt-lit .cs-streak{
+  left:-10%;right:-10%;
+  background:radial-gradient(ellipse 65% 1% at 50% 50%,#fffdf2 0%,#fff9d6 11%,#ffca79af 42%,transparent 74%),
+    radial-gradient(ellipse 36.67% 5% at 50% 50%,#ffecdbaa,#ff9b4e55 36%,transparent);
+}
+.carshow.zt-lit .cs-name,.carshow.zt-lit .cs-title{
+  color:#ffe5b4;text-shadow:0 .18cqw .8cqw #260400a8,0 0 2cqw #280400;
+}
+@supports (background-clip:text){
+  .carshow.zt-lit .cs-name,.carshow.zt-lit .cs-title{
+    background-image:linear-gradient(170deg,#fff9db 15%,#ffe9b5 38%,#f7cd89 62%,#fff2c8 88%);
+    background-clip:text;-webkit-background-clip:text;color:transparent;
+    text-shadow:none;filter:drop-shadow(0 .22cqw .65cqw #240400);
+  }
+}
+.carshow.zt-lit .cs-place,.carshow.zt-lit .cs-note{
+  text-shadow:0 .1cqw .5cqw #100101,0 0 1.2cqw #210300;
+}
+.carshow.zt-lit .cs-device{
+  box-shadow:0 .08cqw .12cqw #ffdbb785,0 1.3cqw 3.6cqw #210209cf,
+    0 0 .86cqw #ffc17c58,0 0 3.4cqw #fead6455;
+}

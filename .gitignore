@@ -1,0 +1,16 @@
+node_modules/
+work/ready.html
+work/cat.html
+work/air.html
+work/START.html
+work/Zerde_Dias.*
+work/*.onnx*
+work/speech-env/
+work/speak-cache/
+work/__pycache__/
+work/*.dat
+work/play-*.json
+work/*.log
+.DS_Store
+Thumbs.db
+

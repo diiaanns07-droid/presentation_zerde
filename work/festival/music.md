@@ -1,0 +1,20 @@
+# Музыка для новогоднего эфира
+
+Четыре оригинальных инструментальных трека созданы в Sound. Для повторной сборки дорожки holiday.mp3 из WAV запустите `node work/festival/master.cjs` с установленным FFmpeg. Громкость выровнена в два прохода до −15,5 LUFS, пиковый уровень ограничен на этапе подготовки. Сцены управляют музыкой через special.js, голос ведущего автоматически приглушает фон в общем микшере.
+
+## 00:00 · Горят гирлянды
+
+A fresh original, joyfully propulsive instrumental New Year's Eve TV variety-show theme. 122 bpm, 4/4, bright major. A crisp fun syncopated octave synth bass, four on the floor warm disco drums, sparkling sleigh bells, real handclaps and tambourine, glassy 1980s analog synth chords with shimmering chorus, festive staccato string answers and a playful original celesta counterline. A subtle festive feel from the first second, immediate danceable energy. Short four-bar opener with a glockenspiel spark, then a buoyant lightly arranged verse with space in the middle for a presenter, an uplifting expanding bridge with ascending flourishes, a joyous 16-bar dance refrain with real brass stabs, break it back to the bass and jingle groove, a satisfying short bright final ensemble hit. No vocals, speech, crowd, quotes, familiar carols or recognizable existing tunes. Rich polished stereo mix without distortion for an energetic, cozy winter party.
+
+## 01:36 · Снежный свинг
+
+A playful original instrumental holiday party big-band swing underscore, crisp 134 beats per minute. Instantly cheerful, lighthearted, Christmas cabaret comedy atmosphere. Start on a jaunty double bass figure, tasteful swinging drum kit with bright hats and clinking sleigh bells. Warm upright piano comping. Add pizzicato strings, pops of muted trumpet and the occasional quick call and response between bass clarinet and a small brass chorus. At the midpoint of this two minute cue a humorous tiptoe break with brushed snare and plucked low strings, then a danceable sparkly build with xylophone, vibraphone, a quick flourish of real strings and a light finish. Very good live acoustic studio recording, stylish and syncopated, never childish. Voiceover-friendly mids, clean balanced transients, rich stereo. No singing, no samples, no recognizable melodies, quotations, existing jingles or carols, all newly composed.
+
+## 03:48 · Время загадывать
+
+Instrumental winter celebration in a European dance-orchestra pop style. The joy of opening your eyes on New Year's Eve. 116 BPM with effortless four-beat pulse, soft chugging disco rhythm guitar and very clear live pop drums, twinkling sleigh bells and endearing pizzicato cellos join warm synth bass and acoustic baby grand piano. Develop into an expansive original chorus with soaring chamber strings, bright brass accents, jangly tambourine, soft magical harp glissandi. Mid-track an elegant break keeps the tapping beat under glockenspiel drops, back into a warm, rhythmically uplifting coda. Impeccably balanced under spoken dialogue, strong bass and sweet soft high end, a polished original New Year TV celebration. Instrumental only, no voices or sound effects, no known melodies, no quotations, no existing tunes.
+
+## 05:46 · Операция «Мандарин»
+
+Fast playful sparkling instrumental Christmas heist backdrop for a prize guessing TV game, 128 bpm. Start with a toe-tapping secret-agent surf bass riff, sleigh bells, staccato muting of wah guitar, snappy live breakbeat and tiptoeing pizzicato violas. Short cute glockenspiel motif above. At 25 seconds add tasteful disco string runs and warm French horns as the holiday chase starts, build up suspense. At the halfway point, a comical short stop, then straight back into a groove, marimba and plucked bass sound curious. Final twenty seconds a tense yet playful rise into a sparkling pizzicato button. Whimsical winter atmosphere with expensive real orchestral detail. Entirely original, well balanced, clean and wide for a presenter, no dialogue, no sound effects, no recognizable quotations, no existing carols, no voices.
+

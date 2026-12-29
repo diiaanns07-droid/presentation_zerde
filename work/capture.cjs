@@ -162,10 +162,18 @@ async function capture(v){
     if(!base){pendingAudio.push([start,b64]);return}
     if(audioN>=targetA)return;
     const buf=Buffer.from(b64,'base64');
-    if(packet!==-1&&packet!==start)errors.push('Audio discontinuity at '+start+' (expected '+packet+')');
+    // A change of Windows audio device can repeat one 128-frame Web Audio quantum.
+    // Drop only the overlap and retain its sample numbers in the recording report.
+    if(packet!==-1&&packet!==start){
+      const duplicates=packet-start;
+      if(duplicates>0&&duplicates<=256){
+        (notes.repeatedSamples??=[]).push({start,duplicates});
+        log(v,'overlapping audio samples omitted',start,duplicates);
+      }else errors.push('Audio discontinuity at '+start+' (expected '+packet+')');
+    }
     packet=start+buf.length/4;
     if(packet<=firstAudio)return;
-    const offset=Math.max(0,firstAudio-start);
+    const offset=Math.max(0,firstAudio+audioN-start);
     if(start+offset!==firstAudio+audioN){errors.push('Unexpected sample start at '+start);return}
     const size=Math.min(targetA-audioN,buf.length/4-offset);
     writer.audio.write(buf.subarray(offset*4,(offset+size)*4));

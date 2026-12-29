@@ -83,13 +83,13 @@ function fx(t=TVClock.now()){
 function points(){return [0,1].map(n=>scoreLog.filter(x=>x.n===n).length)}
 function totals(){
  const [a,b]=points(),sc=$('section.score')
- sc.querySelector('.teamtitle').textContent=!(a+b)?'Кто громче всех?':a===b?'Ничья!':'Побеждает команда «'+names[+(b>a)]+'»!'
+ sc.querySelector('.teamtitle').textContent=!(a+b)?'Капитаны, назовите счёт':a===b?'Ничья!':'Побеждает команда «'+names[+(b>a)]+'»!'
  sc.querySelector('.centervs').textContent=a+b?(a+' : '+b):'&'
- sc.querySelector('.tag').textContent=a+b?'Аплодисменты обеим командам':'Аплодисменты решают всё'
+ sc.querySelector('.tag').textContent=a+b?'Аплодисменты обеим командам':'Сначала «Мандарины», потом «Оливье»'
 }
 function point(n,quiet=false){
  if(n===-1){if(!scoreLog.length)return;scoreLog.pop()}
- else {scoreLog.push({n,now});if(!quiet){play('ding',.25,false);burst(25)}}
+ else {recentScores=[];scoreLog.push({n,now});if(!quiet){play('ding',.25,false);burst(25)}}
  totals();sync();if(!quiet){const [a,b]=points();say('Мандарины   '+a+'   /   '+b+'   Оливье')}
 }
 function clockStop(){qClock=false;qHalt=0;elNow().querySelectorAll('.clock,.track').forEach(e=>e.hidden=true)}
@@ -171,6 +171,7 @@ function setSteps(p,sel){
  }
  if(s.type==='quiz')el.querySelectorAll('.choice').forEach((b,i)=>b.classList.toggle('lose',!!p&&sel===i&&i!==s.right))
  if(s.type==='pose'&&p){
+ ZBooth.expose()
  for(let j=0;j<=10;j++)enqueue(()=>{const t=elq('.shutter');t.textContent=j===10?'Снято!':String(10-j);t.animate([{opacity:0,scale:1.3},{opacity:1,scale:1}],{duration:335,easing:'ease-out'});if(j<10){Foley('time')}else{Foley('shutter');elq('.cameraflash').animate([{opacity:.93},{opacity:0}],{duration:690});burst(79)}},j)
  }
  if(s.type==='ending'&&p){Foley('shutter');play('aurora',.28,true,10)}
@@ -186,6 +187,9 @@ function haltScene(){
  if(type()==='car')ZThunder.stop()
  if(type()==='forkgame')ZFork.stop()
  if(type()==='pulse')ZPulse.stop()
+ if(type()==='teams'||type()==='score')ZDuet.stop()
+ if(type()==='mask')ZTheatre.stop()
+ if(type()==='pose')ZBooth.stop()
  for(const id of jobs)TVClock.stop(id)
  jobs=[];clockStop();seq++
  for(const v of elNow().querySelectorAll('video'))v.pause()
@@ -212,7 +216,7 @@ function go(i,elapsed=0,silentCut=false){
  const s=info(),el=elNow(),t=type()
  markTime=TVClock.now()-Math.max(0,elapsed)*1000
  let hardCut=!again&&prior.block!==s.block&&!silentCut&&s.part>1&&!['duel','car','ending','outro','album','hold'].includes(t)
- if(hardCut){if(!reduced)window.ZStreamers?.start(stage);tune.classList.remove('fire');void tune.offsetWidth;tune.classList.add('fire');Foley('tv')}
+ if(hardCut){if(!reduced&&['teams','mask','shuffle','travel','score','portrait','pose'].includes(t))window.ZStreamers?.start(stage);tune.classList.remove('fire');void tune.offsetWidth;tune.classList.add('fire');Foley('tv')}
  el.dataset.phase='0'
  el.classList.remove('known','hinted','helping','found')
  el.setAttribute('aria-hidden','false')
@@ -237,7 +241,8 @@ function go(i,elapsed=0,silentCut=false){
  case 'metrics':play('aurora',.12,true,21);break
  case 'almaty':{const v=elq('video');v.currentTime=0;v.muted=true;v.play().catch(()=>{});play('open',.21);break}
  case 'menu':Foley('paper');break
- case 'teams':play('duel',.4);break
+ case 'teams':play('duel',.4);ZDuet.start(el,s,pos);break
+ case 'mask':ZTheatre.start(el,s,pos,()=>phase);break
  case 'duel':Duel.reset(duel);Duel.play(duel);play('duel',.5);break
  case 'car':CarShow.reset(auto);ZThunder.start(auto,pos,()=>phase);break
  case 'forkgame':ZFork.start(elq('.decision'),s.k,pos);timed(()=>{Foley('shutter');play('ding',.44,false)},13);if(s.k!==1)timed(()=>Foley('tv'),15.5);break
@@ -245,7 +250,8 @@ function go(i,elapsed=0,silentCut=false){
  case 'race':ZRace.start(elq('.reaction'),raceChange);break
  case 'shuffle':ZShuffle.start(elq('.giftboxes'),s.k,shuffleChange);break
  case 'travel':if(!continuing)play('aurora',.16,true,12);break
- case 'score':totals();play('sparkle',.43);burst(142);break
+ case 'score':totals();play('sparkle',.43);burst(58);ZDuet.start(el,s,pos);break
+ case 'pose':ZBooth.start(el,pos);break
  case 'portrait':Foley('shutter');break
  case 'album':play('aurora',.43);ZMosaic.start(elq('.mosaic'));break
  case 'thanks':play('aurora',.21,true,21);break
@@ -271,13 +277,14 @@ function driveCar(){phase=1;play('car',.58);CarShow.play(auto);sync()}
 function start(manual=false){
  if(started)return
  foyer.hidden=true
- audioStart();started=true;screenAwake();document.body.classList.add('idle');autoRun=!manual;withBonus=manual;markTime=wallStart=TVClock.now()
+ if(!now)readyGlobe()
+ audioStart();started=true;screenAwake();document.body.classList.add('idle','tvstarted');autoRun=variant!=='host'||!manual;withBonus=!autoRun;markTime=wallStart=TVClock.now()
  if(!now)for(const a of pages[0].getAnimations({subtree:true}))if(a instanceof CSSAnimation)a.currentTime=0
  sync();NightSound.enter();window.ZFestival?.enter?.()
 }
 function home(){
  if(paused)pause(false)
- started=false;allowSleep();autoRun=true;withBonus=false;scoreLog=[];totals();go(0,0,true);foyer.hidden=document.fullscreenElement!=null;document.body.classList.remove('idle')
+ started=false;allowSleep();autoRun=true;withBonus=false;scoreLog=[];totals();go(0,0,true);foyer.hidden=document.fullscreenElement!=null;document.body.classList.remove('idle','tvstarted');readyGlobe()
 }
 function indexStep(delta,byGroup=false){
  let i=now+delta
@@ -291,7 +298,9 @@ function skip(byGroup=false,delta=1){
  if(i!==now)go(i)
  else if(delta>0)burst(120)
 }
-function manual(){if(!started){start(true);return}
+function manual(){
+ if(variant!=='host'){say('Пауза и продолжение — пробел');return}
+ if(!started){start(true);return}
  if(paused)pause(false)
  autoRun=false;withBonus=true;sync()
 }
@@ -367,7 +376,7 @@ function select(opt){
 function handlePoint(n){if(type()==='race'&&raceState!=='done'){ZRace.hit(n);return}point(n)}
 function keys(e){
  if(e.ctrlKey||e.metaKey||e.altKey||e.repeat||/SELECT|INPUT|TEXTAREA/.test(e.target?.tagName||''))return
- const map={ArrowRight:()=>next(),ArrowDown:()=>next(),PageDown:()=>next(),Enter:()=>next(),Space:()=>!started?start():autoRun?pause(!paused):next(),ArrowUp:prev,ArrowLeft:prev,PageUp:prev,Backspace:prev,Home:home,End:()=>jump(slides.length-1),KeyF:full,KeyM:soundtoggle,KeyP:present,KeyZ:()=>point(-1),KeyA:()=>handlePoint(0),KeyL:()=>handlePoint(1),KeyR:replay,KeyT:clockStart,KeyS:pauseTime,KeyQ:()=>select(0),KeyW:()=>select(1),KeyE:()=>select(2),KeyC:()=>burst(160),KeyN:()=>skip(),KeyB:()=>skip(true),KeyU:autoToggle,KeyD:manual,KeyH:()=>hint(),KeyG:()=>{if(type()==='globe')ZGlobe.pulse()}}
+ const map={ArrowRight:()=>next(),ArrowDown:()=>next(),PageDown:()=>next(),Enter:()=>next(),Space:()=>!started?start():autoRun?pause(!paused):next(),ArrowUp:prev,ArrowLeft:prev,PageUp:prev,Backspace:prev,Home:resetSafe,End:()=>jump(slides.length-1),KeyF:full,KeyM:soundtoggle,KeyP:present,KeyZ:()=>point(-1),KeyA:()=>handlePoint(0),KeyL:()=>handlePoint(1),KeyR:replay,KeyT:clockStart,KeyS:pauseTime,KeyQ:()=>select(0),KeyW:()=>select(1),KeyE:()=>select(2),KeyC:()=>burst(160),KeyN:()=>skip(),KeyB:()=>skip(true),KeyU:autoToggle,KeyD:manual,KeyH:()=>hint(),KeyG:()=>{if(type()==='globe')ZGlobe.pulse()}}
  let f=map[e.code]||map[e.key];if(/^[1-9]$/.test(e.key))f=()=>jump(jumps[+e.key-1])
  if(f){e.preventDefault();f()}
 }

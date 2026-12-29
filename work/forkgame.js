@@ -29,8 +29,8 @@
     }
     if (k === 2) {
       const levels = group(45, () => '<span></span>');
-      return box('sign', box('signal') + 'Идёт запись') +
-        box('meter', levels) + box('line', '«Диас, <i>это вырезать?</i>»');
+      return box('sign', box('signal') + (variant==='host'?'Идёт запись':'<span class="fg-counter">00:00</span>')) +
+        box('meter', levels) + box('line', variant==='host'?'«Диас, <i>это вырезать?</i>»':'А запись-то <i>идёт!</i>');
     }
     return box('browser',
       box('rail', '<span>Диас &nbsp; / &nbsp; История поиска</span>' + box('close', '×')) +
@@ -82,7 +82,7 @@
     const beams = all('beam'), balls = all('pendulum'), glints = all('glint');
     const invitation = one('invite'), text = invitation.querySelector('span');
     const line = one('line'), print = one('print'), wave = one('wave');
-    const signal = one('signal'), levels = all('meter span');
+    const signal = one('signal'), levels = all('meter span'), counter=one('counter');
     const mouse = one('mouse'), finish = one('finish'), cake = one('cake');
     const [, , , change, instruction] = rounds[k - 1];
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -129,6 +129,7 @@
         } else if (k === 2) {
           move(reveal, 'translateY(' + (-10 * (1 - entry)) + 'cqw)');
           opacity(signal, still ? 1 : .77 + .23 * Math.cos(since * 5));
+          if(counter){const stamp='00:'+String(Math.max(0,Math.floor(since))).padStart(2,'0');if(counter.textContent!==stamp)counter.textContent=stamp}
           levels.forEach((bar, i) => {
             const u = still ? 0 : since;
             const level = .15 + .85 * Math.abs(Math.sin(i * .62 + 4 * u) * Math.cos(i * .24 - 3 * u));
@@ -142,7 +143,7 @@
           move(cake, 'rotate(' + (2.5 + (1 - beat) * 3) + 'deg) translateX(' + ((1 - beat) * 2) + 'cqw)');
         }
         if (line) {
-          const begin = k === 1 ? 13.88 : 15.43;
+          const begin = k === 1 ? 13.88 : (k===2 && variant!=='host' ? 16 : 15.43);
           const show = still ? Number(t >= begin) : out((t - begin) / .4);
           opacity(line, show);
           move(line, 'translateY(' + (3 * (1 - show)) + 'cqw)');

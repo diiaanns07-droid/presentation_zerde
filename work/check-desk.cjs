@@ -1,0 +1,46 @@
+const {chromium}=require('playwright'),sharp=require('sharp'),fs=require('fs'),path=require('path'),{pathToFileURL}=require('url')
+;(async()=>{const b=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',args:['--mute-audio','--no-first-run','--disable-sync','--disable-background-networking','--disable-background-timer-throttling','--disable-renderer-backgrounding','--enable-unsafe-swiftshader'],headless:true});try{
+ const p=await b.newPage({viewport:{width:1280,height:720}}),err=[]
+ p.on('pageerror',e=>{if(err.length<5)console.log(e.message.slice(0,200),e.stack.slice(-320));err.push(e.message)})
+ p.on('console',m=>{if(m.type()==='error'){if(err.length<5)console.log(m.text().slice(0,220));err.push(m.text().slice(0,120))}})
+ p.on('request',q=>{if(q.url().startsWith('http'))err.push('network')})
+ const load=async()=>p.goto(pathToFileURL(path.resolve(process.env.TARGET||'work/ready.html')).href)
+ const snap=async name=>p.screenshot({path:'work/z'+name+'.jpg',type:'jpeg',quality:88})
+ const ev=(f,x)=>p.evaluate(f,x),wait=ms=>p.waitForTimeout(ms),key=s=>p.keyboard.press(s)
+
+const check=require('node:assert/strict')
+await load()
+const [h]=await Promise.all([p.waitForEvent('popup',{timeout:5000}),p.locator('#promptkey').click()])
+await h.waitForLoadState()
+h.on('pageerror',e=>{err.push(e.message);console.log(e.message)})
+await h.setViewportSize({width:860,height:560})
+const click=id=>h.locator('#'+id).click({timeout:1800})
+const pick=async n=>h.locator('#list').selectOption({value:String(n)})
+await pick(7);check.equal(await ev(()=>started),false);await click('choose')
+check(await ev(()=>started&&now===7&&paused))
+await click('run');await wait(400);check(await ev(()=>!paused))
+await click('left');await click('left');await click('right')
+check.deepEqual(await ev(()=>points()),[2,1]);await click('run')
+await pick(15);check(await ev(()=>now===7&&paused));await click('choose')
+check(await ev(()=>now===15&&paused));await click('return')
+check(await ev(()=>now===7&&paused))
+await h.keyboard.press('Home');await wait(1050)
+check(await ev(()=>!started&&points()[0]===0))
+await click('restore');check.deepEqual(await ev(()=>points()),[2,1])
+await h.keyboard.press('Space');await wait(610)
+const long=await ev(()=>voice.flat().map(v=>v.text).sort((a,b)=>b.length-a.length).slice(0,3))
+console.log('max lengths',long.map(v=>v.length))
+await h.keyboard.press('Space')
+for(const [a,b] of [[860,566],[1100,615],[820,820],[680,480]]){
+ await h.setViewportSize({width:a,height:b})
+ const log=await ev(([a,b])=>{
+  board.line.textContent=a;board.coming.textContent=b;deskFit()
+  return {font:host.getComputedStyle(board.line).fontSize,main:board.main.scrollHeight,y:board.run.getBoundingClientRect().bottom,coming:board.coming.getBoundingClientRect().bottom,controls:board.controls.getBoundingClientRect().top}
+ },long)
+ console.log(a,b,log)
+ if(log.y>b)err.push('buttons cropped '+a)
+ await h.screenshot({type:'jpeg',path:'work/desk'+a+'.jpg',quality:81})
+}
+await h.close()
+console.log('errors',err.length);if(err.length)process.exitCode=1
+}finally{await b.close()}})().catch(e=>{console.error(e.stack.slice(0,500));process.exitCode=1})

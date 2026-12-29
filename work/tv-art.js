@@ -32,7 +32,7 @@ function render(s,i){
  break
  case 'studio':
  m=d('air','<em></em> В ЭФИРЕ')+d('headline',[
- tag('АСТАНА &nbsp; / &nbsp; 31 ДЕКАБРЯ')+title('Вечерние<br><i>новости</i>')+'<p>Время местное. Ведущий тоже.</p>',
+ tag('АСТАНА &nbsp; / &nbsp; 31 ДЕКАБРЯ')+title('Вечерние<br><i>новости</i>')+'<p>Время местное. '+(variant==='air'?'Ведущая тоже.':variant==='cat'?'Ведущий с усами.':'Ведущий тоже.')+'</p>',
  tag('СЕРТИФИКАТЫ ЗА ГОД')+d('sumA',title('1 652')+'<p>Госучреждения</p>'+title('+ 358')+'<p>«Профессиональный бухгалтер РК»</p>')+d('sumB',title('<i>2 010</i>')+'<p>сертификатов за 2026 год</p>'),
  tag('КОМПЬЮТЕРНЫЙ КЛАСС')+title('<i>20</i> ноутбуков')+d('devices',Array.from({length:20},(_,z)=>'<span style="--i:'+z+'"></span>').join(''))+'<p>В центре открылись новые языковые курсы.</p>',
  tag('ВОПРОС В СТУДИЮ')+title('Назовите <i>три</i><br>наших проекта')+'<p>Какие вспомните первыми?</p>'
@@ -88,7 +88,7 @@ function render(s,i){
  stage.append(el)
  ZPilot.mount(el,s)
  if(s.type==="spot")guideLens(el)
- if(s.type==="outro")el.insertAdjacentHTML("beforeend",zMascot("catcall"))
+ if(s.type==="outro")el.insertAdjacentHTML("beforeend",zMascot("catcall")+(variant==='cat'?d('jobstamp','ПРИНЯТ В КОМАНДУ'):''))
  const scroll=el.querySelector('.ticker span')
  if(scroll&&variant!=='host')scroll.textContent=scroll.textContent.replace('В студии Диас',variant==='cat'?'В студии Мандарин':'С вами Зерде ТВ')
  if(scroll){scroll.textContent+='   •   ';scroll.dataset.repeat=scroll.textContent}

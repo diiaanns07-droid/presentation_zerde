@@ -22,7 +22,7 @@ function nightCompare(el,s){
  const pips=Array.from({length:5},(_,j)=>'<i class="'+(j<s.k?'active':'')+'"></i>').join('')
  const film=d('filmstrip',fields)
  const body=d('zgameintro',d('levels','УРОВЕНЬ &nbsp; '+s.k+' / 5')+d('zsteps',pips)+d('ztitle',s.k===1?'Найдите <i>отличие</i>':'Где <i>Мандарин?</i>')+d('zanswer',answer)+d('zclues',d('zfirst',cap)+d('znext',s.hint)+d('zfinal',s.label))+d('foundflag','В точку!'))
- const seal=d('stampcat','ПРИНЯТ <br>В КОМАНДУ')
+ const seal=d('stampcat',variant==='cat'?'ВЫШЕЛ <br>В ФИНАЛ':'ПРИНЯТ <br>В КОМАНДУ')
  return d('zshade')+film+body+(s.k===5?seal:'')+d('sprockets')+d('sprockets lower')
 }
 function guideLens(el){

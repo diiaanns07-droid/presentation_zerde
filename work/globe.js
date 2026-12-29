@@ -1,17 +1,22 @@
 /* Winter at Zerde. Standalone three.js r160 miniature. */
 (function () {
 'use strict';
-let handle=0,release=null,kick=()=>{};
+let handle=0,release=null,kick=()=>{},primed=null;
 const TAU=Math.PI*2, sin=Math.sin,cos=Math.cos, clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
-function stop(){cancelAnimationFrame(handle);handle=0;kick=()=>{};if(release){release();release=null}}
+function stop(){primed=null;cancelAnimationFrame(handle);handle=0;kick=()=>{};if(release){release();release=null}}
 function pulse(){kick()}
-function start(el){
+function prepare(el){
+ if(!el||primed||release)return;
+ start(el,true)
+}
+function start(el,waiting=false){
+ if(!waiting&&primed?.el===el){const ready=primed;primed=null;ready.run();return}
  stop(); if(!el)return;
  const T=window.THREE;
  const canvas=document.createElement('canvas'); canvas.style.cssText='width:100%;height:100%;display:block;pointer-events:none';
  canvas.setAttribute('aria-hidden','true');el.appendChild(canvas);
  let gl;try{if(T)gl=canvas.getContext('webgl2',{alpha:true,antialias:true,premultipliedAlpha:true})||canvas.getContext('webgl',{alpha:true,antialias:true,premultipliedAlpha:true})}catch(e){}
- if(!gl){fallback(el,canvas);return}
+ if(!gl){if(waiting){canvas.remove();return}fallback(el,canvas);return}
  const renderer=new T.WebGLRenderer({canvas,context:gl,alpha:true,antialias:true,powerPreference:'high-performance'});renderer.setClearColor(0x000000,0);
  const scene=new T.Scene(),camera=new T.PerspectiveCamera(32,1,.1,45);
  const size=()=>{let w=clamp(Math.round(el.clientWidth*(devicePixelRatio||1)*1.12),460,1240);renderer.setSize(w,w,false)};
@@ -342,6 +347,10 @@ function start(el){
   window.removeEventListener('resize',size);allG.forEach(g=>g.dispose());allM.forEach(m=>m.dispose());allTex.forEach(tex=>tex.dispose());renderer.dispose();renderer.forceContextLoss();canvas.remove()
  };
  frame(began);
+ if(waiting){
+  cancelAnimationFrame(handle);handle=0;
+  primed={el,run(){if(gl.isContextLost()){stop();return start(el)}began=last=performance.now();frame(began)}}
+ }
 }
 function fallback(el,c){
  c.width=1000;c.height=1000;
@@ -361,6 +370,6 @@ function fallback(el,c){
  }
  kick=()=>flash=1;release=()=>c.remove();paint(start)
 }
-window.ZGlobe={start,stop,pulse};
+window.ZGlobe={start,stop,pulse,prepare};
 })();
 

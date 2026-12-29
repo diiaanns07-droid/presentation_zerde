@@ -2,6 +2,8 @@
 
 Четыре оригинальных инструментальных трека созданы в Sound. Для повторной сборки дорожки holiday.mp3 из WAV запустите `node work/festival/master.cjs` с установленным FFmpeg. Громкость выровнена в два прохода до −15,5 LUFS, пиковый уровень ограничен на этапе подготовки. Сцены управляют музыкой через special.js, голос ведущего автоматически приглушает фон в общем микшере.
 
+Для фотографий в начале и в конце каждого выпуска, а также для ролика встречи гостей сделана отдельная танцевальная аранжировка Jingle Bells. Источник припева — [издание 1918 года](https://hymnary.org/hymn/SoS1918/139). Запуск `node work/festival/score/bells.cjs` восстанавливает 30-секундную фонограмму в темпе 128 ударов в минуту. Сведения о нотах приведены в `score/SOURCE.md`.
+
 ## 00:00 · Горят гирлянды
 
 A fresh original, joyfully propulsive instrumental New Year's Eve TV variety-show theme. 122 bpm, 4/4, bright major. A crisp fun syncopated octave synth bass, four on the floor warm disco drums, sparkling sleigh bells, real handclaps and tambourine, glassy 1980s analog synth chords with shimmering chorus, festive staccato string answers and a playful original celesta counterline. A subtle festive feel from the first second, immediate danceable energy. Short four-bar opener with a glockenspiel spark, then a buoyant lightly arranged verse with space in the middle for a presenter, an uplifting expanding bridge with ascending flourishes, a joyous 16-bar dance refrain with real brass stabs, break it back to the bass and jingle groove, a satisfying short bright final ensemble hit. No vocals, speech, crowd, quotes, familiar carols or recognizable existing tunes. Rich polished stereo mix without distortion for an energetic, cozy winter party.

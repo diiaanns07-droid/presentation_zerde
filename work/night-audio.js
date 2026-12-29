@@ -1,7 +1,7 @@
 // All source files and speech cues live inside the standalone document.
 let musicBus, showMaster, voiceBus, sfxBus, audioLinked=false
 const NightSound=(()=>{
- const cache=new Map()
+ const cache=new Map(),decoded=new Map()
  let scene=-1,attempt=0,voiceNow=null,which=-1,clipNow=null,checking=false,hasText=false,changed=false
  const cap=document.createElement('div');cap.className='spoken-line';cap.setAttribute('aria-live','off');stage.appendChild(cap)
  const meter=document.createElement('div');meter.className='levelmeter';stage.appendChild(meter)
@@ -38,8 +38,8 @@ const NightSound=(()=>{
   if(cache.has(clip))return cache.get(clip)
   const b=atob(clip.src.split(',').pop()),u=new Uint8Array(b.length)
   for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i)
-  const p=audioCtx.decodeAudioData(u.buffer).catch(()=>null);cache.set(clip,p)
-  while(cache.size>24)cache.delete(cache.keys().next().value)
+  const p=audioCtx.decodeAudioData(u.buffer).then(pcm=>{if(cache.has(clip))decoded.set(clip,pcm);return pcm}).catch(()=>null);cache.set(clip,p)
+  while(cache.size>24){const oldest=cache.keys().next().value;cache.delete(oldest);decoded.delete(oldest)}
   return p
  }
  function stop(){
@@ -53,14 +53,15 @@ const NightSound=(()=>{
  async function voice(clip,isCheck=false){
   stop();if(!clip||!audioCtx)return
   const id=attempt;checking=isCheck;clipNow=clip;caption();duck(true)
-  const pcm=await decode(clip)
+  // Start a warmed line on the audio thread before synchronous drawing of the incoming scene.
+  const pcm=decoded.get(clip)||await decode(clip)
   if(id!==attempt)return
   if(!pcm){duck(false);hasText=true;caption();return}
   const b=audioCtx.createBufferSource();b.buffer=pcm;b.connect(voiceBus)
   voiceNow=b;b.onended=()=>{if(attempt===id)stop()}
   const offset=isCheck?0:Math.max(0,pos()-clip.at)
   if(offset>=pcm.duration){stop();return}
-  b.start(0,offset)
+  b.start(0,offset<.095?0:offset)
  }
  function update(){
   if(!started||paused||!narration.length)return
@@ -78,7 +79,7 @@ const NightSound=(()=>{
  function enter(){
   if(!started||!audioCtx)return
   stop();scene=-1;which=-1;update()
-  if(narration.length)for(const c of (narration[now]||[]).slice(0,3))decode(c)
+  if(narration.length){for(const c of (narration[now]||[]).slice(0,3))decode(c);decode(narration[now+1]?.[0])}
  }
  function leave(){scene=-1;which=-1;stop()}
  function check(){

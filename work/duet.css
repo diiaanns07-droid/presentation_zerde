@@ -1,0 +1,19 @@
+/* Banquet table. All scenic cues use the same playhead as speech. */
+#stage :is(.teams,.score) .club {transition:color .37s,filter .37s,scale .41s;z-index:4;bottom:9.6%}
+#stage :is(.teams,.score) .club.warm {color:#ffe197;filter:drop-shadow(0 0 .65cqw #eba23768);scale:1.09}
+#stage :is(.teams,.score) :is(.tag,.teamtitle) {z-index:4}
+#stage :is(.teams,.score) .tag{font-size:1.42cqw;bottom:3.6%;letter-spacing:.127em}
+#stage :is(.teams,.score) .teamtitle {font-size:4.44cqw;line-height:1.12}
+#stage :is(.teams,.score) .centervs {transition:opacity .35s;z-index:1}
+#stage :is(.teams,.score).hasref .centervs {opacity:0}
+#stage .score .back{filter:brightness(.85)}
+#stage .regatta {position:absolute;inset:0;z-index:2;pointer-events:none}
+#stage .regatta canvas {position:absolute;width:100%;height:100%;inset:0}
+.refBox {position:absolute;left:38.4%;width:23.2%;bottom:27.45%;height:47%;border-radius:0 0 42% 42% / 0 0 9% 9%;overflow:hidden;transform-origin:50% 96%}
+.refBox img {position:absolute;visibility:visible;width:93%;left:3.5%;bottom:-.28cqw;filter:drop-shadow(.5cqw .9cqw .6cqw #1e0908b0);transform-origin:50% 90%}
+.refShine {position:absolute;bottom:26.14%;height:5%;left:38.9%;width:22.2%;background:radial-gradient(ellipse at 50% 50%,#471301 22%,#742d0a 43%,#120303 61%,#ffd082 64%,#d06300 68%,#fff6cf 69%,transparent 71%);filter:drop-shadow(0 0 .45cqw #f4994c76);border-radius:50%}
+.refTop {clip-path:inset(54% 0 0 0);background:radial-gradient(ellipse at 50% 50%,transparent 61%,#ffe6b8 65%,#a75318 68%,#ffeeab 69%,transparent 72%)}
+.jobstamp {opacity:0;position:absolute;left:6.5%;top:73%;z-index:8;padding:.62cqw 1.4cqw;font:900 2.1cqw/1.18 var(--ui);letter-spacing:.046em;color:#ffd99a;box-shadow:inset 0 0 .15em #eeb76775,0 .37em .37em #0d070333;border:.34cqw double #ffcf92;border-radius:.3cqw;background:#671e13ed;transform:rotate(-5deg)}
+#stage .on.outro .jobstamp{animation:teamStamp .63s .2s both}
+@keyframes teamStamp{0%{opacity:0;transform:translate(12%,-30%) scale(2.7) rotate(13deg)}67%{opacity:1;transform:scale(.94) rotate(-6deg)}100%{opacity:1;transform:rotate(-5deg)}}
+@media(prefers-reduced-motion:reduce){#stage .on.outro .jobstamp{animation:none;opacity:1}#stage :is(.teams,.score) .club{transition:none}}

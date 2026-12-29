@@ -44,6 +44,11 @@ def spoken(v, text):
             ph = ph.replace(k, rep)
         if 'и-и' in text:
             ph = ph.replace(' ɪɪ ', ' ˈi ˈi ').replace(' ɪˈi.', ' ˈi ˈi.')
+        if 'Очные занятия по и-и' in text:
+            # Keep both letters audible between the prepositions.
+            ph = ph.replace('pˈo ˈi ˈi f', 'pʌ ˈi, ˈi f')
+        if 'Улики у него во рту' in text:
+            ph = ph.replace('vˈo rtˈu', 'vʌrtˈu')
         if ph.strip('.,! ?;:'):
             out.append(ph)
     return out

@@ -1,5 +1,13 @@
 node_modules/
 work/ready.html
+work/detective.html
+work/bonus/voice/cache/
+work/bonus/report.json
+work/capture.*.mp4
+work/capture.*.json
+work/spotlight.frames/
+work/spotlight.*.mp4
+work/spotlight.mp4
 work/cat.html
 work/air.html
 work/START.html

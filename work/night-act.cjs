@@ -16,6 +16,7 @@ function plan(variant='host'){
  ]
  shots.forEach(([name,hint,label,key,lines],j)=>{
    const s=original[24+j]
+   if(variant==='cat'&&j===4)label='Кандидат месяца!'
    Object.assign(s,{name:'Где Мандарин? · '+(j+1)+' · '+name,hint,label,shot:key,then:label,t:s.steps[0]-1,line:lines[0][1],action:'Показывайте на экране, где спрятался кот. H даёт подсказку, стрелка вправо открывает ответ.'})
    if(variant!=='cat')cues[24+j]=lines.map(([at,text])=>({at,text,cue:false}))
  })
@@ -37,7 +38,7 @@ function plan(variant='host'){
     push({name:'Битва столов',part:s.part,block:'Ритм-баттл',type:'pulse',bg:'stage',len:54,bonus:false,line:v[0].text,action:'Слушайте ритм и отбивайте его вместе с залом. Игра идёт сама.'},83,v)}
  }
  if(variant!=='cat'&&sec!==1800)throw Error('wrong timing '+sec)
- const jumps=[0,6,7,24,29,33,40,61,67].map(i=>{let ix=slides.findIndex(s=>s.orig===i);return ix>=0?ix:slides.findIndex(s=>s.orig>=i&&s.orig<75)})
+ const jumps=(variant==='cat'?[0,6,7,19,39,24,44,61,67]:[0,6,7,24,29,33,40,61,67]).map(i=>{let ix=slides.findIndex(s=>s.orig===i);return ix>=0?ix:slides.findIndex(s=>s.orig>=i&&s.orig<75)})
  return {slides,voice,variant,jumps,chapters:data.chapters,total:sec,extra}
 }
 if(require.main===module)for(const name of ['host','air','cat']){

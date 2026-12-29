@@ -1,18 +1,21 @@
 /* Separate, time-coded programme inserts for Zerde TV */
 #stage section .festival-canvas{pointer-events:none;position:absolute;inset:0;width:100%;height:100%;z-index:0;display:block}
 #stage .cinefind .festival-canvas{z-index:11}
+#stage .gift.zfeature .festival-canvas{z-index:3}
+#stage .menu.zfeature .receipt{left:70.2%;width:51.8cqw;height:39.4cqw;padding:3.1cqw 2.65cqw;z-index:2}
+#stage .menu.zfeature .receipt h1{font-size:4.18cqw;margin-bottom:1.5cqw}
+#stage .menu.zfeature .receipt .row{grid-template-columns:40% 60%;font-size:1.58cqw;height:5.6cqw;line-height:1.2;column-gap:.36cqw}
+#stage .menu.zfeature .receipt .row>span{font-weight:600;text-align:right}
 #stage .rail.zfeature .copy,#stage .toastgame.zfeature .headline{z-index:3;top:35%;width:46%;left:5.3%;text-shadow:0 .12cqw .72cqw #020d21}
 #stage .rail.zfeature .shade,#stage .toastgame.zfeature:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 13% 31%,rgba(2,13,31,.58),rgba(3,14,38,.08) 52%,transparent 75%)}
 #stage .toastgame.zfeature .headline{top:34%;width:47%}
 #stage .outro.zfeature .outdark{z-index:1;background:linear-gradient(90deg,#030c19bd,#0715225e 42%,transparent 70%)}
-#stage .outro.zfeature .lastPair,#stage .outro.zfeature .lastLine{z-index:2;opacity:0;transition:opacity 1.3s}
-#stage .outro.zfeature.finale-photos .lastPair,#stage .outro.zfeature.finale-photos .lastLine{opacity:1}
+#stage .outro.zfeature .lastPair,#stage .outro.zfeature .lastLine{z-index:2;opacity:0;visibility:hidden;animation:none;transition:opacity 1.3s,visibility 0s 1.3s}
+#stage .outro.zfeature.finale-photos .lastPair,#stage .outro.zfeature.finale-photos .lastLine{opacity:1;visibility:visible;transition-delay:0s}
 #stage .outro.zfeature .lastPair{position:absolute;inset:0}
 #stage .outro.zfeature .lastLine{bottom:13%}
-#stage .outro.zfeature:not(.finale-photos) .lastPair{visibility:hidden}
 #stage .on.zstudio .back{filter:none;animation:none;background-size:cover;background-position:center}
-#stage .gift .zride{position:absolute;pointer-events:none;inset:0;background-size:cover;background-position:center;opacity:0;visibility:hidden;z-index:1;transition:opacity .48s,visibility 0s .48s}
-#stage .gift .zride{z-index:7}
+#stage .gift .zride{position:absolute;pointer-events:none;inset:0;background-size:cover;background-position:center;opacity:0;visibility:hidden;z-index:7;transition:opacity .48s,visibility 0s .48s}
 #stage .gift .zride.show{opacity:1;visibility:visible;transition-delay:0s}
 #stage .gift .zride .notice{position:absolute;top:43%;left:6.6%;transform:translateY(-50%);max-width:38%;color:#ffefd2}
 #stage .gift .zride .notice i{color:#ffda83}
@@ -24,4 +27,21 @@
 #stage .zstudio .headline{width:43.3%}
 #stage .zstudio .air{color:#ffe8b7}
 #stage .zstudio .ticker{z-index:4}
-@media(prefers-reduced-motion:reduce){#stage .gift .zride.show .notice{animation:none}}
+#stage .cinefind .zprint{position:absolute;inset:0;z-index:9;background-position:center;background-size:cover;pointer-events:none;visibility:hidden;isolation:isolate}
+#stage .cinefind .zprint.developed{visibility:visible;animation:takePrint .45s ease-out both}
+#stage .zprint:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,8,9,.43),rgba(0,8,9,.18) 30%,transparent 50%)}
+#stage .zprint .print-copy{position:absolute;top:44%;left:6.2%;width:40%;text-align:left;transform:translateY(-50%);color:#fff6da;text-shadow:0 .1cqw .86cqw #0c090c80}
+#stage .cinefind .zprint .print-copy :is(h1,p,.print-cap,time){position:static;inset:auto;text-align:left;width:auto;max-width:none;height:auto;transform:none;white-space:nowrap}
+#stage .zprint .print-cap,#stage .zprint small{font:600 1.04cqw var(--ui);letter-spacing:.17em;text-transform:uppercase;color:#ffe5af}
+#stage .zprint .print-cap{margin-bottom:1.9cqw}
+#stage .zprint h1{font-size:5.75cqw;line-height:1.02;letter-spacing:-.032em}
+#stage .zprint h1 i{color:#ffd98b}
+#stage .zprint small{position:absolute;bottom:14%;left:6.2%;font-size:.91cqw;letter-spacing:.1em;color:#fff2d7ce}
+#stage .zprint p{margin:1.75cqw 0 0;font:500 2.34cqw/1.1 var(--ui);color:#fff2db}
+#stage .zStaff h1{font-size:5.3cqw}
+#stage .zStaff p{font-size:1.42cqw}
+#stage .zStaff time{display:block;margin-top:.46cqw;font:600 2.5cqw/1.2 var(--ui);color:#ffe2a5;font-variant-numeric:tabular-nums;letter-spacing:.05em}
+#stage .zprint.developed .print-copy p{animation:arrive .45s .6s backwards var(--ease)}
+#stage .zHarbor.developed .print-copy p{animation-delay:1.2s}
+@keyframes takePrint{0%{opacity:0;filter:brightness(1.45)}45%{opacity:1;filter:brightness(1.15)}100%{opacity:1;filter:none}}
+@media(prefers-reduced-motion:reduce){#stage .gift .zride.show .notice,#stage .zprint.developed .print-copy p,#stage .cinefind .zprint.developed{animation:none}}

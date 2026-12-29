@@ -31,4 +31,7 @@ foyer.querySelector('#promptkey').onclick=e=>{e.currentTarget.blur();present()}
 foyer.querySelector('#viewkey').onclick=e=>{e.currentTarget.blur();foyer.hidden=true;full()}
 foyer.querySelector('.launch').onclick=e=>{e.currentTarget.blur();start()}
 document.title='Зерде TV · Новогодний эфир'
+// Warm the winter village before the live clock starts. The initial WebGL compile can take a second on software renderers.
+function readyGlobe(){if(!started)ZGlobe.prepare(document.querySelector('.globe3d'))}
+readyGlobe()
 

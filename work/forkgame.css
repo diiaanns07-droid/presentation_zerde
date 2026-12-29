@@ -119,6 +119,7 @@
   mask-size:3.6cqw 3.6cqw;mask-repeat:no-repeat;mask-position:left top,right top,left bottom,right bottom;
 }
 .fg-wave{left:49.8%;top:1.38%;transform-origin:50% 50%;color:#fffad0}
+.fg-counter{font-variant-numeric:tabular-nums;letter-spacing:.13em}
 .fg-sign{
   position:absolute;left:14cqw;top:11cqw;width:72cqw;height:18cqw;
   background:radial-gradient(ellipse at 50% 80%,#b42420,#71110f 82%,#330000) padding-box,

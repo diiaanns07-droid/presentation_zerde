@@ -10,13 +10,13 @@ const gen=JSON.parse(read('showpics.json'))
 for(const k of Object.keys(gen))if(k!=='group'&&k!=='changed')inputs[k]=gen[k].file
 art.paths.forEach((p,i)=>inputs[i]=p)
 for(const k of ['room','studio','desk','tree','kitchen'])inputs[k]=dir+'tv-'+k+'.png'
-for(const name of ['king','sheet'])inputs[name]=dir+'night-'+name+'.png'
+for(const name of ['king','sheet','ref'])inputs[name]=dir+'night-'+name+'.png'
 for(const key of ['prize-L50','prize-Z40'])inputs[key]=dir+key+'.png'
 async function build(){
 let q=Object.entries(inputs)
 async function fetchPicture(){
 while(q.length){
- const [k,f]=q.shift(),alpha=['tree','king','sheet'].includes(k),cache='work/art-'+k+'.'+(alpha?'webp':'jpg')
+ const [k,f]=q.shift(),alpha=['tree','king','sheet','ref'].includes(k),cache='work/art-'+k+'.'+(alpha?'webp':'jpg')
  if(!fs.existsSync(cache)){
  if(!fs.existsSync(f))throw Error('missing '+k+' '+f)
  const p=sharp(f).rotate().resize({width:k==='tree'?850:k==='props'?780:1840,height:1710,fit:'inside',withoutEnlargement:true})
@@ -30,7 +30,7 @@ for(const k of ['open','car','duel','win','sparkle','round','ding','aurora'])tra
 media.clip='data:video/mp4;base64,'+fs.readFileSync('work/almaty-silent.mp4').toString('base64')
 const festival=fs.existsSync('work/festival/integrate.cjs')&&fs.existsSync('work/festival/special.js')&&fs.existsSync('work/festival/special.css')&&process.env.NO_FESTIVAL!=='1'
 if(festival)await require('./festival/integrate.cjs').assets(media,tracks,variant)
-const css=['winter','show-burn','show-duel','show-finale','show-extra','tv-look','tv-game','travel','race','office','mosaic','tv-finish','tv-lobby','pilot','pulse','forkgame','thunder','night-game','night',...(festival?['festival/special']:[])].map(f=>read(f+'.css')).join('\n')
+const css=['winter','show-burn','show-duel','show-finale','show-extra','tv-look','tv-game','travel','race','office','mosaic','tv-finish','tv-lobby','pilot','pulse','forkgame','thunder','night-game','night','duet','theatre',...(festival?['festival/special']:[])].map(f=>read(f+'.css')).join('\n')
 const narration=variant==='host'?[]:JSON.parse(read(variant+'-audio.json'))
 if(variant!=='host') {
  if(narration.length!==slides.length)throw Error('audio scene count')
@@ -39,9 +39,9 @@ if(variant!=='host') {
  }
 }
 const preflight={src:'data:audio/mpeg;base64,'+fs.readFileSync(dir+'check-'+(variant==='cat'?'cat':'air')+'.mp3').toString('base64')}
-const script=read('three.min.js')+'\n;'+read('tv-clock.js')+'\nconst voice='+JSON.stringify(voice)+';\n'+['show-burn','show-duel','show-finale','globe','shuffle','travel','race','office','mosaic'].map(f=>'(function(performance,requestAnimationFrame,cancelAnimationFrame,setTimeout,clearTimeout){\n'+read(f+'.js')+'\n})(TVClock,TVClock.frame,TVClock.stop,TVClock.delay,TVClock.stop);').join('\n;\n')+'\n'+['pilot','pulse','forkgame','thunder','night-game',...(fs.existsSync(dir+'streamers.js')?['streamers']:[]),'tv-art','tv-runtime','night-audio','tv-live','tv-host','tv-lobby',...(festival?['festival/special']:[])].map(f=>read(f+'.js')).join('\n;\n')+(festival?'\n;'+require('./festival/integrate.cjs').scripts(variant):'')
+const script=read('three.min.js')+'\n;'+read('tv-clock.js')+'\nconst voice='+JSON.stringify(voice)+';\n'+['show-burn','show-duel','show-finale','globe','shuffle','travel','race','office','mosaic'].map(f=>'(function(performance,requestAnimationFrame,cancelAnimationFrame,setTimeout,clearTimeout){\n'+read(f+'.js')+'\n})(TVClock,TVClock.frame,TVClock.stop,TVClock.delay,TVClock.stop);').join('\n;\n')+'\n'+['pilot','pulse','forkgame','thunder','night-game','duet','theatre',...(fs.existsSync(dir+'leica.js')?['leica']:[]),'booth',...(fs.existsSync(dir+'streamers.js')?['streamers']:[]),'tv-art','tv-runtime','night-audio','tv-live','tv-host','tv-lobby',...(festival?['festival/special']:[])].map(f=>read(f+'.js')).join('\n;\n')+(festival?'\n;'+require('./festival/integrate.cjs').scripts(variant):'')
 const list=JSON.stringify({slides,jumps,chapters,total,extra,media,tracks,variant,narration,preflight})
-const prompts=[...art.prompts,...Object.entries(gen).filter(([k])=>inputs[k]).map(([k,o])=>o.prompt),...['tv-desk','tv-room','tv-kitchen','tv-studio','tv-tree','night-king','night-sheet','prize-L50','prize-Z40'].map(n=>read(n+'.txt'))].join('\n\n')
+const prompts=[...art.prompts,...Object.entries(gen).filter(([k])=>inputs[k]).map(([k,o])=>o.prompt),...['tv-desk','tv-room','tv-kitchen','tv-studio','tv-tree','night-king','night-sheet','night-ref','prize-L50','prize-Z40'].map(n=>read(n+'.txt'))].join('\n\n')
 const out='<!DOCTYPE html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Годовой отчёт · Зерде</title><style>'+css+'</style><body><main id="stage" aria-label="Зерде TV"></main><script>const {slides,jumps,chapters,total,extra,media,tracks,variant,narration,preflight}='+list+';\n'+script.replace(/<\/script/gi,'<\\/script')+'\n</script><!--\n'+read('LICENSE')+'\nOriginal image prompts\n'+prompts.replace(/-->/g,'')+'\n--></body></html>'
 fs.writeFileSync('work/'+(variant==='host'?'ready':variant)+'.html',out)
 console.log('TV',slides.length,'scenes,',total,'sec +',extra,'s',Object.keys(media).length,'items', (out.length/1e6).toFixed(2),'MB')

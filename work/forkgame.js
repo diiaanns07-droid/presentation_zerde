@@ -33,11 +33,12 @@
         box('meter', levels) + box('line', variant==='host'?'«Диас, <i>это вырезать?</i>»':'А запись-то <i>идёт!</i>');
     }
     return box('browser',
-      box('rail', '<span>Диас &nbsp; / &nbsp; История поиска</span>' + box('close', '×')) +
+      box('rail', '<span>Ноутбук Диаса &nbsp; / &nbsp; История поиска</span>' + box('close', '×')) +
       box('search', '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" aria-hidden="true">' +
         '<circle cx="19" cy="19" r="14"/><path d="M30 30l13 13"/></svg>' +
         box('query', 'Как узнать,<br>чей день рождения,' + box('finish', 'если уже ешь торт?'))) +
-      box('cake', picture('P27')));
+      box('cake', picture('P27')) +
+      box('result', variant==='cat'?'Найден рецепт «Селёдка под шубой»':'Найден рецепт торта «Наполеон»'));
   }
 
   function art(k) {
@@ -83,7 +84,7 @@
     const invitation = one('invite'), text = invitation.querySelector('span');
     const line = one('line'), print = one('print'), wave = one('wave');
     const signal = one('signal'), levels = all('meter span'), counter=one('counter');
-    const mouse = one('mouse'), finish = one('finish'), cake = one('cake');
+    const result = one('result'), mouse = one('mouse'), finish = one('finish'), cake = one('cake');
     const [, , , change, instruction] = rounds[k - 1];
     const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     let previous = -1;
@@ -150,6 +151,11 @@
         }
       }
 
+      if (result) {
+        const fade = still ? Number(t>=17) : smooth((t-16.89)/.32);
+        opacity(result,fade);
+        move(result,'translateY('+(1-fade)*1.45+'cqw)');
+      }
       if (mouse) {
         const s = smooth((t - 13) / .7);
         const side = smooth((t - 8.2) / 1.17) - smooth((t - 10.7) / .83);

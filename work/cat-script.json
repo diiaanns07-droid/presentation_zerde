@@ -995,7 +995,7 @@
   "len": 39,
   "voice": [
    {
-    "at": 0,
+    "at": 3.2,
     "text": "Робот-пылесос Dreame L50 Ultra!",
     "cue": false
    },
@@ -1078,7 +1078,7 @@
   "len": 42,
   "voice": [
    {
-    "at": 0,
+    "at": 3.2,
     "text": "Ваш подарок — вертикальный пылесос Dreame Z40 AquaCycle Pro!",
     "cue": false
    },
@@ -1238,12 +1238,22 @@
     "cue": false
    },
    {
-    "at": 19,
-    "text": "Три, два, один!",
+    "at": 20,
+    "text": "Три!",
+    "cue": false
+   },
+   {
+    "at": 21,
+    "text": "Два!",
     "cue": false
    },
    {
     "at": 22,
+    "text": "Один!",
+    "cue": false
+   },
+   {
+    "at": 22.91,
     "text": "Мяу!",
     "cue": false
    },

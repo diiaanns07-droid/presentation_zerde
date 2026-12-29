@@ -226,7 +226,7 @@ function buildStage(){
   });
   renderer.render(scene,camera);
  }
- return {node,draw,resize};
+ return {node,draw,resize,lost:()=>renderer.getContext().isContextLost()};
 }
 
 // Three pre-rendered layers of exactly the same models keep the stage playable on older projectors.
@@ -384,6 +384,16 @@ function sparkle(g,i){
   anim.onfinish=()=>s.remove()
  }
 }
+// Compile the box and fruit materials before the countdown. No random draw or
+// gameplay timer starts here, and an unavailable GPU still gets the flat stage.
+function prepare(){
+ if(stage||current)return;
+ try{
+  stage=buildStage();
+  stage.resize(730);
+  stage.draw({boxes:positions.map(pose),fruit:{show:true,x:X(1),y:0,z:0,angle:0}});
+ }catch{stage=null}
+}
 function start(el,level=1,onStatus=()=>{}){
  stop();
  level=Math.max(1,Math.min(3,Math.round(+level||1)));
@@ -395,6 +405,7 @@ function start(el,level=1,onStatus=()=>{}){
  for(let i=0;i<48&&plan.order[landing]!==seed;i++)plan=pattern(level,seed);
  const root=document.createElement('div'),sheet=document.createElement('style');
  root.className='z-mandarin';sheet.textContent=css;root.appendChild(sheet);el.appendChild(root);
+ if(stage?.lost?.())stage=null;
  if(!stage){try{stage=buildStage()}catch(e){stage=buildFlat()}}
  root.appendChild(stage.node);
  const glow=document.createElement('div');glow.className='z-glow';root.appendChild(glow);
@@ -433,6 +444,6 @@ function stop(){
  if(g.lost)stage.node.removeEventListener('webglcontextlost',g.lost);
  g.root.remove();
 }
-window.ZShuffle=Object.freeze({start,advance,pick,stop});
+window.ZShuffle=Object.freeze({start,advance,pick,stop,prepare});
 })();
 

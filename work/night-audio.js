@@ -89,7 +89,7 @@ const NightSound=(()=>{
   play('ding',.67,false)
   if(preflight.src)voice(preflight,true)
  }
- function cc(){if(!narration.length)return;hasText=!hasText;changed=true;caption();say(hasText?'Субтитры включены':'Субтитры выключены')}
+ function cc(){if(!narration.length)return;hasText=!hasText;changed=true;caption();const toggle=document.getElementById('subkey');if(toggle){toggle.setAttribute('aria-pressed',String(hasText));toggle.firstChild.textContent=hasText?'✓':'K'}say(hasText?'Субтитры включены':'Субтитры выключены')}
  return {update,enter,leave,setup,vol,check,cc}
 })()
 document.addEventListener('keydown',e=>{

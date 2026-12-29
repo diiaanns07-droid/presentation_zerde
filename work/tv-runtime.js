@@ -82,15 +82,18 @@ function fx(t=TVClock.now()){
 
 function points(){return [0,1].map(n=>scoreLog.filter(x=>x.n===n).length)}
 function totals(){
- const [a,b]=points(),sc=$('section.score')
- sc.querySelector('.teamtitle').textContent=!(a+b)?'Капитаны, назовите счёт':a===b?'Ничья!':'Побеждает команда «'+names[+(b>a)]+'»!'
- sc.querySelector('.centervs').textContent=a+b?(a+' : '+b):'&'
- sc.querySelector('.tag').textContent=a+b?'Аплодисменты обеим командам':'Сначала «Мандарины», потом «Оливье»'
+ const [a,b]=points(),sc=$('section.score'),t=type()==='score'?pos():0
+ const j=t<7?0:t<12?1:t<16?2:3,spoken=['Сколько у «Мандаринов»?','А у «Оливье»?','За кого болел судья?','Аплодисменты обеим командам!']
+ const result=!!(a+b)&&j>=2
+ sc.querySelector('.teamtitle').textContent=!result?spoken[j]:a===b?'Ничья!':'Побеждает команда «'+names[+(b>a)]+'»!'
+ sc.querySelector('.centervs').textContent=a+b?(a+' : '+b):'?'
+ sc.querySelector('.tag').textContent=result?'Аплодисменты обеим командам':['Капитаны, назовите счёт','Капитаны, назовите счёт','Мандарины или оливье?','Новый год без них никуда'][j]
 }
 function point(n,quiet=false){
+ if(!started)return
  if(n===-1){if(!scoreLog.length)return;scoreLog.pop()}
  else {recentScores=[];scoreLog.push({n,now});if(!quiet){play('ding',.25,false);burst(25)}}
- totals();sync();if(!quiet){const [a,b]=points();say('Мандарины   '+a+'   /   '+b+'   Оливье')}
+ totals();if(type()==='score')ZDuet.refresh();sync();if(!quiet&&type()!=='score'){const [a,b]=points();say('Мандарины   '+a+'   /   '+b+'   Оливье')}
 }
 function clockStop(){qClock=false;qHalt=0;elNow().querySelectorAll('.clock,.track').forEach(e=>e.hidden=true)}
 function clockStart(){
@@ -189,7 +192,10 @@ function haltScene(){
  if(type()==='pulse')ZPulse.stop()
  if(type()==='teams'||type()==='score')ZDuet.stop()
  if(type()==='mask')ZTheatre.stop()
+ ZShot.stop()
  if(type()==='pose')ZBooth.stop()
+ if(type()==='thanks')ZPen.stop()
+ if(info()?.mode==='winner')ZHonor.stop()
  for(const id of jobs)TVClock.stop(id)
  jobs=[];clockStop();seq++
  for(const v of elNow().querySelectorAll('video'))v.pause()
@@ -254,11 +260,12 @@ function go(i,elapsed=0,silentCut=false){
  case 'pose':ZBooth.start(el,pos);break
  case 'portrait':Foley('shutter');break
  case 'album':play('aurora',.43);ZMosaic.start(elq('.mosaic'));break
- case 'thanks':play('aurora',.21,true,21);break
+ case 'thanks':play('aurora',.21,true,21);ZPen.start(el,pos);break
  case 'lastnote':{const a=elq('.writing');a.textContent='';timed(()=>Foley('tv'),.18);setText(a,'А завтра всё-таки во сколько…',2.1,4);timed(()=>play('ding',.3),10.5);timed(()=>Foley('tap'),17.3);break}
  case 'outro':play('aurora',.46);burst(210);timed(()=>burst(145),13);timed(()=>burst(102),24);timed(()=>fadeOff(players.aurora,2400),28.4);break
  }
- if(s.mode==='winner'){play('win',.47);burst(180)}
+ if(s.mode==='winner'){play('win',.47);burst(180);ZHonor.start(el,s.orig,pos)}
+ if(s.mode==='gift'||t==='car')ZShot.queue(el,s.orig)
  if(s.mode==='gift'){
  play('sparkle',.42)
  timed(()=>play('aurora',.115,true,s.images[0]==='P22'?14:6),5.8)
@@ -373,7 +380,7 @@ function select(opt){
  Foley('tap')
  }
 }
-function handlePoint(n){if(type()==='race'&&raceState!=='done'){ZRace.hit(n);return}point(n)}
+function handlePoint(n){if(!started)return;if(type()==='race'){ZRace.hit(n);return}point(n)}
 function keys(e){
  if(e.ctrlKey||e.metaKey||e.altKey||e.repeat||/SELECT|INPUT|TEXTAREA/.test(e.target?.tagName||''))return
  const map={ArrowRight:()=>next(),ArrowDown:()=>next(),PageDown:()=>next(),Enter:()=>next(),Space:()=>!started?start():autoRun?pause(!paused):next(),ArrowUp:prev,ArrowLeft:prev,PageUp:prev,Backspace:prev,Home:resetSafe,End:()=>jump(slides.length-1),KeyF:full,KeyM:soundtoggle,KeyP:present,KeyZ:()=>point(-1),KeyA:()=>handlePoint(0),KeyL:()=>handlePoint(1),KeyR:replay,KeyT:clockStart,KeyS:pauseTime,KeyQ:()=>select(0),KeyW:()=>select(1),KeyE:()=>select(2),KeyC:()=>burst(160),KeyN:()=>skip(),KeyB:()=>skip(true),KeyU:autoToggle,KeyD:manual,KeyH:()=>hint(),KeyG:()=>{if(type()==='globe')ZGlobe.pulse()}}

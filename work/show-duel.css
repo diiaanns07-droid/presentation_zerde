@@ -69,6 +69,15 @@
   content:""; width:6cqw; height:1px; background:linear-gradient(90deg,transparent,#f1cc8ebf);
 }
 .duel .du-head:after { transform:rotate(180deg); }
+.duel[data-duel=live]:is([data-cheer="1"],[data-cheer="2"],[data-cheer="3"]) .du-head {
+ font-family:Georgia,serif;font-size:2.29cqw;letter-spacing:.086em;padding-left:.086em;
+ text-shadow:0 .12em .25em #000,0 0 .75em #cc8c47;color:#ffedbd;
+}
+.duel[data-duel=live] .du-legend .du-team {font-size:1.57cqw;letter-spacing:.225em;line-height:1.1}
+.duel .du-legend {transition:filter .54s}
+.duel[data-cheer="1"] .du-legend.du-left,.duel[data-cheer="2"] .du-legend.du-right,.duel[data-cheer="3"] .du-legend {
+ filter:drop-shadow(0 0 .8cqw #e09444aa);
+}
 .duel .du-versus {
   position:absolute; inset:0; display:grid; place-items:center;
   background:radial-gradient(ellipse 15% 24% at center,#e682213b,transparent);

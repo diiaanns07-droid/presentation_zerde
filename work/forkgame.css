@@ -157,6 +157,12 @@
   border-radius:1.24cqw 1.24cqw 0 0;
   font:700 1.82cqw/1 var(--ui,"Segoe UI",Arial,sans-serif);letter-spacing:.12em;text-transform:uppercase;
 }
+.fg-result{
+  position:absolute;top:.4cqw;left:1.3cqw;right:7cqw;height:5.48cqw;display:flex;align-items:center;
+  padding-left:2.2cqw;color:#ffefca;background:linear-gradient(110deg,#9b381f,#7b241a);
+  border-radius:.72cqw;font:600 2.25cqw/1.2 var(--ui,"Segoe UI",Arial,sans-serif);
+  letter-spacing:-.02em;opacity:0
+}
 .fg-close{font:400 3.45cqw/1 Arial,sans-serif}
 .fg-search{position:absolute;left:3cqw;top:11.28cqw;display:flex;align-items:flex-start;gap:1.89cqw}
 .fg-search svg{width:3.67cqw;height:3.67cqw;color:#86633c;margin-top:.82cqw}

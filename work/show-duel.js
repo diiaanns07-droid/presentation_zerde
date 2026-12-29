@@ -59,6 +59,61 @@
     draw(el, st, 6);
   }
 
+  // The spotlights follow the spoken invitation. These are cues, not a sound meter.
+  function cheer(el,st,t) {
+    const g=st.ctx, live=el.dataset.duel==='live', last=typeof variant!=='undefined'&&variant==='cat'?19:20;
+    const cue=!live||t<5||t>25.7?0:t<12?1:t<last?2:3;
+    if(st.cue!==cue) {
+      st.cue=cue;
+      const caption=el.querySelector('.du-head');
+      caption.textContent=['Финал','За Динару!','За Дану!','За обеих!'][cue];
+      el.dataset.cheer=cue;
+    }
+    if(!cue)return;
+    const start=[0,5,12,last][cue],end=[0,12,last,25.7][cue],at=t-start;
+    const soft=n=>{n=Math.min(1,Math.max(0,n));return n*n*(3-2*n)};
+    const opacity=soft(at/.32)*soft((end-t)/.38),both=cue===3;
+    for(let side=0;side<=1;side++) {
+      if(!both&&cue-1!==side)continue;
+      const color=side?'255,109,84':'65,255,196';
+      g.save();
+      if(side){g.translate(1280,0);g.scale(-1,1)}
+      g.globalCompositeOperation='lighter';
+      const beam=g.createRadialGradient(0,445,4,0,460,450);
+      beam.addColorStop(0,'rgba('+color+',.27)');beam.addColorStop(.7,'rgba('+color+',.04)');beam.addColorStop(1,'rgba('+color+',0)');
+      g.fillStyle=beam;g.globalAlpha=opacity*(.78+.22*Math.sin(at*4.4));g.fillRect(0,0,500,720);
+      // Three parabolic sprays of gold sparks at the outside edge of each portrait.
+      const gap=both?1.23:1.85;
+      const turn=Math.floor(at/gap);
+      for(let j=Math.max(0,turn-1);j<=turn;j++){
+        const age=at-j*gap;
+        for(let i=0;i<93;i++){
+          const f=st.flakes[(i+side*17+j*11)%st.flakes.length],p=age-.31*f.y,life=1.04+1.13*f.r;
+          if(p<=0||p>life)continue;
+          const v=270+380*f.r,offset=(f.x-.48)*155,s=15+29*j+14*Math.sin(j*1.6);
+          const x=s+offset*p+14*p*p,y=686-v*p+174*p*p;
+          if(y>717||x<0||x>218)continue;
+          const fade=opacity*soft(p/.1)*soft(1-p/life)*soft((222-x)/138);
+          g.globalAlpha=fade*(.56+.42*Math.sin(f.phase+t*12));g.lineCap='round';
+          g.lineWidth=.6+1.72*f.y;g.strokeStyle=i%3?'#ffd389':'#fffae4';
+          g.beginPath();g.moveTo(x,y);g.lineTo(x-(offset+p*28)*.021,y+(v-348*p)*.021);g.stroke();
+          if(i%8===0){g.fillStyle='#fec36f';g.globalAlpha=fade*.16;g.beginPath();g.arc(x,y,4.8,0,Math.PI*2);g.fill()}
+        }
+      }
+      // A travelling glint underlines each name and leads the applause.
+      const k=(at%gap)/gap,reach=soft(k/.76);
+      const x=102+420*reach, y=660;
+      g.globalAlpha=opacity*soft((1-k)/.38);
+      const trail=g.createLinearGradient(x-225,0,x,0);
+      trail.addColorStop(0,'#ea954000');trail.addColorStop(.82,'#fbd195bb');trail.addColorStop(1,'#fff7dd');
+      g.fillStyle=trail;g.fillRect(Math.max(104,x-224),y,Math.max(0,Math.min(224,x-104)),1.7);
+      const glint=g.createRadialGradient(x,y,0,x,y,26);
+      glint.addColorStop(0,'#fffbe8');glint.addColorStop(.13,'#ffdd92');glint.addColorStop(1,'#ff993000');
+      g.globalAlpha*=soft(at/.53);g.fillStyle=glint;g.fillRect(x-27,y-27,54,54);
+      g.restore()
+    }
+  }
+
   function draw(el, st, sec) {
     const { ctx, particles, sparks, flakes } = st;
     if (!ctx) return;
@@ -97,6 +152,7 @@
       }
     }
     ctx.globalAlpha=1;
+    cheer(el,st,sec);
   }
 
   function reset(el) {

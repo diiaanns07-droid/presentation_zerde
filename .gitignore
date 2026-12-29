@@ -17,6 +17,9 @@ work/*.onnx*
 work/speech-env/
 work/speak-cache/
 work/__pycache__/
+work/check-audio/
+work/Zerde_Cue.pdf
+work/Zerde_Points.pdf
 work/*.dat
 work/play-*.json
 work/*.log

@@ -4,9 +4,9 @@ const ZDuet=(()=>{
  const clamp=t=>min(1,max(0,t)), mix=(a,b,x)=>a+(b-a)*x
  const ramp=(a,b,v)=>{let u=clamp((v-a)/(b-a));return u*u*(3-2*u)}
  const centers=[333,1263], golden=['#ffb731','#ffeda3','#fcd79e','#f1971c','#ffe1b1'], green=['#ffda66','#a9ff9c','#f1e4a5','#84c396','#ffe1b1']
- let frame=0,layer=null,hostEl=null,sprites=null
+ let frame=0,layer=null,hostEl=null,sprites=null,repaint=null
  function stop(){
-  TVClock.stop(frame);frame=0;layer?.remove();layer=null
+  TVClock.stop(frame);frame=0;repaint=null;layer?.remove();layer=null
   if(hostEl){hostEl.classList.remove('hasref');hostEl.querySelectorAll('.warm').forEach(e=>e.classList.remove('warm'))}
   hostEl=null
  }
@@ -118,20 +118,22 @@ const ZDuet=(()=>{
     g.restore()
    }
   }
-  function loop(){
+  function render(){
    const t=getT(),pt=isEnd?points():[0,0],withPoints=pt[0]+pt[1]>0
-   const j=t<b1?0:t<b2?1:t<b3?2:3, key=j+'/'+pt.join('/')
+   const j=t<b1?0:t<b2?1:t<b3?2:3,decided=withPoints&&j>=2,key=j+'/'+pt.join('/')
    let useRef=!withPoints&&t>=b2-.3
    if(state!==key){
     if(isEnd)totals()
-    if(!withPoints){
-     h.textContent=(isEnd?['Сколько у «Мандаринов»?','А у «Оливье»?','За кого болел судья?','Аплодисменты обеим командам!']:['Левый стол, как вас зовут?','Правый стол, а вас?','Выберите капитанов','Ладони наготове!'])[j]
-     tagEl.textContent=(isEnd?['Капитаны, назовите счёт','Капитаны, назовите счёт','Мандарины или оливье?','Новый год без них никуда']:['Играют все за столом','Играют все за столом','Один верный ответ — один балл','Дальше играем на слух'])[j]
-     center.textContent=isEnd?'?':'VS'
+    else {
+     h.textContent=['Левый стол, как вас зовут?','Правый стол, а вас?','Выберите капитанов','Ладони наготове!'][j]
+     tagEl.textContent=['Играют все за столом','Играют все за столом','Один верный ответ — один балл','Дальше играем на слух'][j]
+     center.textContent='VS'
     }
-    if(!reduced)h.animate([{opacity:.14,transform:'translateY(-.9cqw)'},{opacity:1,transform:'translateY(0)'}],{duration:420,easing:'ease-out'})
-    clubs.forEach((e,i)=>e.classList.toggle('warm',withPoints?pt[i]===max(...pt):j===i||j===3))
-    if(state&&j>0)Foley(j===2?'shutter':'tap')
+    const changed=!state||state.split('/')[0]!==String(j)
+    if(!reduced&&changed)h.animate([{opacity:.14,transform:'translateY(-.9cqw)'},{opacity:1,transform:'translateY(0)'}],{duration:420,easing:'ease-out'})
+    clubs.forEach((e,i)=>e.classList.toggle('warm',decided?pt[i]===max(...pt):j===i||j===3))
+    if(state&&changed&&j>0)Foley(j===2?'shutter':'tap')
+    if(decided&&changed&&j===2&&!reduced)burst(105)
     state=key
    }
    const a=useRef?(reduced?1:ramp(b2-.13,b2+.66,t)):0
@@ -140,12 +142,16 @@ const ZDuet=(()=>{
    ref.style.transform='translateY('+((1-a)*108+(.55+k*.55)*a)+'%) rotate('+(a*(k*.9+side*1.32))+'deg)'
    for(const v of rings)v.style.transform='scaleX('+(!useRef?0:reduced?1:ramp(b2-.36,b2+.23,t))+')'
    if(!reduced&&t-prev>=1/50){
-    const tone=i=>withPoints?(pt[i]===max(...pt)?1:.23):.19+.81*(j===3||j===i?1:.06)
+    const tone=i=>decided?(pt[i]===max(...pt)?1:.23):.19+.81*(j===3||j===i?1:.06)
     paint(t,tone(0),tone(1),a);prev=t
    }
-   if(t<scene.len+.15)frame=reduced?TVClock.delay(loop,115):TVClock.frame(loop)
+   return t<scene.len+.15
   }
+  function loop(){
+   if(render())frame=reduced?TVClock.delay(loop,115):TVClock.frame(loop)
+  }
+  repaint=()=>{prev=-1;render()}
   loop()
  }
- return {start,stop}
+ return {start,stop,refresh:()=>repaint?.()}
 })()

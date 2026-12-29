@@ -15,5 +15,10 @@
 .refTop {clip-path:inset(54% 0 0 0);background:radial-gradient(ellipse at 50% 50%,transparent 61%,#ffe6b8 65%,#a75318 68%,#ffeeab 69%,transparent 72%)}
 .jobstamp {opacity:0;position:absolute;left:6.5%;top:73%;z-index:8;padding:.62cqw 1.4cqw;font:900 2.1cqw/1.18 var(--ui);letter-spacing:.046em;color:#ffd99a;box-shadow:inset 0 0 .15em #eeb76775,0 .37em .37em #0d070333;border:.34cqw double #ffcf92;border-radius:.3cqw;background:#671e13ed;transform:rotate(-5deg)}
 #stage .on.outro .jobstamp{animation:teamStamp .63s .2s both}
+#stage .winner .badgeFlight{position:absolute;z-index:5;left:74.77%;top:58.6%;width:18.5%;aspect-ratio:360/392;pointer-events:none;opacity:0;transform-origin:50% 50%}
+#stage .badgeFlight canvas{width:100%;display:block;filter:drop-shadow(.23cqw .43cqw .37cqw #160400ba)}
+#stage .badgeFlight .sparkCore{position:absolute;width:27%;top:11%;left:57%;aspect-ratio:1;pointer-events:none;border-radius:50%;background:radial-gradient(closest-side,#fffef9 0%,#fff8b890 12%,transparent 100%);mix-blend-mode:screen}
+#stage .badgeFlight .sparkCore:before,#stage .badgeFlight .sparkCore:after{content:"";position:absolute;inset:0;background:#fffbd0;clip-path:polygon(50% 0,54% 46%,100% 50%,54% 54%,50% 100%,46% 54%,0 50%,46% 46%)}
+#stage .badgeFlight .sparkCore:after{transform:scale(.6) rotate(45deg);background:#fff}
 @keyframes teamStamp{0%{opacity:0;transform:translate(12%,-30%) scale(2.7) rotate(13deg)}67%{opacity:1;transform:scale(.94) rotate(-6deg)}100%{opacity:1;transform:rotate(-5deg)}}
 @media(prefers-reduced-motion:reduce){#stage .on.outro .jobstamp{animation:none;opacity:1}#stage :is(.teams,.score) .club{transition:none}}

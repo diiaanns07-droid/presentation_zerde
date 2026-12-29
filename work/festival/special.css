@@ -1,7 +1,19 @@
 /* Separate, time-coded programme inserts for Zerde TV */
 #stage section .festival-canvas{pointer-events:none;position:absolute;inset:0;width:100%;height:100%;z-index:0;display:block}
 #stage .cinefind .festival-canvas{z-index:11}
+#stage .box.zfeature .back{animation:none;transform:none}
+#stage .box.zfeature .festival-canvas{z-index:2}
+#stage .box .labels>div:nth-child(3){margin-left:.58cqw;width:16.86cqw;font-size:2.05cqw}
+#stage .hold.zfeature .centered{z-index:3;text-shadow:0 .14cqw 1cqw #16000e}
+#stage section.winner.zfeature.on{transition:none}
+#stage .winner.zfeature .festival-canvas{z-index:12}
 #stage .gift.zfeature .festival-canvas{z-index:3}
+#stage .gift.lit.box-take{background:radial-gradient(ellipse 39% 14% at 72% 92%,#61341570 0%,transparent 76%),radial-gradient(ellipse 43% 85% at 72% 49%,#593525 0%,#20080c 77%,#100407 100%)}
+#stage .gift.lit.box-take.on .back{animation:unwrap-light 29s var(--box-clock) ease-out both}
+#stage .gift.lit.box-take.on .copy h1{animation-delay:calc(2.93s + var(--box-clock))}
+#stage .gift.lit.box-take.on .copy p{animation-delay:calc(3.55s + var(--box-clock))}
+#stage .gift.lit.box-take.on .for{animation-delay:calc(4.27s + var(--box-clock))}
+@keyframes unwrap-light{0%,9.83%{opacity:0;scale:1.03;filter:brightness(.73)}11.62%{opacity:1;scale:1.02;filter:brightness(1.1)}15%{opacity:1;scale:1;filter:brightness(1)}100%{opacity:1;scale:1.04;filter:brightness(1)}}
 #stage .menu.zfeature .receipt{left:70.2%;width:51.8cqw;height:39.4cqw;padding:3.1cqw 2.65cqw;z-index:2}
 #stage .menu.zfeature .receipt h1{font-size:4.18cqw;margin-bottom:1.5cqw}
 #stage .menu.zfeature .receipt .row{grid-template-columns:40% 60%;font-size:1.58cqw;height:5.6cqw;line-height:1.2;column-gap:.36cqw}
@@ -11,9 +23,19 @@
 #stage .toastgame.zfeature .headline{top:34%;width:47%}
 #stage .outro.zfeature .outdark{z-index:1;background:linear-gradient(90deg,#030c19bd,#0715225e 42%,transparent 70%)}
 #stage .outro.zfeature .lastPair,#stage .outro.zfeature .lastLine{z-index:2;opacity:0;visibility:hidden;animation:none;transition:opacity 1.3s,visibility 0s 1.3s}
+#stage .outro.zfeature.clock-intro :is(.lastPair,.lastLine){transition:none}
 #stage .outro.zfeature.finale-photos .lastPair,#stage .outro.zfeature.finale-photos .lastLine{opacity:1;visibility:visible;transition-delay:0s}
 #stage .outro.zfeature .lastPair{position:absolute;inset:0}
 #stage .outro.zfeature .lastLine{bottom:13%}
+#stage .outro.zfeature .postscript{transition:top 1.7s var(--ease)}
+#stage .outro.zfeature .jobstamp{transition:left 1.28s 1.7s var(--ease),top 1.28s 1.7s var(--ease),font-size .7s 1.8s var(--ease)}
+#stage .outro.zfeature.finale-card .jobstamp{left:52%;top:81%;font-size:1.57cqw}
+/* Move the group pictures while they are out of frame. Keep the pyrotechnic date and the cat clear. */
+#stage .outro.zfeature.finale-card .postscript{top:23.2%}
+#stage .outro.zfeature.finale-card .lastPair figure:first-child{left:5.3%;top:64.4%;width:29.3cqw}
+#stage .outro.zfeature.finale-card .lastPair figure+figure{left:32.8%;top:66.1%;width:15.7cqw}
+#stage .outro.zfeature.finale-card .lastLine{left:3.15%;width:46.5%;bottom:5.55%;font-size:1.86cqw;text-shadow:0 1px 5px #020a12,0 0 .4cqw #020a12}
+#stage:has(.spoken-line.up) .outro.zfeature.finale-card .lastLine{opacity:0;transition:opacity .13s}
 #stage .on.zstudio .back{filter:none;animation:none;background-size:cover;background-position:center}
 #stage .gift .zride{position:absolute;pointer-events:none;inset:0;background-size:cover;background-position:center;opacity:0;visibility:hidden;z-index:7;transition:opacity .48s,visibility 0s .48s}
 #stage .gift .zride.show{opacity:1;visibility:visible;transition-delay:0s}

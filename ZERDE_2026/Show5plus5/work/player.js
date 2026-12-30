@@ -33,41 +33,93 @@ function alertLine(msg,sec=1250){
  clearTimeout(scheduled);scheduled=setTimeout(()=>elem('msg').style.opacity='0',sec)
 }
 let ctx,bus,music=null,cache={},fx=[],gain=.9,silent=false,custom=null,customLabel=''
-// Optional user recordings. Only check files beside this downloaded presentation.
+// Only files supplied locally for this performance. No remote player or network fetch.
 const library=[]
+const supportedFiles=[
+ [27,['Last Christmas.mp3','01.mp3','01.m4a','01.wav','Mix.mp3','Mix.m4a']],
+ [233,['All I Want for Christmas Is You.mp3','02.mp3','02.m4a','02.wav']],
+ [450,['Jana jyl.mp3','03.mp3','03.m4a','03.wav','Final.mp3']]
+]
+function sourceRow(cue,el){
+ const item={cue,el,ok:false,playing:false,failed:false,amp:0,i:0,a0:0,dur:0,begin:0,to:0,trim:1}
+ el.preload='auto';el.loop=true;el.volume=0;library.push(item)
+ el.addEventListener('loadeddata',()=>{item.ok=true;if(ctx&&active>3)updateLocal(list[active])})
+ return item
+}
 if(typeof location!=='undefined'&&location.protocol==='file:'&&typeof Audio==='function'){
- for(const [cue,files] of [[27,['Last Christmas.mp3','01.mp3','01.m4a']],[300,['Jingle Bell Rock.mp3','03.mp3','03.m4a']],[420,['Final.mp3','02.mp3','02.m4a','All I Want for Christmas Is You.mp3']]]){
-  const el=new Audio(),row={cue,el,ok:false,playing:false,failed:false,amp:0,i:0}
-  library.push(row)
-  el.preload='auto';el.loop=true;el.volume=0
-  el.addEventListener('loadeddata',()=>{row.ok=true;if(ctx&&active>3)updateLocal(list[active])})
-  el.addEventListener('error',()=>{row.ok=false;row.failed=false;row.playing=false;row.i++;if(files[row.i])el.src='./'+encodeURIComponent(files[row.i])})
-  el.src='./'+encodeURIComponent(files[0])
+ for(const [cue,files] of supportedFiles){
+  const e=sourceRow(cue,new Audio())
+  e.el.addEventListener('error',()=>{e.ok=false;e.failed=false;e.playing=false;e.i++;if(files[e.i])e.el.src='./'+encodeURIComponent(files[e.i])})
+  e.el.src='./'+encodeURIComponent(files[0])
  }
 }
+function cueFade(e,to,duration){
+ e.a0=e.amp;e.to=to;e.dur=duration;e.begin=ctx.currentTime
+}
 function updateLocal(s){
- let want=s.i<4||custom?null:library.findLast(e=>e.ok&&!e.failed&&s.start>=e.cue)
- for(let e of library){
+ const want=s.i<4||custom?null:library.findLast(e=>e.ok&&!e.failed&&s.start>=e.cue)
+ const crossing=library.some(a=>a.playing&&a!==want)
+ for(const e of library){
+  if(s.i<4||custom){
+   e.el.volume=0;e.el.pause();e.playing=false;e.amp=e.to=0;e.dur=0
+   continue
+  }
   if(e===want&&e.playing)continue
   if(e===want){
-   e.el.volume=0;e.el.currentTime=0;e.amp=0;e.playing=true
-   e.el.play().catch(()=>{e.playing=false;e.failed=true})
-  }else if(e.playing){e.playing=false;if(s.i<4)e.el.pause()}
+   e.el.volume=0;e.el.currentTime=0;e.playing=true
+   cueFade(e,1,crossing?7.2:2.65)
+   e.el.play().catch(()=>{e.playing=false;e.failed=true;e.amp=0;e.to=0})
+  }else if(e.playing){e.playing=false;cueFade(e,0,7.2)}
  }
 }
 function volumeLocal(s,q,level){
  let on=false
- for(let e of library){
+ for(const e of library){
   if(!e.ok)continue
-  let v=e.playing&&!silent&&s.i>=4?(s.i>=album?.20:.15)*gain*level:0
-  if(s.id==='burn')v*=Math.min(1,Math.max(0,(q-1.1)/2.3))
-  e.amp+=(v-e.amp)*.075
-  e.el.volume=Math.min(1,Math.max(0,e.amp))
+  let p=e.dur?Math.max(0,Math.min(1,(ctx.currentTime-e.begin)/e.dur)):1
+  const k=Math.sin(.5*Math.PI*p),j=Math.cos(.5*Math.PI*p)
+  e.amp=Math.hypot(e.a0*j,e.to*k)
+  if(p>=1)e.amp=e.to
+  const albumGain=.15+.048*Math.min(1,Math.max(0,(s.start+q-298)/6))
+  e.el.volume=silent||s.i<4?0:Math.max(0,Math.min(.52,e.amp*albumGain*gain*level*e.trim))
   if(e.playing)on=true
-  if(!e.playing&&e.amp<.0003&&!e.el.paused)e.el.pause()
+  if(!e.playing&&e.amp<.0001&&!e.el.paused)e.el.pause()
  }
  return on
 }
+function loadSlot(name) {
+ let n=name.toLowerCase().replace(/[\s_.,'’\-()]/g,'')
+ if(/^(01|1)(mp3|wav|m4a|ogg|flac)$|wham|lastchristmas|^mix/.test(n))return 0
+ if(/^(02|2)(mp3|wav|m4a|ogg|flac)$|mariah|alliwant|кэри/.test(n))return 1
+ if(/^(03|3)(mp3|wav|m4a|ogg|flac)$|2rar|turar|janaj|жаңа|жанаж|тұрар/.test(n))return 2
+ return -1
+}
+async function localFiles(items){
+ if(!items.length)return
+ beginAudio();if(!ctx)return
+ const picked=new Set()
+ for(const [n,f] of Array.from(items).entries()){
+  let slot=loadSlot(f.name)
+  if(slot<0)slot=n
+  if(slot>2||picked.has(slot))continue
+  const e=library[slot];if(!e)continue
+  try{
+   const data=await ctx.decodeAudioData(await f.arrayBuffer())
+   const samples=data.getChannelData(0),step=Math.floor(data.sampleRate*.4),blocks=[]
+   for(let t=0;t+step<samples.length;t+=step){let n=0;for(let i=t;i<t+step;i+=6)n+=samples[i]*samples[i];blocks.push(Math.sqrt(6*n/step))}
+   blocks.sort((a,b)=>a-b)
+   const loud=blocks[Math.floor(.8*blocks.length)]||.16
+   e.trim=Math.min(2.4,Math.max(.35,.16/loud))
+   e.el.pause();e.amp=e.to=0;e.failed=false;e.ok=e.playing=false
+   if(e.url)URL.revokeObjectURL(e.url)
+   e.url=URL.createObjectURL(f);e.el.src=e.url;e.el.load()
+   picked.add(slot)
+  }catch(err){alertLine('Не удалось прочитать '+f.name,3500)}
+ }
+ if(picked.size){custom=null;customLabel='';alertLine('Музыка подключена · '+picked.size,1800)}
+}
+document.addEventListener('dragover',e=>e.preventDefault())
+document.addEventListener('drop',e=>{e.preventDefault();localFiles(e.dataTransfer.files)})
 
 const trackFor=n=>a.tracks.findLast(c=>list[n].start>=list.find(x=>x.id===c.page).start)
 function beginAudio(){
@@ -134,7 +186,7 @@ function playMusic(s,time,restart){
  const volume=k==='local'?.17:c.gain
  node.gain.value=0
  node.gain.setValueAtTime(0,play);node.gain.linearRampToValueAtTime(volume,play+(s.id==='ad'?2.55:s.id==='burn'?1.42:c.page==='london'?.53:1.15))
- dyn.gain.value=levelAt(s.id,time)
+ dyn.gain.value=library.some(e=>e.playing)?0:levelAt(s.id,time)
  src.start(play,seek%buf.duration)
  music={src,node,dyn,page:c.page,k}
  }).catch(e=>alertLine('Не удалось открыть музыку. Нажмите R для повтора.',3400))
@@ -154,11 +206,11 @@ function setPaused(on){
  paused=on
  if(on){
  held=now()-at
- if(ctx)ctx.suspend();for(let e of library)if(e.playing)e.el.pause()
+ if(ctx)ctx.suspend();for(let e of library)if(!e.el.paused)e.el.pause()
  if(active===4)flame.pause()
  }else{
  at=now()-held
- if(ctx)ctx.resume();for(let e of library)if(e.playing)e.el.play().catch(()=>e.playing=false)
+ if(ctx)ctx.resume();for(let e of library)if(e.playing||e.amp>.0001)e.el.play().catch(()=>e.playing=false)
  if(active===4&&held<6)flame.play().catch(()=>{})
  }
  elem('pause').hidden=!paused||!help.hidden
@@ -223,7 +275,7 @@ function update(){
  let level=levelAt(s.id,q);const external=volumeLocal(s,q,level)
  if(music&&ctx)music.dyn.gain.setTargetAtTime(external?0:level,ctx.currentTime,external?.18:.11)
  frame=t||.001
- if(done&&active===last){mode=false;if(music){drop(music,.08);music=null}for(let a of library)if(a.playing){a.el.pause();a.playing=false}}
+ if(done&&active===last){mode=false;if(music){drop(music,.08);music=null}for(let a of library){a.el.pause();a.playing=false;a.amp=a.to=a.dur=0}}
  lamp.hidden=mode||!done||active<4||active>=album
  }
 }

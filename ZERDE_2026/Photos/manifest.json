@@ -1,0 +1,301 @@
+[
+  {
+    "id": "frost31",
+    "title": "Аяз Ата и Снегурочки",
+    "original": [
+      "Originals/P31.jpg"
+    ],
+    "image": "Art/frost31.jpg",
+    "width": 1600,
+    "height": 1200,
+    "staged": true,
+    "note": "Лица из исходного снимка. Сгенерированы костюмы и реквизит.",
+    "proof": "Proofs/frost31.jpg"
+  },
+  {
+    "id": "beach31",
+    "title": "Офис у моря",
+    "original": [
+      "Originals/P31.jpg"
+    ],
+    "image": "Art/beach31.jpg",
+    "width": 1600,
+    "height": 1200,
+    "staged": true,
+    "note": "Лица из исходного снимка. Сгенерированы костюмы и реквизит.",
+    "proof": "Proofs/beach31.jpg"
+  },
+  {
+    "id": "kimono31",
+    "title": "Команда в кимоно",
+    "original": [
+      "Originals/P31.jpg"
+    ],
+    "image": "Art/kimono31.jpg",
+    "width": 1600,
+    "height": 1200,
+    "staged": true,
+    "note": "Лица из исходного снимка. Сгенерированы костюмы и реквизит.",
+    "proof": "Proofs/kimono31.jpg"
+  },
+  {
+    "id": "ice11",
+    "title": "Алматы в зимнем бархате",
+    "original": [
+      "Originals/P11.jpg"
+    ],
+    "image": "Art/ice11.jpg",
+    "width": 900,
+    "height": 1600,
+    "staged": true,
+    "note": "Лица из исходного снимка. Сгенерированы костюмы и реквизит.",
+    "proof": "Proofs/ice11.jpg"
+  },
+  {
+    "id": "surprise",
+    "title": "Сюрприз за спиной",
+    "original": [
+      "Originals/P10.jpg"
+    ],
+    "image": "Art/surprise.jpg",
+    "width": 979,
+    "height": 1280,
+    "staged": true,
+    "note": "Исходные лица поверх праздничной постановки.",
+    "proof": null
+  },
+  {
+    "id": "dining",
+    "title": "Вагон-ресторан",
+    "original": [
+      "Originals/P10.jpg"
+    ],
+    "image": "Art/dining.jpg",
+    "width": 979,
+    "height": 1280,
+    "staged": true,
+    "note": "Исходные лица поверх праздничной постановки.",
+    "proof": null
+  },
+  {
+    "id": "pile",
+    "title": "Спрятался за подарками",
+    "original": [
+      "Originals/T03.jpg"
+    ],
+    "image": "Art/pile.jpg",
+    "width": 1200,
+    "height": 1600,
+    "staged": true,
+    "note": "Исходные лица поверх праздничной постановки.",
+    "proof": null
+  },
+  {
+    "id": "penguins",
+    "title": "Двое на коньках",
+    "original": [
+      "Originals/T03.jpg"
+    ],
+    "image": "Art/penguins.jpg",
+    "width": 1200,
+    "height": 1600,
+    "staged": true,
+    "note": "Исходные лица поверх праздничной постановки.",
+    "proof": null
+  },
+  {
+    "id": "press",
+    "title": "Красная дорожка",
+    "original": [
+      "Originals/P04.jpg"
+    ],
+    "image": "Art/press.jpg",
+    "width": 1179,
+    "height": 1553,
+    "staged": true,
+    "note": "Оригинальная фотография. Сценический реквизит добавлен отдельно от лица.",
+    "proof": null
+  },
+  {
+    "id": "liberty",
+    "title": "Статуя повторяет позу",
+    "original": [
+      "Originals/P01.jpg"
+    ],
+    "image": "Art/liberty.jpg",
+    "width": 1200,
+    "height": 1600,
+    "staged": true,
+    "note": "Оригинальная фотография. Сценический реквизит добавлен отдельно от лица.",
+    "proof": null
+  },
+  {
+    "id": "goose",
+    "title": "Ещё один участник съёмки",
+    "original": [
+      "Originals/P01.jpg"
+    ],
+    "image": "Art/goose.jpg",
+    "width": 1200,
+    "height": 1600,
+    "staged": true,
+    "note": "Оригинальная фотография. Сценический реквизит добавлен отдельно от лица.",
+    "proof": null
+  },
+  {
+    "id": "japan",
+    "title": "У зонтика появился второй хозяин",
+    "original": [
+      "Originals/P07.jpg"
+    ],
+    "image": "Art/japan.jpg",
+    "width": 1103,
+    "height": 1600,
+    "staged": true,
+    "note": "Оригинальная фотография. Сценический реквизит добавлен отдельно от лица.",
+    "proof": null
+  },
+  {
+    "id": "suitcases",
+    "title": "Орынтай и гора чемоданов",
+    "original": [
+      "Originals/W08.jpg"
+    ],
+    "image": "Art/suitcases.jpg",
+    "width": 590,
+    "height": 787,
+    "staged": true,
+    "note": "Оригинальная фотография. Сценический реквизит добавлен отдельно от лица.",
+    "proof": null
+  },
+  {
+    "id": "goat",
+    "title": "Компания в Чарыне",
+    "original": [
+      "Originals/W11.jpg"
+    ],
+    "image": "Art/goat.jpg",
+    "width": 960,
+    "height": 1280,
+    "staged": true,
+    "note": "Оригинальная фотография. Сценический реквизит добавлен отдельно от лица.",
+    "proof": null
+  },
+  {
+    "id": "teddy",
+    "title": "Самый маленький гость Montik",
+    "original": [
+      "Originals/T10.jpg"
+    ],
+    "image": "Art/teddy.jpg",
+    "width": 1066,
+    "height": 1600,
+    "staged": true,
+    "note": "Оригинальная фотография. Сценический реквизит добавлен отдельно от лица.",
+    "proof": null
+  },
+  {
+    "id": "swiss",
+    "title": "На альпийском лугу",
+    "original": [
+      "Originals/W24.jpg"
+    ],
+    "image": "Art/swiss.jpg",
+    "width": 547,
+    "height": 972,
+    "staged": true,
+    "note": "Оригинальная фотография. Сценический реквизит добавлен отдельно от лица.",
+    "proof": null
+  },
+  {
+    "id": "kym",
+    "title": "Чайка на отдыхе",
+    "original": [
+      "Originals/W27.jpg"
+    ],
+    "image": "Art/kym.jpg",
+    "width": 960,
+    "height": 1280,
+    "staged": true,
+    "note": "Оригинальная фотография. Сценический реквизит добавлен отдельно от лица.",
+    "proof": null
+  },
+  {
+    "id": "az0",
+    "title": "Азамат аға без бороды",
+    "original": [
+      "Originals/P13.jpg"
+    ],
+    "image": "Art/az0.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Художественный вариант. Показывать в паре с оригиналом, черты лица могут отличаться.",
+    "proof": null
+  },
+  {
+    "id": "az1",
+    "title": "Азамат аға с длинной бородой",
+    "original": [
+      "Originals/P13.jpg"
+    ],
+    "image": "Art/az1.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Художественный вариант. Показывать в паре с оригиналом, черты лица могут отличаться.",
+    "proof": null
+  },
+  {
+    "id": "dad",
+    "title": "Праздничная борода",
+    "original": [
+      "Originals/P13.jpg"
+    ],
+    "image": "Art/dad.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Художественный вариант. Показывать в паре с оригиналом, черты лица могут отличаться.",
+    "proof": null
+  },
+  {
+    "id": "toys",
+    "title": "Магазин Montik",
+    "original": [
+      "Originals/T10.jpg"
+    ],
+    "image": "Art/toys.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Художественный вариант. Показывать в паре с оригиналом, черты лица могут отличаться.",
+    "proof": null
+  },
+  {
+    "id": "sleigh",
+    "title": "Семиместные сани",
+    "original": [
+      "Originals/P21.jpg"
+    ],
+    "image": "Art/sleigh.jpg",
+    "width": 1024,
+    "height": 1536,
+    "staged": true,
+    "note": "Художественный вариант. Показывать в паре с оригиналом, черты лица могут отличаться.",
+    "proof": null
+  },
+  {
+    "id": "snowgirl",
+    "title": "Снегурочка на перроне",
+    "original": [
+      "Originals/P16.jpg"
+    ],
+    "image": "Art/snowgirl.jpg",
+    "width": 1024,
+    "height": 1536,
+    "staged": true,
+    "note": "Художественный вариант. Показывать в паре с оригиналом, черты лица могут отличаться.",
+    "proof": null
+  }
+]

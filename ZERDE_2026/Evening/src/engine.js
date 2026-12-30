@@ -22,14 +22,14 @@ const cue=i=>{while(i>=0&&SC[i].m===undefined)i--;return i<0?null:{i,c:SC[i].m||
 function stopMusic(f){if(!cur)return;const c=cur,t=ac.currentTime;cur=null;try{for(const v of c.v){v.g.gain.cancelScheduledValues(t);v.g.gain.setValueAtTime(v.g.gain.value,t);v.g.gain.linearRampToValueAtTime(0,t+f);v.s.stop(t+f+.05)}}catch(e){}}
 function startMusic(q,late){
  const c=q.c,me=cur={i:q.i,k:c.k,v:[]},t0=ac.currentTime
- const one=(k,G)=>dec(k).then(b=>{if(cur!==me)return
-  const s=ac.createBufferSource(),v=ac.createGain(),L=D.loops[k];s.buffer=b;s.loop=!c.once;if(L){s.loopStart=L[0];s.loopEnd=L[1]}
-  const t=Math.max(ac.currentTime+.02,t0+(late?0:c.delay||0)),f=c.f||.05;v.gain.setValueAtTime(0,ac.currentTime);v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(G,t+f)
-  if(c.radio&&!late){const hp=ac.createBiquadFilter(),lp=ac.createBiquadFilter(),m=ac.createGain(),r=ac.createGain(),d=ac.createGain();m.channelCount=1;m.channelCountMode='explicit';hp.type='highpass';hp.frequency.value=480;lp.type='lowpass';lp.frequency.value=2500
+ const one=(k,G,o=c)=>dec(k).then(b=>{if(cur!==me)return
+  const s=ac.createBufferSource(),v=ac.createGain(),L=D.loops[k];s.buffer=b;s.loop=!o.once;if(L){s.loopStart=L[0];s.loopEnd=L[1]}
+  const t=Math.max(ac.currentTime+.02,t0+(late&&o===c?0:o.delay||0)),f=o.f||.05;v.gain.setValueAtTime(0,ac.currentTime);v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(G,t+f)
+  if(o.radio&&!late){const hp=ac.createBiquadFilter(),lp=ac.createBiquadFilter(),m=ac.createGain(),r=ac.createGain(),d=ac.createGain();m.channelCount=1;m.channelCountMode='explicit';hp.type='highpass';hp.frequency.value=480;lp.type='lowpass';lp.frequency.value=2500
    s.connect(m).connect(hp).connect(lp).connect(r).connect(v);s.connect(d).connect(v);r.gain.setValueAtTime(1.25,t+3.2);r.gain.linearRampToValueAtTime(0,t+6.2);d.gain.setValueAtTime(0,t+3.2);d.gain.linearRampToValueAtTime(1,t+6.2)}
   else s.connect(v)
-  v.connect(mus);s.start(t,c.at||0);me.v.push({s,g:v})}).catch(e=>console.error(e))
- one(c.k,c.g??.7);if(c.hearth)one('hearth',.5)
+  v.connect(mus);s.start(t,o.at||0);me.v.push({s,g:v})}).catch(e=>console.error(e))
+ one(c.k,c.g??.7);if(c.hearth)one('hearth',.5);if(c.then)one(c.then.k,c.then.g,c.then)
 }
 function sound(i,off,fresh){if(!ac)return;const s=SC[i],q=cue(i)
  if(!q||!q.c)stopMusic(s.mf??.35);else if(!cur||cur.i!==q.i){stopMusic(s.mf??Math.max(.25,Math.min(1.6,q.c.f||.4)));startMusic(q,q.i!==i)}
@@ -38,7 +38,7 @@ function sound(i,off,fresh){if(!ac)return;const s=SC[i],q=cue(i)
  const G=gen;for(const [k,at,v] of s.x||[])dec(k).then(b=>{if(G!==gen)return;const a=ac.createBufferSource(),y=ac.createGain();a.buffer=b;if(k==='ring')a.loop=true;y.gain.value=v;a.connect(y).connect(comp);a.start(Math.max(ac.currentTime,t+at-off));fx.push({s:a,g:y})}).catch(e=>console.error(e))
 }
 function shot(k,v=1){if(!ac)return;dec(k).then(b=>{const a=ac.createBufferSource(),y=ac.createGain();a.buffer=b;y.gain.value=v;a.connect(y).connect(comp);a.start();fx.push({s:a,g:y})})}
-function ahead(){for(let j=1;j<4;j++)if(SC[n+j])need(SC[n+j]).forEach(load);if(!ac)return;const keep=new Set();for(let j=0;j<9;j++){const q=SC[n+j]&&cue(n+j);if(q?.c){keep.add(q.c.k);if(j<5)dec(q.c.k)}}for(const k of D.beds)if(buf[k]&&!keep.has(k))delete buf[k]}
+function ahead(){for(let j=1;j<4;j++)if(SC[n+j])need(SC[n+j]).forEach(load);if(!ac)return;const keep=new Set();for(let j=0;j<9;j++){const q=SC[n+j]&&cue(n+j);if(q?.c){keep.add(q.c.k);if(q.c.then)keep.add(q.c.then.k);if(j<5)dec(q.c.k)}}for(const k of D.beds)if(buf[k]&&!keep.has(k))delete buf[k]}
 // ── вёрстка
 const el=h=>{const d=document.createElement('div');d.innerHTML=h;return d.firstElementChild}
 const bg=(k,s='')=>`background-image:url(${src(k)});${s}`

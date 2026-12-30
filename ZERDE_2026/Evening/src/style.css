@@ -17,7 +17,7 @@ html,body{height:100%;background:#040706;overflow:hidden;cursor:none;user-select
 @keyframes up{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
 h2{font:800 94px/1.03 Alegreya,Georgia,serif;letter-spacing:-.012em;text-wrap:balance;font-variant-numeric:lining-nums}
 .k{font:600 35px/1.25 Golos;color:var(--gold);letter-spacing:.01em}
-.p{font:400 45px/1.32 Golos;color:#fdebcb;text-wrap:pretty}
+.p{font:400 45px/1.32 Golos;color:#fdebcb;text-wrap:balance}
 .grad{position:absolute;left:0;right:0;bottom:0;height:620px;background:linear-gradient(#0000,#040a08b0 48%,#040a08ee 88%)}
 .cap{position:absolute;left:104px;right:300px;bottom:78px;text-shadow:0 3px 28px #000b}.cap .p{margin-top:14px}.cap .k{margin-bottom:10px}
 .fm{position:absolute;right:40px;top:30px;font:500 23px Golos;color:#fffd;text-shadow:0 1px 9px #000;z-index:3}
@@ -39,7 +39,7 @@ h2{font:800 94px/1.03 Alegreya,Georgia,serif;letter-spacing:-.012em;text-wrap:ba
 .mini{position:absolute;right:70px;bottom:64px;width:236px;height:300px;z-index:2}.mini.pr{padding:11px 11px 46px}.mini.pr u{font-size:30px;bottom:5px}
 /* луч на общем селфи */
 .spw{position:absolute;inset:0;animation:sp 11s var(--h) ease-out both}@keyframes sp{from{transform:scale(.84)}to{transform:scale(1)}}
-.spw img{position:absolute;transform-origin:0 0}
+.spw img{filter:brightness(1.16);position:absolute;transform-origin:0 0}
 /* отчёт */
 .rep{background:#fff;color:#1b2f4a;font-family:"Segoe UI",Arial,sans-serif;animation:none}
 .rep .top{position:absolute;left:0;right:0;top:0;height:24px;background:#1d416d}

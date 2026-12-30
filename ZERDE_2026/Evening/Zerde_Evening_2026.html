@@ -35,7 +35,7 @@ html,body{height:100%;background:#040706;overflow:hidden;cursor:none;user-select
 @keyframes up{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
 h2{font:800 94px/1.03 Alegreya,Georgia,serif;letter-spacing:-.012em;text-wrap:balance;font-variant-numeric:lining-nums}
 .k{font:600 35px/1.25 Golos;color:var(--gold);letter-spacing:.01em}
-.p{font:400 45px/1.32 Golos;color:#fdebcb;text-wrap:pretty}
+.p{font:400 45px/1.32 Golos;color:#fdebcb;text-wrap:balance}
 .grad{position:absolute;left:0;right:0;bottom:0;height:620px;background:linear-gradient(#0000,#040a08b0 48%,#040a08ee 88%)}
 .cap{position:absolute;left:104px;right:300px;bottom:78px;text-shadow:0 3px 28px #000b}.cap .p{margin-top:14px}.cap .k{margin-bottom:10px}
 .fm{position:absolute;right:40px;top:30px;font:500 23px Golos;color:#fffd;text-shadow:0 1px 9px #000;z-index:3}
@@ -57,7 +57,7 @@ h2{font:800 94px/1.03 Alegreya,Georgia,serif;letter-spacing:-.012em;text-wrap:ba
 .mini{position:absolute;right:70px;bottom:64px;width:236px;height:300px;z-index:2}.mini.pr{padding:11px 11px 46px}.mini.pr u{font-size:30px;bottom:5px}
 /* луч на общем селфи */
 .spw{position:absolute;inset:0;animation:sp 11s var(--h) ease-out both}@keyframes sp{from{transform:scale(.84)}to{transform:scale(1)}}
-.spw img{position:absolute;transform-origin:0 0}
+.spw img{filter:brightness(1.16);position:absolute;transform-origin:0 0}
 /* отчёт */
 .rep{background:#fff;color:#1b2f4a;font-family:"Segoe UI",Arial,sans-serif;animation:none}
 .rep .top{position:absolute;left:0;right:0;top:0;height:24px;background:#1d416d}
@@ -127,7 +127,7 @@ const SC=[
 {t:'spot',who:51,h:'Уасима',p:'Кроссовер, о котором давно мечтала, теперь стоит у дома.',d:8},
 {t:'pr',i:['W23'],h:'Индира',p:'Вернулась из декрета, купила родителям квартиру, а себе белый кроссовер.',d:9,x:[['keys',.8,.45]]},
 {t:'pr',i:['W14','W15','W16'],h:'Гульмира: 1 500 километров за рулём',p:'Четыре дня в Урджаре. А дома уже новая квартира и свой первоклассник.',d:10},
-{t:'full',i:'house',h:'Ерлан аға и Дана построили дом',p:'Свет в окнах уже горит',d:9.5,nofm:1,fy:50},
+{t:'full',i:'house',sn:1,h:'Ерлан аға и Дана построили дом',p:'Свет в окнах уже горит',d:9.5,nofm:1,fy:50},
 {t:'full',i:'sol-sport-02',h:'Вес взят!',p:'Ключи от новых квартир, домов и машин',d:8.5,tr:'flash',fy:18,x:[['snap',0,.7],['keys',.4,.8]]},
 // ───── 19:00
 {ch:'19:00 Кастинг',t:'clock',a:[18,0],b:[19,0],bg:'frostman',h:'Кастинг на Деда Мороза',p:'Настоящий опаздывает, выбираем из своих',d:7,m:{k:'swing',g:.72,f:1.2}},
@@ -151,14 +151,14 @@ const SC=[
 {t:'flip',a:'P10',b:'surprise',h:'За столом кто-то лишний',p:'Говорит, что приглашали.',d:9,x:[['magic',2.6,.9]]},
 {t:'full',i:'more-winter-01',tr:'flash',h:'Следующий офис уже присмотрели',p:'Коллектив местный, дресс-код строгий',d:9,x:[['snap',0,.7]],fy:60},
 {t:'pr',i:['P04'],h:'Камилла нашла здесь своих',p:'Десять месяцев в «Зерде».',d:8},
-{t:'full',i:'comedy-horse-premiere',tr:'flash',h:'На работу с ветерком',d:7.5,x:[['snap',0,.7]],fy:12},
+{t:'full',i:'comedy-horse-premiere',sn:1,tr:'flash',h:'На работу с ветерком',d:7.5,x:[['snap',0,.7]],fy:12},
 {t:'spot',who:36,h:'Аяулы',p:'Тоже десять месяцев с нами, а кажется, что была всегда.',d:7.5},
 {t:'spot',who:47,h:'Жайдарлы',p:'Спасибо за доброту. С неё у новеньких начинается «Зерде».',d:7.5},
 {t:'spot',who:52,h:'Айсулу',p:'Спасибо за искренность и помощь.',d:6.5},
 {t:'spot',who:48,h:'Сергей Юрьевич',p:'Настроил нам систему. И настроение тоже.',d:7.5},
 {t:'spot',who:49,h:'Құралай',p:'Перешла в «Зерде» и теперь сама проводит экзамены. Сидим ровно.',d:8},
 {t:'stat',n:[['4 000+','Казахтелеком'],['1 200+','Казатомпром'],['1 000+','LRT Астана']],h:'Раздвигаем стол',p:'Столько человек у нас отучилось',d:10,x:[['clink',.6,.5],['clink',1.2,.5],['clink',1.8,.5]]},
-{t:'full',i:'ktz31',h:'10 лет вместе с КТЖ',p:'Подстаканники берём с собой',d:10.5,duck:.55,x:[['train',0,.8]],fy:62},
+{t:'full',i:'ktz31',sn:1,h:'10 лет вместе с КТЖ',p:'Подстаканники берём с собой',d:10.5,duck:.55,x:[['train',0,.8]],fy:62},
 {t:'wide',i:'sol-express',h:'Мандарины сошли раньше',p:'Орынтай и Кымбат едут дальше',d:8.5,x:[['snap',0,.5]]},
 // ───── 20:30
 {ch:'20:30 Кухня',t:'clock',a:[20,0],b:[20,30],bg:'sol-olivier',h:'Операция «Оливье»',p:'Посторонним на кухню нельзя',d:6.5,m:{k:'mand',g:.66,f:1.1}},
@@ -192,13 +192,13 @@ const SC=[
 {t:'wide',i:'extra-quartet',h:'Четвёртый голос держит ноту',d:7.5,x:[['snap',0,.5]]},
 // ───── 22:00
 {ch:'22:00 Горка',t:'clock',a:[21,0],b:[22,0],bg:'sol-tubing',h:'Все на горку!',p:'Шапки, варежки, термос',d:6,m:{k:'bells',g:.85,f:.8},x:[['sleigh',.2,.7]]},
-{t:'full',i:'sol-tubing',tr:'flash',h:'Шапку найдём весной',d:7,x:[['snap',0,.6]],fy:25},
-{t:'full',i:'sol-sport-01',tr:'flash',h:'Лыжи одни, желающих трое',d:7,x:[['snap',0,.6]],fy:22},
+{t:'full',i:'sol-tubing',sn:1,tr:'flash',h:'Шапку найдём весной',d:7,x:[['snap',0,.6]],fy:25},
+{t:'full',i:'sol-sport-01',sn:1,tr:'flash',h:'Лыжи одни, желающих трое',d:7,x:[['snap',0,.6]],fy:22},
 {t:'full',i:'comedy-ice-cream-relay',tr:'flash',h:'Эстафета с эскимо',p:'Главное, донести',d:7,x:[['snap',0,.6]],fy:12},
 {t:'full',i:'comedy-reindeer-selfie',tr:'flash',h:'Селфи на троих',d:7,x:[['snap',0,.6]],fy:20},
 {t:'full',i:'comedy-rooftop-rock',tr:'flash',h:'Концерт по заявкам соседей',d:7,x:[['snap',0,.6]],fy:10},
 {t:'wide',i:'extra-billiards',h:'Играем на шары',p:'На ёлочные',d:7,x:[['snap',0,.6]]},
-{t:'full',i:'sol-cinema-sidecar',tr:'flash',h:'Доставка ёлок. Без выходных',d:7,x:[['snap',0,.6]],fy:12},
+{t:'full',i:'sol-cinema-sidecar',sn:1,tr:'flash',h:'Доставка ёлок. Без выходных',d:7,x:[['snap',0,.6]],fy:12},
 {t:'full',i:'cinema-orbit-03',tr:'flash',h:'На орбиту тоже доставляем',p:'Мандарины просим ловить',d:8,x:[['snap',0,.6]],fy:22},
 // ───── 22:30
 {ch:'22:30 Тихо',t:'clock',a:[22,0],b:[22,30],bg:'house',h:'Дети уснули',p:'Можно поговорить о главном',d:7.5,m:{k:'warm',g:1.35,f:2,hearth:1}},
@@ -210,7 +210,7 @@ const SC=[
 {t:'flip',a:'P06',b:'more-winter-03',h:'Бахтияр аға',p:'Десять лет в «Зерде». И в этом году встретил свою любимую.',d:10.5,x:[['magic',2.6,.5]]},
 {t:'spot',who:41,h:'Галия',p:'Самый дорогой подарок на день рождения: Алима Бейсембаевна поздравила лично.',d:9.5},
 {t:'pr',i:['P30'],h:'Нам шестнадцать лет',p:'Спасибо каждому, кто был рядом.',d:9,slow:1},
-{t:'full',i:'premiere-almaty-reunion',h:'Обнимите того, кто сидит рядом',d:13,fy:30,slow:1},
+{t:'full',i:'premiere-almaty-reunion',sn:1,h:'Обнимите того, кто сидит рядом',d:13,fy:30,slow:1},
 // ───── 23:00
 {ch:'23:00 Награды',t:'clock',a:[22,30],b:[23,0],bg:'ornament',h:'Под ёлкой',p:'Три подарка и три имени',d:7,m:{k:'awards',g:.8,f:1.4}},
 {t:'wide',i:'sat-ice-fishing',h:'Подарки свежие',p:'Сегодняшнего улова',d:8,x:[['snap',0,.5]]},
@@ -356,9 +356,10 @@ end(s){const Q=[[90,40,-4],[690,20,2],[1290,50,-2],[60,390,3],[1320,400,4],[110,
  return el(`<div>${`<div class="im" style="animation:none;filter:brightness(.8);${bg('postcard')}"></div>`}${P.map((k,i)=>`<div class="pr" style="left:${Q[i][0]}px;top:${Q[i][1]}px;width:540px;height:340px;padding:14px 14px 30px;--r:${Q[i][2]}deg;--d:${.15*i}s"><i style="${bg(k,`background-position:${pw(k)}`)}"></i></div>`).join('')}<div class="tx c" style="left:560px;top:345px;width:800px;height:390px;background:radial-gradient(ellipse,#0b231cf5 48%,#0b231c00 74%);gap:10px"><h2 class="up" style="font-size:128px;--d:1.4s">${s.h}</h2><div class="p up" style="--d:2s;font-size:38px;max-width:620px">${s.p}</div></div></div>`)}
 }
 // ── снег, салют, конфетти
-const sn=[...Array(150)].map(()=>({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*3.6,v:18+Math.random()*52,p:Math.random()*7})),bits=[];let fxNext=0
-function paint(dt,t){g.clearRect(0,0,W,H);const s=SC[n],light=['rep','dlg','burn','plan','timer'].includes(s.t)||(s.t==='garland'&&t<8)||s.t==='ad'||s.t==='phone'
- if(!light){g.fillStyle='#fff';for(const f of sn){f.y+=f.v*dt;f.x+=Math.sin(tt*.6+f.p)*14*dt;if(f.y>H+8){f.y=-8;f.x=Math.random()*W}g.globalAlpha=['pr','flip','list','stat'].includes(s.t)?.16+.05*f.r:.22+.13*f.r;g.beginPath();g.arc(f.x,f.y,f.r,0,7);g.fill()}g.globalAlpha=1}
+const flake=document.createElement('canvas');flake.width=flake.height=64;{const c=flake.getContext('2d'),r=c.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,'#fff');r.addColorStop(.42,'#ffffffd0');r.addColorStop(1,'#fff0');c.fillStyle=r;c.fillRect(0,0,64,64)}
+const sn=[...Array(105)].map(()=>{const z=Math.random()**1.7;return {x:Math.random()*W,y:Math.random()*H,r:3+z*12,v:42+z*95,a:.9-z*.45,p:Math.random()*7}}),bits=[];let fxNext=0
+function paint(dt,t){g.clearRect(0,0,W,H);const s=SC[n]
+ if(s.t==='clock'||s.t==='house'||(s.t==='garland'&&t>8)||s.sn){const k=s.t==='garland'?Math.min(1,(t-8)/3):1;for(const f of sn){f.y+=f.v*dt;f.x+=Math.sin(tt*.7+f.p)*22*dt;if(f.y>H+16){f.y=-16;f.x=Math.random()*W}g.globalAlpha=f.a*k;g.drawImage(flake,f.x-f.r,f.y-f.r,f.r*2,f.r*2)}g.globalAlpha=1}
  const go=(s.t==='award'?t>3:s.fx)&&s.fx;if(go==='conf'&&t<(s.t==='end'?1e9:9)&&t>fxNext){fxNext=t+.05;for(let i=0;i<3;i++)bits.push({k:0,x:Math.random()*W,y:-20,vx:(Math.random()-.5)*90,vy:170+Math.random()*190,l:7,c:['#f3c876','#e0453a','#39a06a','#fff5e1','#5aa2e8'][Math.random()*5|0],a:Math.random()*7,w:10+Math.random()*12})}
  if(go==='fire'&&t>fxNext){fxNext=t+.42+Math.random()*.5;const x=200+Math.random()*1520,y=110+Math.random()*330,c=['#ffd36b','#ff6a5a','#8fe0a8','#9cc9ff','#fff'][Math.random()*5|0];for(let i=0;i<64;i++){const a=i/64*6.283,v=150+Math.random()*250;bits.push({k:1,x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1.7,m:1.7,c,w:3.4})}}
  for(let i=bits.length;i--;){const b=bits[i];b.l-=dt;if(b.l<0||b.y>H+30){bits.splice(i,1);continue}b.x+=b.vx*dt;b.y+=b.vy*dt;g.fillStyle=b.c;if(b.k){b.vx*=1-1.3*dt;b.vy=b.vy*(1-1.3*dt)+90*dt;g.globalAlpha=Math.min(1,b.l/b.m*1.4);g.beginPath();g.arc(b.x,b.y,b.w*(b.l/b.m*.7+.3),0,7);g.fill()}else{b.a+=dt*5;g.globalAlpha=.95;g.save();g.translate(b.x,b.y);g.rotate(b.a*.6);g.scale(1,Math.abs(Math.cos(b.a))+.12);g.fillRect(-b.w/2,-b.w/3,b.w,b.w*.66);g.restore()}}g.globalAlpha=1}

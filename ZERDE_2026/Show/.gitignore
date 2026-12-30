@@ -1,0 +1,12 @@
+/outputs/
+/node_modules/
+/work/film/
+/work/segments/
+/work/*.wav
+/work/*.f32
+/work/qa*.jpg
+/work/test_*.jpg
+/work/snd/*.wav
+/work/*.log
+/work/*.meta
+/work/*.txt

@@ -1600,5 +1600,154 @@
       "../Photos/Originals/P01.jpg"
     ],
     "note": "Фотопостановка. Коллеги расписывают ёлочные шары. У P01 очки закрывают глаза и на исходнике, и на постановочном кадре, поэтому сходство можно оценить лишь частично."
+  },
+  {
+    "id": 115,
+    "title": "Снежная тройка",
+    "image": "People/115-sat-snowy-troika.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "b1b04c503f6c4ba7058361fe22a96c577f458741574b57e82de0836c99570195",
+    "preferred": "../Photos/Art/sat-snowy-troika.jpg",
+    "originals": [
+      "../Photos/Originals/T03.jpg"
+    ],
+    "note": "Фотопостановка. Три коллеги отправились по заснеженному лесу в санях с колокольчиками."
+  },
+  {
+    "id": 116,
+    "title": "Оркестр домбристок",
+    "image": "People/116-sat-dombra-ensemble.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "54c935b8d2efbfbf182877bd42a70a3db0469c0f331257cbfd57228cd48b6d53",
+    "preferred": "../Photos/Art/sat-dombra-ensemble.jpg",
+    "originals": [
+      "../Photos/Originals/P11.jpg"
+    ],
+    "note": "Фотопостановка. Шесть коллег вышли на праздничную сцену с домбрами в нарядных казахских платьях."
+  },
+  {
+    "id": 117,
+    "title": "Мастерская стеклодувов",
+    "image": "People/117-sat-glass.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "612f01ef7337a2d8f475ffa37fa3c1aced6071a7a2a4f70fb5d40cce624525b7",
+    "preferred": "../Photos/Art/sat-glass.jpg",
+    "originals": [
+      "../Photos/Originals/T17.jpg",
+      "../Photos/Originals/T20.jpg"
+    ],
+    "note": "Фотопостановка. Примерили фартуки стеклодувов и выдули прозрачный шар ростом с человека."
+  },
+  {
+    "id": 118,
+    "title": "Шоколадная партия",
+    "image": "People/118-sat-chocolate-chess.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "559542c1b256fc25aef68a299b93649d06b4842f5d9038f3d58b5623d4f45271",
+    "preferred": "../Photos/Art/sat-chocolate-chess.jpg",
+    "originals": [
+      "../Photos/Originals/P10.jpg"
+    ],
+    "note": "Фотопостановка. Сыграли партию, в которой вместо шахматных фигур на доске стояли шоколадные Деды Морозы."
+  },
+  {
+    "id": 119,
+    "title": "Ретро-дискотека на роликах",
+    "image": "People/119-sat-roller-disco.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "50a96be5c343b3a5d4f51551bbf352785942a38814e511e646f9303c964e5d1a",
+    "preferred": "../Photos/Art/sat-roller-disco.jpg",
+    "originals": [
+      "../Photos/Originals/T15.jpg",
+      "../Photos/Originals/T21.jpg",
+      "../Photos/Originals/T22.jpg"
+    ],
+    "note": "Фотопостановка. Коллеги вышли на танцпол на роликах под музыку из кассетного магнитофона."
+  },
+  {
+    "id": 120,
+    "title": "Верхом по Тиролю",
+    "image": "People/120-sat-tyrol.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1ca4df3508dff5bc35f7636c0c63db9034537cdc95f4779b1032471367aae1c3",
+    "preferred": "../Photos/Art/sat-tyrol.jpg",
+    "originals": [
+      "../Photos/Originals/W27.jpg",
+      "../Photos/Originals/T24.jpg"
+    ],
+    "note": "Фотопостановка. Прокатились на деревянных лошадках в заснеженном Тироле."
+  },
+  {
+    "id": 121,
+    "title": "Поезд в 2027-й",
+    "image": "People/121-sat-balloon-train.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "88d51d5f1d6098e1f28156fed317c4bf79ad5e7d58b269a6caed5d0512f6ba0b",
+    "preferred": "../Photos/Art/sat-balloon-train.jpg",
+    "originals": [
+      "../Photos/Originals/P14.jpg",
+      "../Photos/Originals/P16.jpg",
+      "../Photos/Originals/P21.jpg"
+    ],
+    "note": "Фотопостановка. На праздничном подиуме представили поезд из воздушных шаров."
+  },
+  {
+    "id": 122,
+    "title": "Чайная церемония",
+    "image": "People/122-sat-tea-ceremony.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "4850860d7028745b4a68bd93ac4c732e2e8795e99c271231fec101ea334fb804",
+    "preferred": "../Photos/Art/sat-tea-ceremony.jpg",
+    "originals": [
+      "../Photos/Originals/P07.jpg",
+      "../Photos/Originals/T10.jpg"
+    ],
+    "note": "Фотопостановка. Коллеги устроили японскую чайную церемонию с огромным чайником и миниатюрным садом."
+  },
+  {
+    "id": 123,
+    "title": "Бобслейная команда",
+    "image": "People/123-sat-bobsleigh.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1eee6d602da518972eb01ed58d3e694edcfa32eae93b51b0518a00085631f7c2",
+    "preferred": "../Photos/Art/sat-bobsleigh.jpg",
+    "originals": [
+      "../Photos/Originals/T16.jpg",
+      "../Photos/Originals/T23.jpg",
+      "../Photos/Originals/T19.jpg"
+    ],
+    "note": "Фотопостановка. Коллеги примерили форму сборной Казахстана и позировали у боба."
+  },
+  {
+    "id": 124,
+    "title": "Шоколадные шахматы, первый дубль",
+    "image": "Studies/124-first-chess.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ddd2d68bda1ac86bacf7b55c49542ccd5a8280a534ac10738a85edbd822adf2b",
+    "preferred": null,
+    "originals": [
+      "../Photos/Originals/P10.jpg"
+    ],
+    "note": "Первый дубль шахматной сцены. Для показа выбрана версия с менее заметной серьгой."
   }
 ]

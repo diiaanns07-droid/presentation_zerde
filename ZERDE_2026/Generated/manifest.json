@@ -1,0 +1,1215 @@
+[
+  {
+    "id": 1,
+    "title": "Азамат аға без бороды",
+    "image": "People/001-az0.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "fb27809d150e538f1f9fff12adda8939cd8fcf9ad1d7485253fc5c56f3035a28",
+    "preferred": "../Photos/Art/az0.jpg",
+    "originals": [
+      "../Photos/Originals/P13.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 2,
+    "title": "Автомобиль",
+    "image": "Objects/002-car.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "a422303405a984a313dc7803bd0e3619d146677d2ad99710aa4abd7098d43644",
+    "preferred": null,
+    "originals": [],
+    "note": "Постановочный предметный кадр."
+  },
+  {
+    "id": 3,
+    "title": "Силач с сумками",
+    "image": "Studies/003-strength-v1.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "616d5a86582555db76d9b0600e0a2e4a97d7214d94f323ea30ed67cac96c37cb",
+    "preferred": "../Photos/Art/erlan-gym.jpg",
+    "originals": [
+      "../Photos/Originals/W03.jpg"
+    ],
+    "note": "Пробный вариант. Черты лица могли измениться."
+  },
+  {
+    "id": 4,
+    "title": "Азамат аға с длинной бородой",
+    "image": "People/004-az1.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "d7c33a8e54ec076cea8abd08714bd26259af5e904e1b92be4157ae25054d2ebc",
+    "preferred": "../Photos/Art/az1.jpg",
+    "originals": [
+      "../Photos/Originals/P13.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 5,
+    "title": "Смех за кипой бумаг",
+    "image": "Studies/005-laughter.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "0ec64b3d225c04aa9f77ddc0201a97f13d312f31e3614bc30efb55d7e16198fa",
+    "preferred": null,
+    "originals": [],
+    "note": "Пробный вариант. Черты лица могли измениться."
+  },
+  {
+    "id": 6,
+    "title": "Магазин Montik",
+    "image": "People/006-toys.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "7bd2c1c7cb5d59dffdadd456a4619cb0a7051a18ab0491cf88ce75b6ff3a2872",
+    "preferred": "../Photos/Art/toys.jpg",
+    "originals": [
+      "../Photos/Originals/T10.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 7,
+    "title": "Зимний Нью-Йорк",
+    "image": "Studies/007-statue.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "d57a1b54b617064e02348dcd323725f5d8b30bc7070895d9fa5dc6297f097ba4",
+    "preferred": null,
+    "originals": [
+      "../Photos/Originals/P01.jpg"
+    ],
+    "note": "Пробный вариант. Черты лица могли измениться."
+  },
+  {
+    "id": 8,
+    "title": "Пробежка по Астане",
+    "image": "Studies/008-marathon-v1.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "d300ee9f3865fcabcc1a36fb420dfa526bde978c85fa4213865f4c46a9178af1",
+    "preferred": "../Photos/Art/race-santa.jpg",
+    "originals": [
+      "../Photos/Originals/W29.jpg"
+    ],
+    "note": "Пробный вариант. Черты лица могли измениться."
+  },
+  {
+    "id": 9,
+    "title": "Асем и Дед Мороз на дистанции",
+    "image": "People/009-race-santa.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "cb6ec1dc043189592b36662f5acdfd62c22b78654e4b0b45ea5505ad7f2e89f6",
+    "preferred": "../Photos/Art/race-santa.jpg",
+    "originals": [
+      "../Photos/Originals/W29.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 10,
+    "title": "Свет в окне",
+    "image": "Objects/010-house.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "1d3f1acefec9efbc7a4565aa67617549d522bab5f3a297ab0c52617a304e7e49",
+    "preferred": null,
+    "originals": [],
+    "note": "Постановочный предметный кадр."
+  },
+  {
+    "id": 11,
+    "title": "Красный шар",
+    "image": "Objects/011-ornament.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "6d703003dfe2962007c245933de42e08015451eb0b11fbc1ba951ce5ac7e3e56",
+    "preferred": null,
+    "originals": [],
+    "note": "Постановочный предметный кадр."
+  },
+  {
+    "id": 12,
+    "title": "Годовой отчёт",
+    "image": "Studies/012-paperwork.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "a800b8113239397b895324f490235515463c340f4ffbdeb8a7a42d5d97efb27f",
+    "preferred": null,
+    "originals": [],
+    "note": "Пробный вариант. Черты лица могли измениться."
+  },
+  {
+    "id": 13,
+    "title": "Ерлан аға в отличной форме",
+    "image": "People/013-erlan-gym.png",
+    "staged": true,
+    "width": 1086,
+    "height": 1448,
+    "sha256": "4ba09862fadcdcf5ee8a3b2803e0faaa9d18371e7100a7631ea0a734a65f79ac",
+    "preferred": "../Photos/Art/erlan-gym.jpg",
+    "originals": [
+      "../Photos/Originals/W03.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 14,
+    "title": "Снегурочка на перроне",
+    "image": "People/014-snowgirl.png",
+    "staged": true,
+    "width": 1024,
+    "height": 1536,
+    "sha256": "083e9e906b190c90055aa171391bcf3626a0f6ca1f493e96b7e99a5fe35f46e7",
+    "preferred": "../Photos/Art/snowgirl.jpg",
+    "originals": [
+      "../Photos/Originals/P16.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 15,
+    "title": "Фара",
+    "image": "Objects/015-lights.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "c01a1e327f859aab2d8a51dcdeb02cc3c6609e93e381c5b52eaa6c804a08b84b",
+    "preferred": null,
+    "originals": [],
+    "note": "Постановочный предметный кадр."
+  },
+  {
+    "id": 16,
+    "title": "Колесо",
+    "image": "Objects/016-wheel.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "d86c278efec707c3287421be008e11ee803d6dc0b15b95302ae0041d46079566",
+    "preferred": null,
+    "originals": [],
+    "note": "Постановочный предметный кадр."
+  },
+  {
+    "id": 17,
+    "title": "Семиместные сани",
+    "image": "People/017-sleigh.png",
+    "staged": true,
+    "width": 1024,
+    "height": 1536,
+    "sha256": "26e0cff0794056e6bbe15ab6daa6bfe403a5760ce466d9e4c75ca286508ec92c",
+    "preferred": "../Photos/Art/sleigh.jpg",
+    "originals": [
+      "../Photos/Originals/P21.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 18,
+    "title": "Праздничная борода",
+    "image": "People/018-dad.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "6ba9ef0216ff5c9229280ca0118ed4fb27be25c2b391aa73e8745a27c9d5991e",
+    "preferred": "../Photos/Art/dad.jpg",
+    "originals": [
+      "../Photos/Originals/P13.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 19,
+    "title": "Чайка на отдыхе",
+    "image": "People/019-kym.png",
+    "staged": true,
+    "width": 1086,
+    "height": 1448,
+    "sha256": "85c1b5b7185d3bf0caa4df61db5ad44620d624891f549a704893babce6a75b43",
+    "preferred": "../Photos/Art/kym.jpg",
+    "originals": [
+      "../Photos/Originals/W27.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 20,
+    "title": "Новогодняя открытка",
+    "image": "Objects/020-postcard.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "e3a2b31e5dba79de0c9d7b7959e0380f1e644f42a836c3b739b2ad959c754c27",
+    "preferred": null,
+    "originals": [],
+    "note": "Постановочный предметный кадр."
+  },
+  {
+    "id": 21,
+    "title": "Ноутбук у окна",
+    "image": "Objects/021-laptop.png",
+    "staged": true,
+    "width": 1122,
+    "height": 1402,
+    "sha256": "d49ba6258419f39d53c0db9d3deb536b097b9525d1302e1dee2e349d83947950",
+    "preferred": null,
+    "originals": [],
+    "note": "Постановочный предметный кадр."
+  },
+  {
+    "id": 22,
+    "title": "Групповой портрет, дубль 1",
+    "image": "Studies/022-group-1.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "84be010c5a325b879e99588cc2eee3a66f6e26f757460944ebcdbd4f383e7b14",
+    "preferred": null,
+    "originals": [],
+    "note": "Лица и состав не совпадают с реальной группой. Исключено из показа."
+  },
+  {
+    "id": 23,
+    "title": "Групповой портрет, дубль 2",
+    "image": "Studies/023-group-2.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "a4cdcafefe4fa97e01c2aeb17552d9561ee8ea33075f187c155464266b5ca888",
+    "preferred": null,
+    "originals": [],
+    "note": "Лица и состав не совпадают с реальной группой. Исключено из показа."
+  },
+  {
+    "id": 24,
+    "title": "Групповой портрет, дубль 3",
+    "image": "Studies/024-group-3.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "d904caa8aaa71b7dc9feed03daf8aab84a12c4fa87e5c90cb0a6330af1604c71",
+    "preferred": null,
+    "originals": [],
+    "note": "Лица и состав не совпадают с реальной группой. Исключено из показа."
+  },
+  {
+    "id": 25,
+    "title": "Групповой портрет, дубль 4",
+    "image": "Studies/025-group-4.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "a54194752e7dd0760b8c4435af79ca6691129b4c746e9710693b531372e7348f",
+    "preferred": null,
+    "originals": [],
+    "note": "Лица и состав не совпадают с реальной группой. Исключено из показа."
+  },
+  {
+    "id": 26,
+    "title": "Робот-пылесос",
+    "image": "Objects/026-gift3.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "94545d201e41e36646d5f177b48bed1810963ba86f9ad877265c4471014f37c5",
+    "preferred": null,
+    "originals": [],
+    "note": "Постановочный предметный кадр."
+  },
+  {
+    "id": 27,
+    "title": "Вертикальный пылесос",
+    "image": "Objects/027-gift2.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "1ff470c28136ec9b085ae90b8f0c26f95b9acfd1b30f73191f0c17bb547b2765",
+    "preferred": null,
+    "originals": [],
+    "note": "Постановочный предметный кадр."
+  },
+  {
+    "id": 28,
+    "title": "Ключи",
+    "image": "Objects/028-keys.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "914b0a7f1d5ef9c08ed6dc9bfe3f057d22a6456fb45b7f195185a94b95135b78",
+    "preferred": null,
+    "originals": [],
+    "note": "Постановочный предметный кадр."
+  },
+  {
+    "id": 29,
+    "title": "Перед отъездом",
+    "image": "Objects/029-travelbag.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "7a6e00431ce8e23b3c16f86a5b638b6deb17e1f974b875b562a54172f3d02060",
+    "preferred": null,
+    "originals": [],
+    "note": "Постановочный предметный кадр."
+  },
+  {
+    "id": 30,
+    "title": "Красная дорожка",
+    "image": "People/030-press.png",
+    "staged": true,
+    "width": 1092,
+    "height": 1440,
+    "sha256": "ac47afb01e714f8b2ee2203db70100c0b9f606c9c70b1127bdacf4ea60229756",
+    "preferred": "../Photos/Art/press.jpg",
+    "originals": [
+      "../Photos/Originals/P04.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 31,
+    "title": "Компания в Чарыне",
+    "image": "People/031-goat.png",
+    "staged": true,
+    "width": 1086,
+    "height": 1448,
+    "sha256": "ec15414bd798674412949f82350e06bb96a70edbc4adeae2c001cb759a2b46d7",
+    "preferred": "../Photos/Art/goat.jpg",
+    "originals": [
+      "../Photos/Originals/W11.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 32,
+    "title": "Самый маленький гость Montik",
+    "image": "People/032-teddy.png",
+    "staged": true,
+    "width": 1024,
+    "height": 1536,
+    "sha256": "f235b50e6bf68518cd039001f28e6e6a2a366e191751296f8b02bcf563a883a8",
+    "preferred": "../Photos/Art/teddy.jpg",
+    "originals": [
+      "../Photos/Originals/T10.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 33,
+    "title": "Аяз Ата и Снегурочки",
+    "image": "People/033-frost31.png",
+    "staged": true,
+    "width": 1448,
+    "height": 1086,
+    "sha256": "f6c8fb6887f001d6be21f3186cbe5de8deda2339af413b588874f3420e0447ca",
+    "preferred": "../Photos/Art/frost31.jpg",
+    "originals": [
+      "../Photos/Originals/P31.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 34,
+    "title": "Офис у моря",
+    "image": "People/034-beach31.png",
+    "staged": true,
+    "width": 1448,
+    "height": 1086,
+    "sha256": "409060025c2572f913d4118c3718b0dd14eb241147ed9e33290ed861a38dc27a",
+    "preferred": "../Photos/Art/beach31.jpg",
+    "originals": [
+      "../Photos/Originals/P31.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 35,
+    "title": "Команда в кимоно",
+    "image": "People/035-kimono31.png",
+    "staged": true,
+    "width": 1448,
+    "height": 1086,
+    "sha256": "ab8d96f650e0d394efa7075200cf8a36c7a98648ceff34a22e51a3a310789627",
+    "preferred": "../Photos/Art/kimono31.jpg",
+    "originals": [
+      "../Photos/Originals/P31.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 36,
+    "title": "Праздничная встреча с Алимой в Алматы",
+    "image": "People/036-visit.png",
+    "staged": true,
+    "width": 941,
+    "height": 1672,
+    "sha256": "91e457b63e6c79e875657a92f588af7b11bbe5416d0d520c52fd4eadbe6dd0f8",
+    "preferred": "../Photos/Art/visit.jpg",
+    "originals": [
+      "../Photos/Originals/P11.jpg",
+      "../Photos/Originals/P07.jpg"
+    ],
+    "note": "В версии для показа сохранены шесть лиц алматинской команды. Образ гостьи постановочный."
+  },
+  {
+    "id": 37,
+    "title": "Алматы в зимнем бархате",
+    "image": "People/037-ice11.png",
+    "staged": true,
+    "width": 941,
+    "height": 1672,
+    "sha256": "205e0f8ef681c3b7b63eb869a3c0bd71bd90bd314430372495983c7b91e220a6",
+    "preferred": "../Photos/Art/ice11.jpg",
+    "originals": [
+      "../Photos/Originals/P11.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 38,
+    "title": "Одна гирлянда на всех",
+    "image": "People/038-tree31.png",
+    "staged": true,
+    "width": 1448,
+    "height": 1086,
+    "sha256": "1aaf57865cb5d42cd33ab693afc8f28e6e5b8978b0ae0f01d628c33d8cb7f431",
+    "preferred": "../Photos/Art/tree31.jpg",
+    "originals": [
+      "../Photos/Originals/P31.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 39,
+    "title": "Весь коллектив на перроне",
+    "image": "People/039-ktz31.png",
+    "staged": true,
+    "width": 1448,
+    "height": 1086,
+    "sha256": "41100727fd4d86b743a447a2483f526823ba03dd9781e9314900adac54df9d4c",
+    "preferred": "../Photos/Art/ktz31.jpg",
+    "originals": [
+      "../Photos/Originals/P31.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 40,
+    "title": "Статуя повторяет позу",
+    "image": "People/040-liberty.png",
+    "staged": true,
+    "width": 1086,
+    "height": 1448,
+    "sha256": "371106cbbbdf176f7ebec631cd624b3ba6a289088464b1710bcd8f6832249427",
+    "preferred": "../Photos/Art/liberty.jpg",
+    "originals": [
+      "../Photos/Originals/P01.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 41,
+    "title": "У зонтика появился второй хозяин",
+    "image": "People/041-japan.png",
+    "staged": true,
+    "width": 1041,
+    "height": 1510,
+    "sha256": "bdebed96c48461027cbad78dfefb741323c64327f62641ca81b2ed5e14deca7b",
+    "preferred": "../Photos/Art/japan.jpg",
+    "originals": [
+      "../Photos/Originals/P07.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 42,
+    "title": "Орынтай и гора чемоданов",
+    "image": "People/042-suitcases.png",
+    "staged": true,
+    "width": 1086,
+    "height": 1448,
+    "sha256": "1016f01c6824767154edaa16013f44e3253a1eb8c227988ef36967f73e96650a",
+    "preferred": "../Photos/Art/suitcases.jpg",
+    "originals": [
+      "../Photos/Originals/W08.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 43,
+    "title": "Ещё один участник съёмки",
+    "image": "People/043-goose.png",
+    "staged": true,
+    "width": 1086,
+    "height": 1448,
+    "sha256": "0d610a680fca5f4a1d20205790fda0d8a846762a91ac38772e699246065540b3",
+    "preferred": "../Photos/Art/goose.jpg",
+    "originals": [
+      "../Photos/Originals/P01.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 44,
+    "title": "На альпийском лугу",
+    "image": "People/044-swiss.png",
+    "staged": true,
+    "width": 941,
+    "height": 1672,
+    "sha256": "563d4dc2a19be29ea6dfe2384c6f2ccc8aad1c1273ded5e9fe9c6e2b2c57dcdb",
+    "preferred": "../Photos/Art/swiss.jpg",
+    "originals": [
+      "../Photos/Originals/W24.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 45,
+    "title": "Ключи от дома",
+    "image": "Studies/045-w23-keys.png",
+    "staged": true,
+    "width": 1086,
+    "height": 1448,
+    "sha256": "cef683fd03169a514cbe1d1a492ece9c846f5daaae91f461cd1206741b47f03f",
+    "preferred": null,
+    "originals": [
+      "../Photos/Originals/W23.jpg"
+    ],
+    "note": "Не подписывать до подтверждения личности."
+  },
+  {
+    "id": 46,
+    "title": "Сюрприз за спиной",
+    "image": "People/046-surprise.png",
+    "staged": true,
+    "width": 1097,
+    "height": 1434,
+    "sha256": "237e66a53ab72d33d32e782875ced89671fb00447afaadf3250e8a72e2c9287f",
+    "preferred": "../Photos/Art/surprise.jpg",
+    "originals": [
+      "../Photos/Originals/P10.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 47,
+    "title": "Вагон-ресторан",
+    "image": "People/047-dining.png",
+    "staged": true,
+    "width": 1097,
+    "height": 1434,
+    "sha256": "f91c80f6400b57de0de94633683134aa062e92cf918bab3b3579e62f23cad801",
+    "preferred": "../Photos/Art/dining.jpg",
+    "originals": [
+      "../Photos/Originals/P10.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 48,
+    "title": "Двое на коньках",
+    "image": "People/048-penguins.png",
+    "staged": true,
+    "width": 1086,
+    "height": 1448,
+    "sha256": "c37e9787e030f89cabbb5a9cd974a5fa5030cbe79575bc825be5e34efdaf577c",
+    "preferred": "../Photos/Art/penguins.jpg",
+    "originals": [
+      "../Photos/Originals/T03.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 49,
+    "title": "Спрятался за подарками",
+    "image": "People/049-pile.png",
+    "staged": true,
+    "width": 1086,
+    "height": 1448,
+    "sha256": "46de5def46aef3c21b2d8a35bf72cc3e97cbba52662418e606d17bf32293e61e",
+    "preferred": "../Photos/Art/pile.jpg",
+    "originals": [
+      "../Photos/Originals/T03.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 50,
+    "title": "Мандариновая лестница",
+    "image": "People/050-stairs.png",
+    "staged": true,
+    "width": 1086,
+    "height": 1448,
+    "sha256": "e8489669f0a41f7db0ebfa1e39ee14c03c5272cda6a2af4f7785a07ecb76a7a3",
+    "preferred": "../Photos/Art/stairs.jpg",
+    "originals": [
+      "../Photos/Originals/P30.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 51,
+    "title": "Дед Мороз в бархатном кафтане",
+    "image": "People/051-frostman.png",
+    "staged": true,
+    "width": 1086,
+    "height": 1448,
+    "sha256": "b273820c2aef52bd165438621ae8205b60aee6195e94f34f24e0cee4f89bceb0",
+    "preferred": "../Photos/Art/frostman.jpg",
+    "originals": [
+      "../Photos/Originals/T25.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 52,
+    "title": "За кулисами награждения",
+    "image": "People/052-backstage.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "65d6fe7cfaf9f762466f73bf04bd636af1b5a8bb17e03b53c8127f535591561a",
+    "preferred": "../Photos/Art/backstage.jpg",
+    "originals": [
+      "../Photos/Originals/P14.jpg",
+      "../Photos/Originals/P16.jpg",
+      "../Photos/Originals/P21.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 53,
+    "title": "Симфония «Зерде»",
+    "image": "People/053-symphony.png",
+    "staged": true,
+    "width": 1448,
+    "height": 1086,
+    "sha256": "28994d7b6200d5516f5c42581eb89ff53fd078e34b5240b05aaff3400d8c5dd3",
+    "preferred": "../Photos/Art/symphony.jpg",
+    "originals": [
+      "../Photos/Originals/P32.jpg"
+    ],
+    "note": "В версии для показа сохранены лица из исходных снимков. Используйте её для крупного плана."
+  },
+  {
+    "id": 54,
+    "title": "Мандариновые гантели",
+    "image": "People/054-muscle.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "5a872f9f69379a4f857b3a11aae278258e626d2e0dbb8e1dcfc7d97e635cbc49",
+    "preferred": "../Photos/Art/muscle.jpg",
+    "originals": [
+      "../Photos/Originals/P31.jpg",
+      "../Photos/Originals/P13.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 55,
+    "title": "Пряничная лавина",
+    "image": "People/055-cookie.png",
+    "staged": true,
+    "width": 1086,
+    "height": 1448,
+    "sha256": "1821c4b0c8a2caa00eddd090da3edf4a72fa05f8c5c42a38453dd2ac5cf9991f",
+    "preferred": "../Photos/Art/cookie.jpg",
+    "originals": [
+      "../Photos/Originals/P27.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 56,
+    "title": "Баурсак на один укус",
+    "image": "People/056-baursak.png",
+    "staged": true,
+    "width": 1122,
+    "height": 1402,
+    "sha256": "b6bb3f43d4bb0db591498621ab86a444c1ba7e33a6dc6e6b2221bac2674c7346",
+    "preferred": "../Photos/Art/baursak.jpg",
+    "originals": [
+      "../Photos/Originals/P13.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 57,
+    "title": "Выход Снегурочки",
+    "image": "People/057-snowdance.png",
+    "staged": true,
+    "width": 1448,
+    "height": 1086,
+    "sha256": "37da7efff7c3ba75f8c836a7e8c30457aae06d9a4901447b0980b4f4c878cdac",
+    "preferred": "../Photos/Art/snowdance.jpg",
+    "originals": [
+      "../Photos/Originals/P31.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 58,
+    "title": "Операция «Конфетти»",
+    "image": "People/058-partyagents.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "fee96e380c3e480964dbef0733b379d838b606ded2e53b7f72a5f73b4e63fd31",
+    "preferred": "../Photos/Art/partyagents.jpg",
+    "originals": [
+      "../Photos/Originals/P14.jpg",
+      "../Photos/Originals/P16.jpg",
+      "../Photos/Originals/P21.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 59,
+    "title": "Переговоры о снежках",
+    "image": "People/059-sol-snowtoys.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3fbf9478b19507fee8f470706400abe5638d529155a192b6c93e7a35baedf52e",
+    "preferred": "../Photos/Art/sol-snowtoys.jpg",
+    "originals": [
+      "../Photos/Originals/P10.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 60,
+    "title": "Победа под конфетти",
+    "image": "People/060-sol-confetti.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "5db9e5de756f4f6413699d565f5454605544f80352becf71dceabee9ad9f79b7",
+    "preferred": "../Photos/Art/sol-confetti.jpg",
+    "originals": [
+      "../Photos/Originals/P14.jpg",
+      "../Photos/Originals/P16.jpg",
+      "../Photos/Originals/P21.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 61,
+    "title": "Кого нарядили Снегурочкой?",
+    "image": "People/061-sol-booth.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6ef728744b83477c72a7b9818f2412971304eb166c4cd985db31531187e0705c",
+    "preferred": "../Photos/Art/sol-booth.jpg",
+    "originals": [
+      "../Photos/Originals/P13.jpg",
+      "../Photos/Originals/T25.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 62,
+    "title": "Мандариновый экспресс",
+    "image": "People/062-sol-express.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "fb6d65201c945ee73e501fabfe61575cf147acff5da133666b69d287e211bc45",
+    "preferred": "../Photos/Art/sol-express.jpg",
+    "originals": [
+      "../Photos/Originals/W08.jpg",
+      "../Photos/Originals/W27.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 63,
+    "title": "Шапка улетела!",
+    "image": "People/063-sol-tubing.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "72547d7263e67881e710eeff65831996535da162aaaa074516554c05d1a59370",
+    "preferred": "../Photos/Art/sol-tubing.jpg",
+    "originals": [
+      "../Photos/Originals/T03.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 64,
+    "title": "Встреча у ёлки в Астане",
+    "image": "People/064-sol-astana.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ec74a5e5e7dce38fe5e09057f1d514fa0d5f961f7e15ff9c45ab547ea4c8a92d",
+    "preferred": "../Photos/Art/sol-astana.jpg",
+    "originals": [
+      "../Photos/Originals/P07.jpg",
+      "../Photos/Originals/P16.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 65,
+    "title": "Миссия «Оливье»",
+    "image": "People/065-sol-olivier.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "84a2efa87a25e5de7b1cb14f14f3b7836bd28a181135799579c7d5bf3ae4cff6",
+    "preferred": "../Photos/Art/sol-olivier.jpg",
+    "originals": [
+      "../Photos/Originals/W07.jpg",
+      "../Photos/Originals/W06.jpg",
+      "../Photos/Originals/W23.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 66,
+    "title": "Диас и мешок сюрпризов",
+    "image": "People/066-comedy-snegurochka.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "86899bfdaf8c5a4ac3a0ba913c8282966e7d993ef9a080812be3fae0248da978",
+    "preferred": "../Photos/Art/comedy-snegurochka.jpg",
+    "originals": [
+      "../Photos/Originals/P31.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 67,
+    "title": "Рок на крыше",
+    "image": "People/067-comedy-rooftop-rock.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "80e1f1d1677b208b561ccd293f0d727305b3c1a163874263ad735c156170da73",
+    "preferred": "../Photos/Art/comedy-rooftop-rock.jpg",
+    "originals": [
+      "../Photos/Originals/T11.jpg",
+      "../Photos/Originals/T13.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 68,
+    "title": "Олень влез в кадр",
+    "image": "People/068-comedy-reindeer-selfie.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "034f7020e78be358810f2e629b7986e97c2a03db7f1874c8eb7ed2e1965f6721",
+    "preferred": "../Photos/Art/comedy-reindeer-selfie.jpg",
+    "originals": [
+      "../Photos/Originals/T21.jpg",
+      "../Photos/Originals/T22.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 69,
+    "title": "Чай с видом на Биг-Бен",
+    "image": "People/069-comedy-london-tea.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3113bebefb2ee4f640cc52feb0babbf16efe81bef214c82a927bbc58b45a102b",
+    "preferred": "../Photos/Art/comedy-london-tea.jpg",
+    "originals": [
+      "../Photos/Originals/W26.jpg",
+      "../Photos/Originals/P14.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 70,
+    "title": "Зимняя премьера",
+    "image": "People/070-comedy-horse-premiere.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0d9ab0f92bd186699c1985792af4f2000dc29af0fb03f072452b040a614b297d",
+    "preferred": "../Photos/Art/comedy-horse-premiere.jpg",
+    "originals": [
+      "../Photos/Originals/P04.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 71,
+    "title": "Эстафета с эскимо",
+    "image": "People/071-comedy-ice-cream-relay.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "c79104b448435deb69d015588ec4e1fad8bbc16cf1bd8f68e61472910667329e",
+    "preferred": "../Photos/Art/comedy-ice-cream-relay.jpg",
+    "originals": [
+      "../Photos/Originals/T24.jpg",
+      "../Photos/Originals/T23.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 72,
+    "title": "Ёлка с кремом",
+    "image": "People/072-comedy-tree-cake.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "277fa0e0ba23c1f5d73d23c006932a152b4a4cdcec92975ce3e7a2709689158e",
+    "preferred": "../Photos/Art/comedy-tree-cake.jpg",
+    "originals": [
+      "../Photos/Originals/T16.jpg",
+      "../Photos/Originals/T20.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 73,
+    "title": "Плюшевый рекорд",
+    "image": "People/073-comedy-plush-weights.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a63dc2a146dc6e2b5195e35d9513a5e1880da133f62c44dec4bfcdb8a2d7e9a4",
+    "preferred": "../Photos/Art/comedy-plush-weights.jpg",
+    "originals": [
+      "../Photos/Originals/T10.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 74,
+    "title": "Пингвин на горе баурсаков",
+    "image": "People/074-sol-kitchen-02.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "ee2ab027180c54540645611ccb9ba243adde84c852abb9f40d17eb6efc8ee7b7",
+    "preferred": "../Photos/Art/sol-kitchen-02.jpg",
+    "originals": [
+      "../Photos/Originals/T14.jpg",
+      "../Photos/Originals/T18.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 75,
+    "title": "Бесконечный лагман",
+    "image": "People/075-sol-kitchen-01.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "db12d94bca4c254b103addf8eee27f48f83ccd99a6ef98883117cd17805afb34",
+    "preferred": "../Photos/Art/sol-kitchen-01.jpg",
+    "originals": [
+      "../Photos/Originals/P11.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 76,
+    "title": "Трое на одной паре лыж",
+    "image": "People/076-sol-sport-01.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a724e545e376116aac89fc8e60fc3603b6bb3361725e0621e7829bc8b2e39725",
+    "preferred": "../Photos/Art/sol-sport-01.jpg",
+    "originals": [
+      "../Photos/Originals/T15.jpg",
+      "../Photos/Originals/T17.jpg",
+      "../Photos/Originals/T19.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 77,
+    "title": "Чемпион со штангой из ключей",
+    "image": "People/077-sol-sport-02.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ef82f5898778fb5600121685a20f714f5c263680b5e6b72207e35af79b624798",
+    "preferred": "../Photos/Art/sol-sport-02.jpg",
+    "originals": [
+      "../Photos/Originals/T25.jpg",
+      "../Photos/Originals/P31.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 78,
+    "title": "Жазира и попутчица в Альпах",
+    "image": "People/078-sol-travel-alps.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "25c46314710a22d3e836ba721f00771e69aff097e228232a6f062f8647755ef8",
+    "preferred": "../Photos/Art/sol-travel-alps.jpg",
+    "originals": [
+      "../Photos/Originals/W24.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 79,
+    "title": "Айым и шесть северных оленей",
+    "image": "People/079-sol-travel-reindeer.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "720a70bc652fd43657f1e34b9ebc65ceee6b4d754b79cc12143331f92339e405",
+    "preferred": "../Photos/Art/sol-travel-reindeer.jpg",
+    "originals": [
+      "../Photos/Originals/P21.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 80,
+    "title": "Ёлка с доставкой",
+    "image": "People/080-sol-cinema-sidecar.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "9eec64c4617efbdf98835353f676bc09dac6903de8aa976e3112f84b1a7632ef",
+    "preferred": "../Photos/Art/sol-cinema-sidecar.jpg",
+    "originals": [
+      "../Photos/Originals/P13.jpg",
+      "../Photos/Originals/T25.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 81,
+    "title": "Такси с подарками",
+    "image": "People/081-sol-cinema-taxi.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6600c833b87d7d3f101b07fa98de2b52409361f54addf2528813b6898472e4eb",
+    "preferred": "../Photos/Art/sol-cinema-taxi.jpg",
+    "originals": [
+      "../Photos/Originals/P01.jpg",
+      "../Photos/Originals/P04.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 82,
+    "title": "Пингвины на арене",
+    "image": "People/082-premiere-penguin-circus.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "c6ffe09282812df9d640e60b8f8a6a0c0725e87f74d99a833a2960cb0c047dbe",
+    "preferred": "../Photos/Art/premiere-penguin-circus.jpg",
+    "originals": [
+      "../Photos/Originals/P16.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 83,
+    "title": "Встреча в Алматы",
+    "image": "People/083-premiere-almaty-reunion.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "eccc2ab1b54c1bb214a7efabda71e0a28b5771103ce07b54ef39b4361339e3fe",
+    "preferred": "../Photos/Art/premiere-almaty-reunion.jpg",
+    "originals": [
+      "../Photos/Originals/P07.jpg",
+      "../Photos/Originals/P10.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 84,
+    "title": "Башня ноутбуков",
+    "image": "People/084-bloopers-laptops-01.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "51c1ac407bbc0effd01ebee2edb36067409a9015ea751731931061b19565cf5b",
+    "preferred": "../Photos/Art/bloopers-laptops-01.jpg",
+    "originals": [
+      "../Photos/Originals/W03.jpg"
+    ],
+    "note": "В постановке 22 ноутбука. Не иллюстрировать этим фото количество купленной техники."
+  },
+  {
+    "id": 85,
+    "title": "Шоколадные двойники",
+    "image": "People/085-bloopers-chocolate-02.png",
+    "staged": true,
+    "width": 1534,
+    "height": 1025,
+    "sha256": "90a3f187e7ae9019a7f90a409860ec92f7c030aeca5ad38004255408a3836878",
+    "preferred": "../Photos/Art/bloopers-chocolate-02.jpg",
+    "originals": [
+      "../Photos/Originals/T17.jpg",
+      "../Photos/Originals/T20.jpg",
+      "../Photos/Originals/T24.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 86,
+    "title": "Один пельмень на троих",
+    "image": "People/086-sol-finale-01.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d2c13661aa9e2f3af5d836afcfb18ba8501d4ff58294d1ed23841c03e35cf643",
+    "preferred": "../Photos/Art/sol-finale-01.jpg",
+    "originals": [
+      "../Photos/Originals/T10.jpg",
+      "../Photos/Originals/P07.jpg",
+      "../Photos/Originals/P31.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 87,
+    "title": "Мандариновое селфи",
+    "image": "People/087-sol-finale-02.png",
+    "staged": true,
+    "width": 1448,
+    "height": 1086,
+    "sha256": "6479adc6486bda489c5fb77b2ecebb1c170ad89cf68c0809d6ca6e473f0597d4",
+    "preferred": "../Photos/Art/sol-finale-02.jpg",
+    "originals": [
+      "../Photos/Originals/P03.jpg"
+    ],
+    "note": "Фотомонтаж. Сверить лица перед показом."
+  }
+]

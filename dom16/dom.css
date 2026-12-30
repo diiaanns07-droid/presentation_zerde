@@ -1,0 +1,58 @@
+/* PT Serif закрывает русские и казахские буквы, лицензия OFL в font/LICENSE.txt */
+@font-face{font-family:"PT Serif";src:url(font/pt-serif-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2026,U+2192,U+221E}
+@font-face{font-family:"PT Serif";src:url(font/pt-serif-cyrillic-400-normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"PT Serif";src:url(font/pt-serif-cyrillic-ext-400-normal.woff2);unicode-range:U+0460-048F,U+0492-04AF,U+04B2-052F}
+:root{--night1:#0b1424;--night2:#1d2c4a;--wall:#38231f;--wood:#6b442c;--wood-d:#3c2316;--brass:#c9a45c;--cream:#fff1d6;--amber:#ffbe5c;--red:#a92735;--ease:cubic-bezier(.45,.02,.16,1)}
+*{box-sizing:border-box;margin:0}
+.stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:var(--night1);font-family:"PT Serif",Georgia,"Times New Roman",serif;color:var(--cream)}
+/* стена дома: одна на весь показ */
+.wall{position:absolute;inset:0;background-color:var(--wall);background-image:
+ linear-gradient(180deg,#0b142433,#0b142466),
+ repeating-linear-gradient(0deg,#1b0f0d8c 0 3px,#0000 3px 54px),
+ repeating-linear-gradient(90deg,#1b0f0d73 0 3px,#0000 3px 132px)}
+.wall:after{content:"";position:absolute;inset:0;background:radial-gradient(1100px 760px at var(--gx,40%) var(--gy,48%),#ffb56142,#ffb56112 52%,#0000 74%),radial-gradient(1500px 1000px at 50% 50%,#0000 60%,#06090fa8)}
+/* шахта лифта слева */
+.shaft{position:absolute;left:56px;top:0;bottom:0;width:150px;background:linear-gradient(90deg,#0c1119,#1a2230 45%,#0c1119);box-shadow:inset 0 0 0 5px #7d5f2f,inset 0 0 40px #000,0 0 30px #0008}
+.cab{position:absolute;left:14px;right:14px;top:415px;height:250px;border-radius:8px;background:linear-gradient(180deg,#ffe3ad,#ffcf84 55%,#c98e45);box-shadow:inset 0 0 0 5px #a37a37,inset 0 0 36px #a55f1c,0 0 90px 10px #ffc06b66}
+.cab:before{content:"";position:absolute;left:50%;top:5px;bottom:5px;width:3px;margin-left:-1px;background:#8b6227}
+.num{position:absolute;left:14px;right:14px;top:300px;height:96px;border-radius:8px;background:#130c08;box-shadow:inset 0 0 0 4px #a37a37;color:var(--amber);font-size:72px;line-height:94px;text-align:center;text-shadow:0 0 22px #ff9d2e99}
+/* окно: одна рама для всех фото */
+.win{position:absolute;background:#ffe2b3;box-shadow:0 0 0 6px #2a180e,0 0 0 26px var(--wood),0 0 0 31px var(--wood-d),0 34px 70px 20px #0009,0 0 190px 40px #ffbd6a52}
+.win img,.win video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.win:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 2px #1a0e07,inset 0 14px 30px #0006,inset 0 0 60px #ff9f3a1f;pointer-events:none}
+.sill{position:absolute;left:-52px;right:-52px;bottom:-62px;height:34px;background:linear-gradient(#7a4f34,#3d2417);border-radius:3px;box-shadow:0 14px 24px #0008}
+.snow{position:absolute;left:-56px;right:-56px;bottom:-34px;height:26px;width:auto}
+.bulbs{position:absolute;left:-26px;right:-26px;top:-46px;height:46px;overflow:visible} /* гирлянда висит на раме и не заходит на снимок */
+/* латунная табличка */
+.plate{position:absolute;padding:34px 46px 36px;min-width:420px;max-width:800px;color:#2a190b;background:linear-gradient(175deg,#ecd49a,#cfa961 46%,#b78c43);border-radius:7px;box-shadow:inset 0 2px 0 #fff3cf,inset 0 -3px 6px #7a5519,0 18px 36px #0009}
+.plate b{display:block;font-weight:400;font-size:64px;line-height:1.08;letter-spacing:-.5px}
+.plate span{display:block;font-size:40px;line-height:1.24;margin-top:14px;color:#452b12}
+.plate:before,.plate:after{content:"";position:absolute;top:14px;width:11px;height:11px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff0c4,#8f6a2c 70%)}
+.plate:before{left:14px}.plate:after{right:14px}
+/* строка лифта */
+.lift{position:absolute;left:206px;right:0;bottom:0;height:112px;display:flex;align-items:center;gap:34px;padding:0 60px;background:linear-gradient(#170f0b,#0d0806);border-top:4px solid #8d6a33;font-size:44px;color:var(--amber);text-shadow:0 0 18px #ff9d2e59}
+.lift small{font:700 22px/1 Arial,sans-serif;letter-spacing:4px;color:#c9a45c;border:2px solid #8d6a33;padding:10px 14px 9px;border-radius:5px;text-shadow:none}
+/* отчёт */
+.page{position:absolute;inset:0;background:#fff;color:#193450;font-family:Arial,sans-serif}
+.page .top{position:absolute;left:0;right:0;top:0;height:26px;background:#1b416f}
+.page .hd{position:absolute;left:120px;right:120px;top:72px;padding-bottom:26px;border-bottom:5px solid #1b416f;box-shadow:0 7px #dbe3ee;display:flex;justify-content:space-between;align-items:baseline;font-size:34px;color:#606b78}
+.page .hd b{font-size:59px;color:#1b416f}
+.page h1{position:absolute;left:120px;top:236px;font-size:84px;letter-spacing:-2px;color:#17375e}
+.page .row{position:absolute;left:120px;right:120px;height:116px;display:flex;align-items:center;font-size:47px;background:#ebf0f6;padding-left:38px}
+.page .row b{position:absolute;left:1098px}
+.page .src{position:absolute;left:120px;top:808px;font-size:34px;color:#414852}
+.page .ft{position:absolute;left:0;right:0;bottom:0;height:114px;background:#1b416f;color:#fff;font-size:37px;display:flex;align-items:center;justify-content:space-between;padding:0 122px}
+.leaf{position:absolute;inset:0;transition:transform 1.9s var(--ease);filter:drop-shadow(0 0 34px #0008)}
+.leaf.l{clip-path:inset(0 50% 0 0)}.leaf.r{clip-path:inset(0 0 0 50%)}
+.open .leaf.l{transform:translateX(-960px)}.open .leaf.r{transform:translateX(960px)}
+/* занавески, свет и движение */
+.drape{position:absolute;top:0;bottom:0;width:52%;background:repeating-linear-gradient(90deg,#5c1420 0 14px,#8a2431 26px,#6d1a27 44px);transition:transform 2.4s var(--ease)}
+.drape.l{left:0;transform-origin:0 0}.drape.r{right:0;transform-origin:100% 0}
+.win.opened .drape{transform:scaleX(.06)}
+.win img{animation:lamp .7s ease-out both}
+@keyframes lamp{from{filter:brightness(.05)}to{filter:none}}
+/* восьмёрка срывается с верхнего винта, проседает и ложится набок, один короткий отскок; элементу дать display:inline-block */
+@keyframes fall8{0%,12%{transform:none}16%{transform:rotate(-3deg)}58%{transform:translateY(.13em) rotate(97deg)}76%{transform:translateY(.09em) rotate(85deg)}90%,100%{transform:translateY(.1em) rotate(90deg)}}
+/* зеркальный снимок W22 поворачивается к зрителю */
+.mirror{transition:transform 1.3s var(--ease)}.mirror.on{transform:perspective(2200px) rotateY(180deg)}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}

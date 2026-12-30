@@ -88,7 +88,7 @@
     "width": 900,
     "height": 1600,
     "staged": true,
-    "note": "Фотопостановка. Встреча придумана для открытки.",
+    "note": "Фотопостановка. У шести сотрудниц лица из P11. Образ гостьи создан по P07.",
     "proof": "Proofs/visit.jpg"
   },
   {
@@ -339,8 +339,76 @@
     "proof": null
   },
   {
+    "id": "comedy-snegurochka",
+    "title": "Диас и мешок сюрпризов",
+    "original": [
+      "Originals/P31.jpg"
+    ],
+    "image": "Art/comedy-snegurochka.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Постановка. Позы и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "comedy-rooftop-rock",
+    "title": "Рок на крыше",
+    "original": [
+      "Originals/T11.jpg",
+      "Originals/T13.jpg"
+    ],
+    "image": "Art/comedy-rooftop-rock.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Постановка. Позы и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "comedy-reindeer-selfie",
+    "title": "Олень влез в кадр",
+    "original": [
+      "Originals/T21.jpg",
+      "Originals/T22.jpg"
+    ],
+    "image": "Art/comedy-reindeer-selfie.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Постановка. Позы и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "comedy-london-tea",
+    "title": "Чай с видом на Биг-Бен",
+    "original": [
+      "Originals/W26.jpg",
+      "Originals/P14.jpg"
+    ],
+    "image": "Art/comedy-london-tea.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Постановка. Позы и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "comedy-horse-premiere",
+    "title": "Зимняя премьера",
+    "original": [
+      "Originals/P04.jpg"
+    ],
+    "image": "Art/comedy-horse-premiere.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Постановка. Позы и эмоции изменены.",
+    "proof": null
+  },
+  {
     "id": "backstage",
-    "title": "Перед церемонией",
+    "title": "За кулисами награждения",
     "original": [
       "Originals/P14.jpg",
       "Originals/P16.jpg",
@@ -350,12 +418,12 @@
     "width": 1536,
     "height": 1024,
     "staged": true,
-    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "note": "Постановка. Три портрета объединены в одну праздничную сцену.",
     "proof": null
   },
   {
     "id": "frostman",
-    "title": "Подготовка Деда Мороза",
+    "title": "Дед Мороз в бархатном кафтане",
     "original": [
       "Originals/T25.jpg"
     ],
@@ -363,7 +431,7 @@
     "width": 1086,
     "height": 1448,
     "staged": true,
-    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "note": "Постановка. Добавлены костюм и праздничное окружение.",
     "proof": null
   },
   {
@@ -376,12 +444,12 @@
     "width": 1086,
     "height": 1448,
     "staged": true,
-    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "note": "Постановка. На лестнице появились гирлянды и ящики мандаринов.",
     "proof": null
   },
   {
     "id": "symphony",
-    "title": "Домашний оркестр",
+    "title": "Симфония «Зерде»",
     "original": [
       "Originals/P32.jpg"
     ],
@@ -389,12 +457,12 @@
     "width": 1600,
     "height": 1200,
     "staged": true,
-    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "note": "Постановка. Добавлены инструменты и декорации. Центральные участки лиц перенесены с исходного снимка.",
     "proof": null
   },
   {
     "id": "cookie",
-    "title": "Пряничный дом",
+    "title": "Пряничная лавина",
     "original": [
       "Originals/P27.jpg"
     ],
@@ -402,12 +470,25 @@
     "width": 1086,
     "height": 1448,
     "staged": true,
-    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "note": "Постановка. На праздничном столе появился огромный пряничный дом.",
+    "proof": null
+  },
+  {
+    "id": "snowdance",
+    "title": "Выход Снегурочки",
+    "original": [
+      "Originals/P31.jpg"
+    ],
+    "image": "Art/snowdance.jpg",
+    "width": 1448,
+    "height": 1086,
+    "staged": true,
+    "note": "Постановка. Эмоции и позы изменены.",
     "proof": null
   },
   {
     "id": "muscle",
-    "title": "Мандариновая тяжёлая атлетика",
+    "title": "Мандариновые гантели",
     "original": [
       "Originals/P31.jpg",
       "Originals/P13.jpg"
@@ -416,12 +497,27 @@
     "width": 1536,
     "height": 1024,
     "staged": true,
-    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "note": "Постановка. Эмоции и позы изменены.",
+    "proof": null
+  },
+  {
+    "id": "partyagents",
+    "title": "Операция «Конфетти»",
+    "original": [
+      "Originals/P14.jpg",
+      "Originals/P16.jpg",
+      "Originals/P21.jpg"
+    ],
+    "image": "Art/partyagents.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Постановка. Эмоции и позы изменены.",
     "proof": null
   },
   {
     "id": "baursak",
-    "title": "Баурсак на всю команду",
+    "title": "Баурсак на один укус",
     "original": [
       "Originals/P13.jpg"
     ],
@@ -429,7 +525,7 @@
     "width": 1122,
     "height": 1402,
     "staged": true,
-    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "note": "Постановка. Эмоции и позы изменены.",
     "proof": null
   },
   {
@@ -448,7 +544,7 @@
   },
   {
     "id": "sol-snowtoys",
-    "title": "Серьёзные переговоры о снежках",
+    "title": "Переговоры о снежках",
     "original": [
       "Originals/P10.jpg"
     ],
@@ -475,6 +571,35 @@
     "proof": null
   },
   {
+    "id": "sol-astana",
+    "title": "Встреча у ёлки в Астане",
+    "original": [
+      "Originals/P07.jpg",
+      "Originals/P16.jpg"
+    ],
+    "image": "Art/sol-astana.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка, эмоции и позы изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-olivier",
+    "title": "Миссия «Оливье»",
+    "original": [
+      "Originals/W07.jpg",
+      "Originals/W06.jpg",
+      "Originals/W23.jpg"
+    ],
+    "image": "Art/sol-olivier.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка, эмоции и позы изменены.",
+    "proof": null
+  },
+  {
     "id": "sol-express",
     "title": "Мандариновый экспресс",
     "original": [
@@ -482,6 +607,19 @@
       "Originals/W27.jpg"
     ],
     "image": "Art/sol-express.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка, эмоции и позы изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-tubing",
+    "title": "Шапка улетела!",
+    "original": [
+      "Originals/T03.jpg"
+    ],
+    "image": "Art/sol-tubing.jpg",
     "width": 1536,
     "height": 1024,
     "staged": true,

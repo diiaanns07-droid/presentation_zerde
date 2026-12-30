@@ -1370,5 +1370,235 @@
       "../Photos/Originals/P06.jpg"
     ],
     "note": "Художественная постановка. Обстановка и наряды изменены."
+  },
+  {
+    "id": 99,
+    "title": "На съёмках новогоднего фильма",
+    "image": "People/099-cinema-studio-01.png",
+    "staged": true,
+    "width": 1448,
+    "height": 1086,
+    "sha256": "04523a97742d5e503f911ffdcff53b90218e4e0196665bb2f60cc695e2244a53",
+    "preferred": "../Photos/Art/cinema-studio-01.jpg",
+    "originals": [
+      "../Photos/Originals/P32.jpg"
+    ],
+    "note": "Художественная постановка. Коллеги на киностудии."
+  },
+  {
+    "id": 100,
+    "title": "Хозяйка снежного городка",
+    "image": "People/100-cinema-globe-02.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "01f7ee1db47eb124b33e937b6151810fce8789e21983e9a1569787d2388f5b0a",
+    "preferred": "../Photos/Art/cinema-globe-02.jpg",
+    "originals": [
+      "../Photos/Originals/P07.jpg"
+    ],
+    "note": "Художественная постановка. Японская улица внутри снежного шара."
+  },
+  {
+    "id": 101,
+    "title": "Мандарины на орбите",
+    "image": "People/101-cinema-orbit-03.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a7a7496044283e5207b3187d241333ffc7bb2a4393015e03f523282712ae328e",
+    "preferred": "../Photos/Art/cinema-orbit-03.jpg",
+    "originals": [
+      "../Photos/Originals/T25.jpg",
+      "../Photos/Originals/P13.jpg"
+    ],
+    "note": "Художественная постановка. Новогодние подарки в невесомости."
+  },
+  {
+    "id": 102,
+    "title": "Кондитерская в шоколадных горах",
+    "image": "People/102-cinema-railway-04.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1be467307a6345c1c568c0b3a5a8ff4a0d521e424f093a4cc68ae55d67a877c5",
+    "preferred": "../Photos/Art/cinema-railway-04.jpg",
+    "originals": [
+      "../Photos/Originals/P04.jpg"
+    ],
+    "note": "Художественная постановка. Шоколадные горы и поезда из конфет."
+  },
+  {
+    "id": 103,
+    "title": "Бильярд с ёлочными шарами",
+    "image": "People/103-extra-billiards.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "be273445dc735305a87afba06ee74ac9d6bf23923eb8592f6e3155a7f550bdfe",
+    "preferred": "../Photos/Art/extra-billiards.jpg",
+    "originals": [
+      "../Photos/Originals/T04.jpg"
+    ],
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом."
+  },
+  {
+    "id": 104,
+    "title": "В кресле Деда Мороза",
+    "image": "People/104-extra-parcel.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "1dfa5a0943e11a1fb4b18533b99ead86e20530600113fbaba55534227be92d9c",
+    "preferred": "../Photos/Art/extra-parcel.jpg",
+    "originals": [
+      "../Photos/Originals/W09.jpg"
+    ],
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом."
+  },
+  {
+    "id": 105,
+    "title": "Паспортный контроль для снеговика",
+    "image": "People/105-extra-passport.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "199d35526e9b3069b9739ef93f794015ac3e5209d9ab6a2212ce63cda353eb7b",
+    "preferred": "../Photos/Art/extra-passport.jpg",
+    "originals": [
+      "../Photos/Originals/W26.jpg"
+    ],
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом."
+  },
+  {
+    "id": 106,
+    "title": "Новогодний джаз",
+    "image": "People/106-stage-new-year-jazz.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "2435d412b61828947c7442541bf24b45ad1c5abe84f9720321970518e55ada83",
+    "preferred": "../Photos/Art/stage-new-year-jazz.jpg",
+    "originals": [
+      "../Photos/Originals/P14.jpg",
+      "../Photos/Originals/P16.jpg",
+      "../Photos/Originals/P21.jpg"
+    ],
+    "note": "Художественная постановка. Сотрудницы в образе джазового трио."
+  },
+  {
+    "id": 107,
+    "title": "Ёлка в опере",
+    "image": "People/107-stage-opera-box.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "3178ce473a236508bb46380fca0f2ab387f468a07ebb23cb4201a1e505d1038a",
+    "preferred": "../Photos/Art/stage-opera-box.jpg",
+    "originals": [
+      "../Photos/Originals/P10.jpg"
+    ],
+    "note": "Художественная постановка. Новогодний спектакль в оперном театре."
+  },
+  {
+    "id": 108,
+    "title": "Оркестр снеговиков",
+    "image": "People/108-stage-snowman-orchestra.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "16f093c6c8c42b16eef810c95267e8dfa74d1af13c02bd418656b6de971a0631",
+    "preferred": "../Photos/Art/stage-snowman-orchestra.jpg",
+    "originals": [
+      "../Photos/Originals/P13.jpg"
+    ],
+    "note": "Художественная постановка. Азамат дирижирует оркестром механических снеговиков."
+  },
+  {
+    "id": 109,
+    "title": "Новогодний фокус",
+    "image": "People/109-stage-holiday-magic.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "7b39fa1688db6a48dd269e5f548426c6e09cbd79c78c0910258c30c906a3833f",
+    "preferred": "../Photos/Art/stage-holiday-magic.jpg",
+    "originals": [
+      "../Photos/Originals/T11.jpg",
+      "../Photos/Originals/T13.jpg"
+    ],
+    "note": "Художественная постановка. Иллюзионистки показывают праздничный фокус."
+  },
+  {
+    "id": 110,
+    "title": "Вести из стеклянного иглу",
+    "image": "People/110-more-winter-04.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ab8d94082e55b8124c4e4962f6afbef6ad4399e6b716417c747ee2505eab8ce6",
+    "preferred": "../Photos/Art/more-winter-04.jpg",
+    "originals": [
+      "../Photos/Originals/T03.jpg"
+    ],
+    "note": "Художественная постановка. Обстановка, наряды и позы изменены."
+  },
+  {
+    "id": 111,
+    "title": "Когда весь Нью-Йорк на ладони",
+    "image": "People/111-extra-skyline.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "7b0e235d8d297fe8c7b263cf8ffe9a907fc73d2a0862899a2989518a9434ae34",
+    "preferred": "../Photos/Art/extra-skyline.jpg",
+    "originals": [
+      "../Photos/Originals/P02.jpg"
+    ],
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом."
+  },
+  {
+    "id": 112,
+    "title": "Новогодний экипаж",
+    "image": "People/112-sat-flight-crew.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "3e751d4a8ccca97f1625b84e69c789fbee4de900a9cd06d38ef0f2241e2c6681",
+    "preferred": "../Photos/Art/sat-flight-crew.jpg",
+    "originals": [
+      "../Photos/Originals/P31.jpg"
+    ],
+    "note": "Фотопостановка. Вся команда примерила форму экипажа праздничного рейса."
+  },
+  {
+    "id": 113,
+    "title": "Подарок на крючке",
+    "image": "People/113-sat-ice-fishing.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "71b7b535481968ebe865ab5373e9aa29ae7e57154413d174d54881362b27f961",
+    "preferred": "../Photos/Art/sat-ice-fishing.jpg",
+    "originals": [
+      "../Photos/Originals/P13.jpg",
+      "../Photos/Originals/T25.jpg"
+    ],
+    "note": "Фотопостановка. На зимней рыбалке клюнул новогодний подарок."
+  },
+  {
+    "id": 114,
+    "title": "Фабрика ёлочных игрушек",
+    "image": "People/114-sat-ornament-factory.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "86e1fb0200cbbc88a763a82540d17b476fa03974f92fd68c4251b7c941b38c95",
+    "preferred": "../Photos/Art/sat-ornament-factory.jpg",
+    "originals": [
+      "../Photos/Originals/P04.jpg",
+      "../Photos/Originals/P01.jpg"
+    ],
+    "note": "Фотопостановка. Коллеги расписывают ёлочные шары. У P01 очки закрывают глаза и на исходнике, и на постановочном кадре, поэтому сходство можно оценить лишь частично."
   }
 ]

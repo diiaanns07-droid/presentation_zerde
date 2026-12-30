@@ -38,17 +38,8 @@ html,body{height:100%;background:#000;overflow:hidden;font-family:"PT Serif",Geo
 .gar circle{animation:tw 2.6s infinite alternate ease-in-out}.gar circle:nth-child(3n){animation-delay:-.9s}.gar circle:nth-child(3n+1){animation-delay:-1.8s}
 @keyframes tw{from{opacity:.45}to{opacity:1}}
 /* отчёт */
-.rep{background:#fff;color:#1a3a5f;font-family:Arial,"Liberation Sans",sans-serif}
-.rep .b{position:absolute;left:0;right:0;background:#1c416d}
-.rep h1{position:absolute;left:120px;top:330px;font-size:118px;letter-spacing:-3px}
-.rep h2{position:absolute;left:120px;top:180px;font-size:70px;letter-spacing:-1px}
-.rep p{position:absolute;left:120px;font-size:54px;line-height:70px;font-weight:400;color:#33475c}
-.rep .ft{position:absolute;bottom:36px;color:#fff;font-size:36px;font-weight:400}
-.rep table{position:absolute;left:120px;top:330px;width:1680px;border-collapse:collapse;font-size:56px;font-weight:400;color:#22364a}
-.rep td{border-bottom:3px solid #cfd8e1;padding:30px 20px}.rep td:last-child{text-align:right;font-weight:700}
-.rep tr.s td{background:#e8eef5;font-weight:700}
-.ch{position:absolute;top:360px;width:800px;height:380px;border:5px solid #1c416d;border-radius:12px;padding:60px;font-size:66px;line-height:1.25;color:#1a3a5f}
-.ch small{display:block;font-size:50px;font-weight:400;color:#33475c;margin-top:16px}
+.rep{background:#fff;font-family:Arial,"Liberation Sans",sans-serif}
+.rep svg{display:block}
 .toast{position:absolute;right:60px;bottom:160px;background:#22364a;color:#fff;font-size:44px;font-weight:400;padding:34px 46px;border-radius:12px;animation:toast .5s 1.6s cubic-bezier(.2,.9,.3,1) both}
 @keyframes toast{from{transform:translateX(900px)}}
 /* простыня */
@@ -84,3 +75,4 @@ html,body{height:100%;background:#000;overflow:hidden;font-family:"PT Serif",Geo
 #hud{position:absolute;left:70px;top:14px;z-index:50;font:700 26px/1.3 Arial,sans-serif;background:rgba(0,0,0,.75);color:#fff;padding:12px 20px;border-radius:10px;display:none;white-space:pre-line}
 .L .gar{clip-path:inset(0 0 0 860px)}.R .gar{clip-path:inset(0 860px 0 0)}
 .cap .in,.mid .in,.msg{text-wrap:balance}.cap span.in{display:block}
+#blk{position:absolute;inset:0;background:#000;z-index:60;display:none}

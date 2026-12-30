@@ -57,21 +57,27 @@ function garland(){var s='<svg class="gar" viewBox="0 0 1808 150"><path d="',c=[
 function card(e,h){e.className='fr';e.innerHTML='<div class="bg"></div>'+garland()+'<div class="mid">'+h+'</div>'}
 // ---------- особые кадры
 var H={
-rep:function(e,f){var n=stage._full?184:184,ft=function(a,b){return '<div class="b" style="top:0;height:25px"></div><div class="b" style="bottom:0;height:114px"></div><span class="ft" style="left:120px">'+a+'</span><span class="ft" style="right:120px">'+b+'</span>'},
- top='<b style="position:absolute;left:120px;top:66px;font-size:58px">ЗЕРДЕ</b><span style="position:absolute;right:120px;top:84px;font-size:34px;font-weight:400;color:#66727f">Декабрь 2026 г.</span>',
- cover=function(a,b,x){return top+'<h1>Годовой отчёт</h1><p style="top:490px">Итоги работы учебного центра<br>за 2026 год</p><p style="top:780px;font-size:44px">Докладчик — Диас</p>'+ft(a,b)+(x||'')};
- var v={cover:function(){return cover('Пункт 1. Утверждение повестки','1 из 184')},
- method:function(){return top+'<h2>Методология подготовки отчёта</h2><table><tr><td>Январь — сентябрь</td><td>со слов очевидцев</td></tr><tr><td>Октябрь — декабрь</td><td>личное присутствие</td></tr></table>'+ft('Пункт 2. Источники данных','2 из 184')},
- table:function(){return top+'<h2>Выдано сертификатов</h2><table><tr><td>Государственные учреждения</td><td>1 652</td></tr><tr><td>«Профессиональный бухгалтер РК»</td><td>358</td></tr><tr class="s"><td>Итого</td><td>2 010</td></tr></table><p style="top:800px;font-size:48px">Просьба запомнить итог.</p>'+ft('Пункт 3. Показатели','3 из 184')},
- inv:function(){return top+'<h2>Инвентаризация</h2><table><tr><td>Ноутбуки, новые</td><td>20</td></tr><tr><td>Контейнер пищевой</td><td>1</td></tr><tr><td>Крышка от контейнера</td><td style="color:#b3261e">не найдена</td></tr></table><p style="top:800px;font-size:48px">Поиски продолжаются.</p>'+ft('Пункт 4. Материальная база','4 из 184')},
- pick:function(){return top+'<h2>Выберите вариант доклада</h2><div class="ch" style="left:120px">Отчёт полный<small>184 слайда</small></div><div class="ch" style="left:1000px;background:#e8eef5">Отчёт краткий<small>183 слайда</small></div>'+ft('Пункт 5. Регламент','5 из 184')},
- short:function(){T(1700,FX.pop);return cover('Краткая версия','1 из 183','<div class="toast">Удалён слайд «Спасибо за внимание»</div>')},
- end:function(){return top+'<h1 style="top:400px">Спасибо за внимание</h1>'+ft('Слайд восстановлен','184 из 184')}};
+rep:function(e,f){ // страницы 1–4 повторяют исходный отчёт точь-в-точь (сетка 1600×900 × 1.2)
+ var B='#1d426d',D='#1c344e',G='#444e59',t=function(s,x,y,z,c,b,a){return '<text x="'+x*1.2+'" y="'+y*1.2+'" font-size="'+z*1.2+'" fill="'+(c||D)+'" font-weight="'+(b?700:400)+'"'+(a?' text-anchor="end"':'')+'>'+s+'</text>'},
+ r=function(x,y,w,h,c){return '<rect x="'+x*1.2+'" y="'+y*1.2+'" width="'+w*1.2+'" height="'+h*1.2+'" fill="'+c+'"/>'},
+ tit=function(s){return t(s,100,257,66,D,1)},
+ doc=function(a,b,x){return '<svg width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Arial,Liberation Sans,sans-serif">'+r(0,0,1600,900,'#fff')+r(0,0,1600,21,B)+t('ЗЕРДЕ',100,101,51,B,1)+t('Декабрь 2026 г.',1500,101,29,'#606873',0,1)+r(100,132.5,1400,3.5,B)+r(100,137,1400,5,'#e0e5ec')+r(0,805,1600,95,B)+t(a,100,862,30,'#fff')+t(b,1500,862,30,'#fff',0,1)+x+'</svg>'},
+ tab=function(L,h){return L.map(function(q,i){var k=h?i:i+1,y=322+i*98,c=k===0?'#fff':q[2]||D;return r(100,y,1400,95,[B,'#e9eff5','#f5f8fb','#e1e9f3'][k])+t(q[0],129,y+61,k===0?32:38,k===0?'#fff':D,k===3)+t(q[1],1465,y+61,k===0?32:39,c,1,1)}).join('')},
+ cov=t('Годовой отчёт',100,431,106,D,1)+t('Итоги работы учебного центра за 2026 год',100,516,47,G)+t('Диас',100,597,32,'#666d78'),
+ v={cover:function(){return doc('Пункт 1. Утверждение повестки','1 из 184',cov)},
+ list:function(){return doc('Пункт 2. Основные вопросы','2 из 184',tit('Содержание')+['Основные показатели','Результаты по направлениям','Планы на 2027 год'].map(function(s,i){return t(i+1+'.',111,383+107*i,42,B,1)+t(s,196,383+107*i,44,G)}).join(''))},
+ table:function(){return doc('Пункт 3. Результаты за год','3 из 184',tit('Выдача сертификатов за 2026 год')+tab([['Направление','Количество'],['Государственные учреждения','1 652'],['«Профессиональный бухгалтер РК»','358'],['Итого','2 010']],1))},
+ bars:function(){return doc('Пункт 4. Аналитическая часть','4 из 184',tit('Структура выдачи сертификатов')+[['Государственные учреждения',1652,'1 652','#305b8a'],['«Профессиональный бухгалтер РК»',358,'358','#7399be']].map(function(q,i){var y=317+i*174,w=q[1]*.724;return t(q[0],106,y+37,35,G)+r(106,y+61,w,64,q[3])+t(q[2],132+w,y+107,38,D,1)}).join('')+t('Всего выдано 2 010 сертификатов.',106,721,31,G))},
+ method:function(){return doc('Пункт 5. Разное','5 из 184',tit('Методология подготовки отчёта')+tab([['Январь — сентябрь','со слов очевидцев'],['Октябрь — декабрь','личное присутствие']]))},
+ inv:function(){return doc('Пункт 6. Материальная база','6 из 184',tit('Инвентаризация')+tab([['Ноутбуки, новые','20'],['Контейнер пищевой','1'],['Крышка от контейнера','не найдена','#b3261e']])+t('Поиски продолжаются.',106,721,31,G))},
+ pick:function(){return doc('Пункт 7. Регламент','7 из 184',tit('Выберите вариант доклада')+'<g stroke="'+B+'" stroke-width="5">'+r(100,350,670,280,'#fff')+r(830,350,670,280,'#e1e9f3')+'</g>'+t('Отчёт полный',150,470,56,D,1)+t('184 слайда',150,550,44,G)+t('Отчёт краткий',880,470,56,D,1)+t('183 слайда',880,550,44,G))},
+ short:function(){f.q||T(1700,FX.pop);return doc('Краткая версия','1 из 183',cov)+'<div class="toast">Удалён слайд «Спасибо за внимание»</div>'},
+ end:function(){return doc('Слайд восстановлен','184 из 184',t('Спасибо за внимание',100,470,106,D,1))}};
  e.className='fr rep';e.innerHTML=v[f.v]()},
 sheet:function(e,f,fresh){
  var X=['','<big>СВОИ</big>Новогодний диафильм','Диктора нет.<br>Титры читаем хором','Буквы крупные.<br>Очки можно не искать'];
  if(fresh){e.className='fr';e.innerHTML='<div id="room"></div><div class="wrap"><div class="page"><div class="rep" style="position:absolute;inset:0"></div><div class="shT" style="display:none"></div><div class="fold"></div><div class="warm"></div></div></div><div class="beam"></div><svg class="shs" viewBox="0 0 1920 1080"><defs><filter id="cloth" x="-5%" y="-8%" width="110%" height="118%"><feTurbulence type="fractalNoise" baseFrequency=".0016 .0045" numOctaves="2" seed="7"/><feDisplacementMap class="dm" in="SourceGraphic" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter><radialGradient id="glo"><stop offset="0" stop-color="#fff7de"/><stop offset=".16" stop-color="#ffd98a"/><stop offset=".34" stop-color="#ffb84d" stop-opacity=".42"/><stop offset="1" stop-color="#ffb84d" stop-opacity="0"/></radialGradient></defs><path class="ln" fill="none" stroke="#1c416d" stroke-width="5"/><g class="bu"></g><g class="pn"></g></svg>';
-  var tmp=document.createElement('div');H.rep(tmp,{v:'short'});var tt=tmp.querySelector('.toast');tt&&tt.remove();e.querySelector('.rep').innerHTML=tmp.innerHTML}
+  var tmp=document.createElement('div');H.rep(tmp,{v:'short',q:1});var tt=tmp.querySelector('.toast');tt&&tt.remove();e.querySelector('.rep').innerHTML=tmp.innerHTML}
  var S=function(k,lit,sag){var mix=function(a,b,k){return a+(b-a)*k},g=function(c){return e.querySelector(c)};
   g('.wrap').style.transform='scale('+mix(1,.74,k)+') translateY('+mix(0,20,k)+'px)';g('.page').style.filter=k?'url(#cloth)':'none';g('.dm').setAttribute('scale',(f.v?42:90)*k);g('.fold').style.opacity=k;g('.warm').style.opacity=.42*k;g('.beam').style.opacity=k;
   var x0=mix(120,40,k),x1=mix(1800,1880,k),y=mix(160,92,k),p=[],fn=function(t){return y+sag*(4*t*(1-t))*(k<1?1:.55+.45*Math.abs(Math.sin(t*Math.PI*3)))},i,b='',c='';
@@ -92,7 +98,7 @@ num:function(e){card(e,'<div class="cards">'+[['LRT, Астана','1 000+'],['�
 exam:function(e,f,fresh){card(e,'<div style="margin-bottom:30px"><b>Экзамен.</b> Сколько сертификатов мы выдали?</div>'+['2 001','2 010','2 100'].map(function(x,i){return '<div class="op'+(f.v&&i===1?' y':'')+'">'+(i+1)+'. &nbsp;'+x+'</div>'}).join('')+'<div class="in" style="margin-top:30px;font-size:72px">'+(f.v?'Это был слайд 3':'Ответ показываем на пальцах')+'</div>')},
 hands:function(e){e.className='fr full';var L=[['P21',330,1020],['P16',320,1200],['P14',330,980]];e.innerHTML='<div class="trip">'+L.map(function(a){var I=IMG[a[0]],s=595/460*I.w/I.o,k=I.w/I.o;return '<div><div class="cam" style="transform:scale('+(595/(460*k))+') translate('+(-a[1]*k)+'px,'+(-Math.min((a[2]-170)*k,I.h-890*460*k/595))+'px)"><img src="'+img(a[0])+'"></div></div>'}).join('')+'</div><div class="cap"><span class="in"><b>Три пары рук.</b> Все держат интригу</span></div>'},
 aw:function(e,f){e.className='fr L aw';var a={p:f.p,k:'L',c:[.5,.36,1.15]},c=cam([860,1080],a),I=IMG[f.p];e.innerHTML='<div class="bg"></div><div class="pic"><div class="cam" style="width:'+I.w+'px;height:'+I.h+'px;transform:'+c.t+'"><img src="'+img(f.p)+'"></div></div>'+garland()+'<div class="cap"><div class="place in">'+f.pl+'</div><div class="nm in" style="animation-delay:.25s">'+f.n+'</div><div class="ps in" style="animation-delay:.5s">'+f.t+'</div>'+(f.z?'<div class="pz in" style="animation-delay:.9s">'+f.z+'</div>':'')+'</div>'},
-ad:function(e,f,fresh){var A=[[2.4,90,0,0,0,60,'Пылесосы закончились.<br>Остался главный приз'],[2.4,90,1,0,0,60,'Видит вас даже в темноте'],[4.4,90,1,0,0,80,'Заводится с одного взгляда'],[6.4,90,1,0,0,150,'Расход: ноль литров'],[2.4,90,.75,.3,0,90,'Паркуется…'],[1.02,0,0,1,-60,-150,'…в карман. Это были камеры']][f.v];
+ad:function(e,f,fresh){var A=[[2.4,90,0,0,0,60,'Пылесосы закончились.<br>Остался главный приз'],[2.4,90,1,0,0,60,'Видит вас даже в темноте'],[4.4,90,1,0,0,80,'Заводится с одного взгляда'],[6.4,90,1,0,0,150,'Расход: ноль литров'],[2.4,90,.75,.3,0,90,'Паркуется…'],[1.3,0,0,1,-231,-250,'…в карман'],[1.3,0,0,1,-231,-250,'Машины не было. Это были камеры']][f.v];
  if(fresh){e.className='fr ad';e.innerHTML='<div class="cm"><div class="ph"><img src="'+img('P15')+'" width="900" height="900"></div></div><div class="gl"></div><div class="gl"></div><div class="tx"></div>'}
  var X=960+A[4],Y=640+A[5],c=e.querySelector('.cm'),p=e.querySelector('.ph'),g=e.querySelectorAll('.gl'),r=38*A[0],a=A[1]*Math.PI/180;c.style.left=X+'px';c.style.top=Y+'px';p.style.transform='rotate('+A[1]+'deg) scale('+A[0]+')';p.style.filter='brightness('+A[3]+')';
  [-1,1].forEach(function(k,i){var D=190*A[0];g[i].style.left=(X-Math.sin(a)*r*k)+'px';g[i].style.top=(Y+Math.cos(a)*r*k)+'px';g[i].style.width=g[i].style.height=D+'px';g[i].style.opacity=A[2]});
@@ -102,7 +108,7 @@ call:function(e){card(e,'<div class="in"><b>Кого-то на фото так �
 timer:function(e){card(e,'<div class="k">Улыбаемся. Того, кто с пультом, тоже зовём</div><div class="big">10</div>');var b=e.querySelector('.big'),n=10;(function t(){T(1000,function(){n--;if(n>0){b.textContent=n;FX.beep();t()}else{FX.snap();e.insertAdjacentHTML('beforeend','<div class="flash"></div>');e.querySelector('.mid').innerHTML='<div class="in" style="font-size:120px"><b>Теперь в кадре все</b></div>'}})})()},
 wish:function(e){var f={p:'tree31',c:[.5,.62,1]};photo(e,{p:'frost31',c:[.5,.6,1],n:'Спасибо, что свои.',t:'С Новым годом! Жаңа жыл құтты болсын!'},true)},
 lid:function(e){card(e,'<svg width="900" height="420" viewBox="0 0 900 420"><g transform="rotate(-6 450 210)"><rect x="120" y="70" width="660" height="260" rx="60" fill="#d9ecf4" opacity=".92"/><rect x="150" y="98" width="600" height="204" rx="44" fill="none" stroke="#8fb9cb" stroke-width="10"/><rect x="60" y="150" width="70" height="100" rx="22" fill="#7fc2a6"/><rect x="770" y="150" width="70" height="100" rx="22" fill="#7fc2a6"/><path d="M210 150 Q420 110 640 142" stroke="#fff" stroke-width="16" fill="none" stroke-linecap="round" opacity=".8"/></g></svg><div class="in" style="margin-top:20px"><b>P. S.</b> Крышка нашлась</div>')},
-disco:function(e){photo(e,{p:'beach31',c:[.5,.62,1],n:'Пункт второй:',t:'танцуют все!'},true);e.insertAdjacentHTML('beforeend','<div class="lights"></div>');(function c(){T(4200,function(){confetti();c()})})()}
+disco:function(e){photo(e,{p:'beach31',c:[.5,.62,1],n:'Пункт второй:',t:'танцуют все!'},true);e.querySelector('.pic').style.filter='brightness(.62)';e.insertAdjacentHTML('beforeend','<div class="lights"></div>');(function c(){T(4200,function(){confetti();c()})})()}
 };
 // ---------- показ
 function words(f){return ((f.n||'')+' '+(f.t||'')).trim().split(/\s+/).length}
@@ -120,7 +126,7 @@ function go(i,how){
  music(musicAt(i));if(!back){if(f.s&&FX[f.s])setTimeout(FX[f.s],(p&&f.tr!=='cut'&&!same)?420:0);if(f.fx==='confetti')T(f.tr==='cut'||same?150:650,confetti)}
  $('lamp').className='';clearTimeout(lampT);var d=(f.d||Math.max(4,2.4+words(f)*.45))*1000;lampT=setTimeout(function(){$('lamp').className='on';if(auto)next()},d);
  preload(i+1);hud();try{location.replace('#'+(i+1))}catch(e){}}
-var lastT=0;
+var lastT=0,num='',numT=0;
 function next(){var t=Date.now();if(t<busy||t-lastT<330)return;lastT=t;if(cur<FR.length-1)go(cur+1)}
 function prev(){var t=Date.now();if(t-lastT<150)return;lastT=t;if(cur>0)go(cur-1,'back')}
 function hud(){var f=FR[cur],g=FR[cur+1];$('hud').textContent=(cur+1)+' из '+FR.length+' · '+f.ch+(auto?' · авто':'')+(muted?' · без звука':'')+'\nДальше: '+(g?(g.n?g.n.replace(/<br>/g,' ')+' ':'')+(g.t||g.b||g.v||g.h):'конец')}
@@ -128,6 +134,11 @@ function scene(d){var s=FR[cur].si+d;if(d<0&&FR[cur].i>0)s=FR[cur].si;for(var i=
 function full(){var d=document;d.fullscreenElement?d.exitFullscreen():d.documentElement.requestFullscreen&&d.documentElement.requestFullscreen()}
 addEventListener('keydown',function(e){if(e.ctrlKey||e.altKey||e.metaKey)return;var k=e.key,c=e.code;
  if(e.repeat&&k!=='+'&&k!=='-')return;
+ if($('blk').style.display==='block'){$('blk').style.display='none';if(mus)mus.volume=vol;e.preventDefault();return}
+ if(/^[0-9]$/.test(k)){num+=k;clearTimeout(numT);numT=setTimeout(function(){num=''},2500);return}
+ if(k==='Enter'&&num){var q=+num;num='';e.preventDefault();if(q>=1&&q<=FR.length)go(q-1,'jump');return}
+ if(k==='F5'){e.preventDefault();full();return}
+ if(c==='KeyB'||k==='.'){$('blk').style.display='block';if(mus)mus.volume=0;return}
  if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='Enter'||k==='ArrowDown'){e.preventDefault();next()}
  else if(k==='ArrowLeft'||k==='PageUp'||k==='ArrowUp'||k==='Backspace'){e.preventDefault();prev()}
  else if(c==='KeyF')full();else if(k==='Home')go(0,'jump');else if(k==='End')go(FR.length-1,'jump');

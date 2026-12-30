@@ -30,7 +30,7 @@ SND = {f[:-4]: 'data:audio/mpeg;base64,' + base64.b64encode(open(S + 'snd/' + f,
 F = ''.join("@font-face{font-family:'PT Serif';font-weight:700;src:url(data:font/woff2;base64,%s) format('woff2');unicode-range:%s}" % (
     base64.b64encode(open(S + 'pt-serif-%s-700-normal.woff2' % n, 'rb').read()).decode(), u) for n, u in
     (('latin', 'U+0000-00FF,U+2013-2026,U+20AC'), ('cyrillic', 'U+0401,U+0410-044F,U+0451,U+2116'), ('cyrillic-ext', 'U+0400,U+0402-040F,U+0450,U+0452-052F')))
-html = '<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Годовой отчёт</title><style>%s%s</style></head><body><div id="stage"><div class="hol" id="hl"></div><div class="hol" id="hr"></div><canvas id="fxc" width="1920" height="1080"></canvas><div id="lamp"></div><div id="hud"></div></div><script>var IMG=%s,SND=%s;</script><script>%s</script><script>%s</script></body></html>' % (
+html = '<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Годовой отчёт</title><style>%s%s</style></head><body><div id="stage"><div class="hol" id="hl"></div><div class="hol" id="hr"></div><canvas id="fxc" width="1920" height="1080"></canvas><div id="lamp"></div><div id="hud"></div><div id="blk"></div></div><script>var IMG=%s,SND=%s;</script><script>%s</script><script>%s</script></body></html>' % (
     F, open(S + 'style.css', encoding='utf-8').read(), json.dumps(IMG), json.dumps(SND), js, pl)
 open(D + '/SVOI_2026.html', 'w', encoding='utf-8').write(html)
 print(len(ids), 'фото,', round(len(html) / 1e6, 1), 'МБ')

@@ -39,6 +39,32 @@
     "proof": "Proofs/kimono31.jpg"
   },
   {
+    "id": "tree31",
+    "title": "Одна гирлянда на всех",
+    "original": [
+      "Originals/P31.jpg"
+    ],
+    "image": "Art/tree31.jpg",
+    "width": 1600,
+    "height": 1200,
+    "staged": true,
+    "note": "Лица из исходного снимка. Сгенерированы костюмы и реквизит.",
+    "proof": "Proofs/tree31.jpg"
+  },
+  {
+    "id": "ktz31",
+    "title": "Весь коллектив на перроне",
+    "original": [
+      "Originals/P31.jpg"
+    ],
+    "image": "Art/ktz31.jpg",
+    "width": 1600,
+    "height": 1200,
+    "staged": true,
+    "note": "Лица из исходного снимка. Сгенерированы костюмы и реквизит.",
+    "proof": "Proofs/ktz31.jpg"
+  },
+  {
     "id": "ice11",
     "title": "Алматы в зимнем бархате",
     "original": [
@@ -50,6 +76,20 @@
     "staged": true,
     "note": "Лица из исходного снимка. Сгенерированы костюмы и реквизит.",
     "proof": "Proofs/ice11.jpg"
+  },
+  {
+    "id": "visit",
+    "title": "Праздничная встреча с Алимой в Алматы",
+    "original": [
+      "Originals/P11.jpg",
+      "Originals/P07.jpg"
+    ],
+    "image": "Art/visit.jpg",
+    "width": 900,
+    "height": 1600,
+    "staged": true,
+    "note": "Фотопостановка. Встреча придумана для открытки.",
+    "proof": "Proofs/visit.jpg"
   },
   {
     "id": "surprise",
@@ -296,6 +336,156 @@
     "height": 1536,
     "staged": true,
     "note": "Художественный вариант. Показывать в паре с оригиналом, черты лица могут отличаться.",
+    "proof": null
+  },
+  {
+    "id": "backstage",
+    "title": "Перед церемонией",
+    "original": [
+      "Originals/P14.jpg",
+      "Originals/P16.jpg",
+      "Originals/P21.jpg"
+    ],
+    "image": "Art/backstage.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "proof": null
+  },
+  {
+    "id": "frostman",
+    "title": "Подготовка Деда Мороза",
+    "original": [
+      "Originals/T25.jpg"
+    ],
+    "image": "Art/frostman.jpg",
+    "width": 1086,
+    "height": 1448,
+    "staged": true,
+    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "proof": null
+  },
+  {
+    "id": "stairs",
+    "title": "Мандариновая лестница",
+    "original": [
+      "Originals/P30.jpg"
+    ],
+    "image": "Art/stairs.jpg",
+    "width": 1086,
+    "height": 1448,
+    "staged": true,
+    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "proof": null
+  },
+  {
+    "id": "symphony",
+    "title": "Домашний оркестр",
+    "original": [
+      "Originals/P32.jpg"
+    ],
+    "image": "Art/symphony.jpg",
+    "width": 1600,
+    "height": 1200,
+    "staged": true,
+    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "proof": null
+  },
+  {
+    "id": "cookie",
+    "title": "Пряничный дом",
+    "original": [
+      "Originals/P27.jpg"
+    ],
+    "image": "Art/cookie.jpg",
+    "width": 1086,
+    "height": 1448,
+    "staged": true,
+    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "proof": null
+  },
+  {
+    "id": "muscle",
+    "title": "Мандариновая тяжёлая атлетика",
+    "original": [
+      "Originals/P31.jpg",
+      "Originals/P13.jpg"
+    ],
+    "image": "Art/muscle.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "proof": null
+  },
+  {
+    "id": "baursak",
+    "title": "Баурсак на всю команду",
+    "original": [
+      "Originals/P13.jpg"
+    ],
+    "image": "Art/baursak.jpg",
+    "width": 1122,
+    "height": 1402,
+    "staged": true,
+    "note": "Фантазия. Поза, образ или выражение лица изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-booth",
+    "title": "Кого нарядили Снегурочкой?",
+    "original": [
+      "Originals/P13.jpg",
+      "Originals/T25.jpg"
+    ],
+    "image": "Art/sol-booth.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка, эмоции и позы изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-snowtoys",
+    "title": "Серьёзные переговоры о снежках",
+    "original": [
+      "Originals/P10.jpg"
+    ],
+    "image": "Art/sol-snowtoys.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка, эмоции и позы изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-confetti",
+    "title": "Победа под конфетти",
+    "original": [
+      "Originals/P14.jpg",
+      "Originals/P16.jpg",
+      "Originals/P21.jpg"
+    ],
+    "image": "Art/sol-confetti.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка, эмоции и позы изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-express",
+    "title": "Мандариновый экспресс",
+    "original": [
+      "Originals/W08.jpg",
+      "Originals/W27.jpg"
+    ],
+    "image": "Art/sol-express.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка, эмоции и позы изменены.",
     "proof": null
   }
 ]

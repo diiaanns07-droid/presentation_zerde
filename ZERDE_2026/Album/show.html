@@ -20,7 +20,7 @@ img{display:block}
 h1,h2{font-family:AlbumD,Album,"Segoe UI",Arial,sans-serif;font-weight:800;letter-spacing:-.012em;line-height:1.08;text-wrap:balance;white-space:pre-line;text-shadow:0 3px 22px rgba(0,0,0,.55)}
 p{white-space:pre-line;text-wrap:balance;line-height:1.28;text-shadow:0 2px 14px rgba(0,0,0,.6)}
 .wide .txt{left:88px;right:88px;bottom:62px}.wide h1{font-size:78px}.wide p{font-size:45px;margin-top:14px;color:#ffe9bd}
-.wide.has .txt{right:auto;max-width:var(--w,1180px)}
+.wide.tr .tag{left:auto;right:88px}.wide.has .txt{right:auto;max-width:var(--w,1180px)}
 .wide.right .txt{left:auto;right:88px;text-align:right;max-width:1080px}.duo.right .txt{max-width:830px}
 .big h1{font-size:150px;color:#ffd987}.big p{font-size:56px}
 .tall .txt{top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;gap:26px}
@@ -87,7 +87,7 @@ const pic=(k,c,y)=>{const i=new Image;i.src=src(k);i.className=c||'';if(y!=null)
 const TAG={real:'<div class="tag real rise">Как было</div>',art:'<div class="tag art rise">Как запомнилось <i>фотомонтаж</i></div>'};
 let cur=-1,layer=null,cap=null,since=performance.now(),started=0,auto=q.has('auto'),timer=0,busy=0;
 function build(s){
- const L=el('div','layer '+s.l+(s.kb?'':'')),C=el('div','cap '+[s.l,s.big?'big':'',s.ins?'has':'',s.right?'right':'',s.left?'left':'',s.soft?'soft':''].join(' ')),p=s.p[0];
+ const L=el('div','layer '+s.l+(s.kb?'':'')),C=el('div','cap '+[s.l,s.big?'big':'',s.ins?'has':'',s.right?'right':'',s.tr?'tr':'',s.left?'left':'',s.soft?'soft':''].join(' ')),p=s.p[0];
  const head=(h,x,t='h1')=>h?`<${t} class="rise ${x||''}">${nb(h)}</${t}>`:'',para=(x,c)=>x?`<p class="rise ${c||'r2'}">${nb(x)}</p>`:'';
  if(s.l=='wide'){const i=pic(p,'fill',s.y??30);if(!s.tag||s.tag=='art'&&!/31$|symphony|az|dad/.test(p))i.classList.add('kb');L.append(i,el('div','foot'));if(!s.s&&!s.big)L.lastChild.style.height='400px';
   C.innerHTML=(TAG[s.tag]||'')+`<div class="txt">${head(s.h)}${para(s.s)}</div>`;

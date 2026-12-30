@@ -339,6 +339,62 @@
     "proof": null
   },
   {
+    "id": "bloopers-laptops-01",
+    "title": "Башня ноутбуков",
+    "original": [
+      "Originals/W03.jpg"
+    ],
+    "image": "Art/bloopers-laptops-01.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка. В башне 22 ноутбука. Фактически закупили 20. Используйте кадр без числовой подписи.",
+    "proof": null
+  },
+  {
+    "id": "bloopers-chocolate-02",
+    "title": "Шоколадные двойники",
+    "original": [
+      "Originals/T17.jpg",
+      "Originals/T20.jpg",
+      "Originals/T24.jpg"
+    ],
+    "image": "Art/bloopers-chocolate-02.jpg",
+    "width": 1534,
+    "height": 1025,
+    "staged": true,
+    "note": "Художественная постановка. Поза и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-cinema-taxi",
+    "title": "Такси с подарками",
+    "original": [
+      "Originals/P01.jpg",
+      "Originals/P04.jpg"
+    ],
+    "image": "Art/sol-cinema-taxi.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка. Поза и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-cinema-sidecar",
+    "title": "Ёлка с доставкой",
+    "original": [
+      "Originals/P13.jpg",
+      "Originals/T25.jpg"
+    ],
+    "image": "Art/sol-cinema-sidecar.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка. Поза, эмоции и причёска изменены.",
+    "proof": null
+  },
+  {
     "id": "comedy-snegurochka",
     "title": "Диас и мешок сюрпризов",
     "original": [
@@ -366,6 +422,20 @@
     "proof": null
   },
   {
+    "id": "comedy-tree-cake",
+    "title": "Ёлка с кремом",
+    "original": [
+      "Originals/T16.jpg",
+      "Originals/T20.jpg"
+    ],
+    "image": "Art/comedy-tree-cake.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Постановка. Позы и эмоции изменены.",
+    "proof": null
+  },
+  {
     "id": "comedy-reindeer-selfie",
     "title": "Олень влез в кадр",
     "original": [
@@ -373,6 +443,20 @@
       "Originals/T22.jpg"
     ],
     "image": "Art/comedy-reindeer-selfie.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Постановка. Позы и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "comedy-ice-cream-relay",
+    "title": "Эстафета с эскимо",
+    "original": [
+      "Originals/T24.jpg",
+      "Originals/T23.jpg"
+    ],
+    "image": "Art/comedy-ice-cream-relay.jpg",
     "width": 1536,
     "height": 1024,
     "staged": true,
@@ -394,6 +478,19 @@
     "proof": null
   },
   {
+    "id": "comedy-plush-weights",
+    "title": "Плюшевый рекорд",
+    "original": [
+      "Originals/T10.jpg"
+    ],
+    "image": "Art/comedy-plush-weights.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Постановка. Позы и эмоции изменены.",
+    "proof": null
+  },
+  {
     "id": "comedy-horse-premiere",
     "title": "Зимняя премьера",
     "original": [
@@ -404,6 +501,34 @@
     "height": 1024,
     "staged": true,
     "note": "Постановка. Позы и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-finale-01",
+    "title": "Один пельмень на троих",
+    "original": [
+      "Originals/T10.jpg",
+      "Originals/P07.jpg",
+      "Originals/P31.jpg"
+    ],
+    "image": "Art/sol-finale-01.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка. Поза и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-finale-02",
+    "title": "Мандариновое селфи",
+    "original": [
+      "Originals/P03.jpg"
+    ],
+    "image": "Art/sol-finale-02.jpg",
+    "width": 1448,
+    "height": 1086,
+    "staged": true,
+    "note": "Художественная постановка. Обстановка и наряды изменены.",
     "proof": null
   },
   {
@@ -529,6 +654,33 @@
     "proof": null
   },
   {
+    "id": "sol-kitchen-01",
+    "title": "Бесконечный лагман",
+    "original": [
+      "Originals/P11.jpg"
+    ],
+    "image": "Art/sol-kitchen-01.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Художественная постановка. Поза и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-kitchen-02",
+    "title": "Пингвин на горе баурсаков",
+    "original": [
+      "Originals/T14.jpg",
+      "Originals/T18.jpg"
+    ],
+    "image": "Art/sol-kitchen-02.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Художественная постановка. Поза и эмоции изменены.",
+    "proof": null
+  },
+  {
     "id": "sol-booth",
     "title": "Кого нарядили Снегурочкой?",
     "original": [
@@ -624,6 +776,114 @@
     "height": 1024,
     "staged": true,
     "note": "Художественная постановка, эмоции и позы изменены.",
+    "proof": null
+  },
+  {
+    "id": "premiere-almaty-reunion",
+    "title": "Встреча в Алматы",
+    "original": [
+      "Originals/P07.jpg",
+      "Originals/P10.jpg"
+    ],
+    "image": "Art/premiere-almaty-reunion.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Художественная постановка. Поза и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "premiere-penguin-circus",
+    "title": "Пингвины на арене",
+    "original": [
+      "Originals/P16.jpg"
+    ],
+    "image": "Art/premiere-penguin-circus.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Художественная постановка. Поза и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-sport-01",
+    "title": "Трое на одной паре лыж",
+    "original": [
+      "Originals/T15.jpg",
+      "Originals/T17.jpg",
+      "Originals/T19.jpg"
+    ],
+    "image": "Art/sol-sport-01.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка. Поза и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-sport-02",
+    "title": "Чемпион со штангой из ключей",
+    "original": [
+      "Originals/T25.jpg",
+      "Originals/P31.jpg"
+    ],
+    "image": "Art/sol-sport-02.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка. Поза и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-travel-alps",
+    "title": "Жазира и попутчица в Альпах",
+    "original": [
+      "Originals/W24.jpg"
+    ],
+    "image": "Art/sol-travel-alps.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка. Поза и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "sol-travel-reindeer",
+    "title": "Айым и шесть северных оленей",
+    "original": [
+      "Originals/P21.jpg"
+    ],
+    "image": "Art/sol-travel-reindeer.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка. Поза и эмоции изменены.",
+    "proof": null
+  },
+  {
+    "id": "erlan-gym",
+    "title": "Ерлан аға в отличной форме",
+    "original": [
+      "Originals/W03.jpg"
+    ],
+    "image": "Art/erlan-gym.jpg",
+    "width": 1600,
+    "height": 900,
+    "staged": true,
+    "note": "Лицо сохранено с оригинала. Сгенерирован спортивный образ.",
+    "proof": null
+  },
+  {
+    "id": "race-santa",
+    "title": "Асем и Дед Мороз на дистанции",
+    "original": [
+      "Originals/W29.jpg"
+    ],
+    "image": "Art/race-santa.jpg",
+    "width": 1600,
+    "height": 900,
+    "staged": true,
+    "note": "Лицо сохранено с оригинала. Дед Мороз добавлен для показа.",
     "proof": null
   }
 ]

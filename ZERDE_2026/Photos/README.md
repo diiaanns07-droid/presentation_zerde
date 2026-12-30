@@ -1,6 +1,6 @@
 # Зерде · Зимняя фотостудия
 
-47 постановочных кадров. Передайте помощнику папку целиком. В [manifest.json](manifest.json) указаны исходники, размеры и примечания. Метка для экрана «Фотомонтаж». Сюжеты вымышлены. Для фактов и награждения используйте оригинальные снимки. Кадры с объятиями и костюмами созданы для праздничного альбома.
+66 постановочных кадров. Передайте помощнику папку целиком. В [manifest.json](manifest.json) указаны исходники, размеры и примечания. Метка для экрана «Фотомонтаж». Сюжеты вымышлены. Для фактов и награждения используйте оригинальные снимки. Кадры с объятиями и костюмами созданы для праздничного альбома.
 
 [Все фото на одном листе](preview.jpg)
 
@@ -32,11 +32,20 @@
 |[Магазин Montik](Art/toys.jpg)|[T10.jpg](Originals/T10.jpg)|Художественный вариант. Показывать в паре с оригиналом, черты лица могут отличаться.|
 |[Семиместные сани](Art/sleigh.jpg)|[P21.jpg](Originals/P21.jpg)|Художественный вариант. Показывать в паре с оригиналом, черты лица могут отличаться.|
 |[Снегурочка на перроне](Art/snowgirl.jpg)|[P16.jpg](Originals/P16.jpg)|Художественный вариант. Показывать в паре с оригиналом, черты лица могут отличаться.|
+|[Башня ноутбуков](Art/bloopers-laptops-01.jpg)|[W03.jpg](Originals/W03.jpg)|Художественная постановка. В башне 22 ноутбука. Фактически закупили 20. Используйте кадр без числовой подписи.|
+|[Шоколадные двойники](Art/bloopers-chocolate-02.jpg)|[T17.jpg](Originals/T17.jpg) · [T20.jpg](Originals/T20.jpg) · [T24.jpg](Originals/T24.jpg)|Художественная постановка. Поза и эмоции изменены.|
+|[Такси с подарками](Art/sol-cinema-taxi.jpg)|[P01.jpg](Originals/P01.jpg) · [P04.jpg](Originals/P04.jpg)|Художественная постановка. Поза и эмоции изменены.|
+|[Ёлка с доставкой](Art/sol-cinema-sidecar.jpg)|[P13.jpg](Originals/P13.jpg) · [T25.jpg](Originals/T25.jpg)|Художественная постановка. Поза, эмоции и причёска изменены.|
 |[Диас и мешок сюрпризов](Art/comedy-snegurochka.jpg)|[P31.jpg](Originals/P31.jpg)|Постановка. Позы и эмоции изменены.|
 |[Рок на крыше](Art/comedy-rooftop-rock.jpg)|[T11.jpg](Originals/T11.jpg) · [T13.jpg](Originals/T13.jpg)|Постановка. Позы и эмоции изменены.|
+|[Ёлка с кремом](Art/comedy-tree-cake.jpg)|[T16.jpg](Originals/T16.jpg) · [T20.jpg](Originals/T20.jpg)|Постановка. Позы и эмоции изменены.|
 |[Олень влез в кадр](Art/comedy-reindeer-selfie.jpg)|[T21.jpg](Originals/T21.jpg) · [T22.jpg](Originals/T22.jpg)|Постановка. Позы и эмоции изменены.|
+|[Эстафета с эскимо](Art/comedy-ice-cream-relay.jpg)|[T24.jpg](Originals/T24.jpg) · [T23.jpg](Originals/T23.jpg)|Постановка. Позы и эмоции изменены.|
 |[Чай с видом на Биг-Бен](Art/comedy-london-tea.jpg)|[W26.jpg](Originals/W26.jpg) · [P14.jpg](Originals/P14.jpg)|Постановка. Позы и эмоции изменены.|
+|[Плюшевый рекорд](Art/comedy-plush-weights.jpg)|[T10.jpg](Originals/T10.jpg)|Постановка. Позы и эмоции изменены.|
 |[Зимняя премьера](Art/comedy-horse-premiere.jpg)|[P04.jpg](Originals/P04.jpg)|Постановка. Позы и эмоции изменены.|
+|[Один пельмень на троих](Art/sol-finale-01.jpg)|[T10.jpg](Originals/T10.jpg) · [P07.jpg](Originals/P07.jpg) · [P31.jpg](Originals/P31.jpg)|Художественная постановка. Поза и эмоции изменены.|
+|[Мандариновое селфи](Art/sol-finale-02.jpg)|[P03.jpg](Originals/P03.jpg)|Художественная постановка. Обстановка и наряды изменены.|
 |[За кулисами награждения](Art/backstage.jpg)|[P14.jpg](Originals/P14.jpg) · [P16.jpg](Originals/P16.jpg) · [P21.jpg](Originals/P21.jpg)|Постановка. Три портрета объединены в одну праздничную сцену.|
 |[Дед Мороз в бархатном кафтане](Art/frostman.jpg)|[T25.jpg](Originals/T25.jpg)|Постановка. Добавлены костюм и праздничное окружение.|
 |[Мандариновая лестница](Art/stairs.jpg)|[P30.jpg](Originals/P30.jpg)|Постановка. На лестнице появились гирлянды и ящики мандаринов.|
@@ -46,6 +55,8 @@
 |[Мандариновые гантели](Art/muscle.jpg)|[P31.jpg](Originals/P31.jpg) · [P13.jpg](Originals/P13.jpg)|Постановка. Эмоции и позы изменены.|
 |[Операция «Конфетти»](Art/partyagents.jpg)|[P14.jpg](Originals/P14.jpg) · [P16.jpg](Originals/P16.jpg) · [P21.jpg](Originals/P21.jpg)|Постановка. Эмоции и позы изменены.|
 |[Баурсак на один укус](Art/baursak.jpg)|[P13.jpg](Originals/P13.jpg)|Постановка. Эмоции и позы изменены.|
+|[Бесконечный лагман](Art/sol-kitchen-01.jpg)|[P11.jpg](Originals/P11.jpg)|Художественная постановка. Поза и эмоции изменены.|
+|[Пингвин на горе баурсаков](Art/sol-kitchen-02.jpg)|[T14.jpg](Originals/T14.jpg) · [T18.jpg](Originals/T18.jpg)|Художественная постановка. Поза и эмоции изменены.|
 |[Кого нарядили Снегурочкой?](Art/sol-booth.jpg)|[P13.jpg](Originals/P13.jpg) · [T25.jpg](Originals/T25.jpg)|Художественная постановка, эмоции и позы изменены.|
 |[Переговоры о снежках](Art/sol-snowtoys.jpg)|[P10.jpg](Originals/P10.jpg)|Художественная постановка, эмоции и позы изменены.|
 |[Победа под конфетти](Art/sol-confetti.jpg)|[P14.jpg](Originals/P14.jpg) · [P16.jpg](Originals/P16.jpg) · [P21.jpg](Originals/P21.jpg)|Художественная постановка, эмоции и позы изменены.|
@@ -53,3 +64,11 @@
 |[Миссия «Оливье»](Art/sol-olivier.jpg)|[W07.jpg](Originals/W07.jpg) · [W06.jpg](Originals/W06.jpg) · [W23.jpg](Originals/W23.jpg)|Художественная постановка, эмоции и позы изменены.|
 |[Мандариновый экспресс](Art/sol-express.jpg)|[W08.jpg](Originals/W08.jpg) · [W27.jpg](Originals/W27.jpg)|Художественная постановка, эмоции и позы изменены.|
 |[Шапка улетела!](Art/sol-tubing.jpg)|[T03.jpg](Originals/T03.jpg)|Художественная постановка, эмоции и позы изменены.|
+|[Встреча в Алматы](Art/premiere-almaty-reunion.jpg)|[P07.jpg](Originals/P07.jpg) · [P10.jpg](Originals/P10.jpg)|Художественная постановка. Поза и эмоции изменены.|
+|[Пингвины на арене](Art/premiere-penguin-circus.jpg)|[P16.jpg](Originals/P16.jpg)|Художественная постановка. Поза и эмоции изменены.|
+|[Трое на одной паре лыж](Art/sol-sport-01.jpg)|[T15.jpg](Originals/T15.jpg) · [T17.jpg](Originals/T17.jpg) · [T19.jpg](Originals/T19.jpg)|Художественная постановка. Поза и эмоции изменены.|
+|[Чемпион со штангой из ключей](Art/sol-sport-02.jpg)|[T25.jpg](Originals/T25.jpg) · [P31.jpg](Originals/P31.jpg)|Художественная постановка. Поза и эмоции изменены.|
+|[Жазира и попутчица в Альпах](Art/sol-travel-alps.jpg)|[W24.jpg](Originals/W24.jpg)|Художественная постановка. Поза и эмоции изменены.|
+|[Айым и шесть северных оленей](Art/sol-travel-reindeer.jpg)|[P21.jpg](Originals/P21.jpg)|Художественная постановка. Поза и эмоции изменены.|
+|[Ерлан аға в отличной форме](Art/erlan-gym.jpg)|[W03.jpg](Originals/W03.jpg)|Лицо сохранено с оригинала. Сгенерирован спортивный образ.|
+|[Асем и Дед Мороз на дистанции](Art/race-santa.jpg)|[W29.jpg](Originals/W29.jpg)|Лицо сохранено с оригинала. Дед Мороз добавлен для показа.|

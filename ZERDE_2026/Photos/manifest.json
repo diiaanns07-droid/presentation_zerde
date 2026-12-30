@@ -885,5 +885,153 @@
     "staged": true,
     "note": "Лицо сохранено с оригинала. Дед Мороз добавлен для показа.",
     "proof": null
+  },
+  {
+    "id": "extra-ice-palace",
+    "title": "Во дворце изо льда",
+    "original": [
+      "Originals/W10.jpg"
+    ],
+    "image": "Art/extra-ice-palace.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом.",
+    "proof": null
+  },
+  {
+    "id": "extra-wrapped-up",
+    "title": "Один шарф на двоих",
+    "original": [
+      "Originals/P05.jpg"
+    ],
+    "image": "Art/extra-wrapped-up.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом.",
+    "proof": null
+  },
+  {
+    "id": "extra-balloon",
+    "title": "Воздушная ёлка",
+    "original": [
+      "Originals/W07.jpg",
+      "Originals/W08.jpg"
+    ],
+    "image": "Art/extra-balloon.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом.",
+    "proof": null
+  },
+  {
+    "id": "extra-control",
+    "title": "Диспетчер новогодней ночи",
+    "original": [
+      "Originals/T09.jpg"
+    ],
+    "image": "Art/extra-control.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом.",
+    "proof": null
+  },
+  {
+    "id": "extra-quartet",
+    "title": "Незваный солист",
+    "original": [
+      "Originals/T12.jpg",
+      "Originals/T15.jpg",
+      "Originals/T16.jpg"
+    ],
+    "image": "Art/extra-quartet.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом.",
+    "proof": null
+  },
+  {
+    "id": "extra-pottery",
+    "title": "За гончарным кругом",
+    "original": [
+      "Originals/T14.jpg",
+      "Originals/T18.jpg"
+    ],
+    "image": "Art/extra-pottery.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом.",
+    "proof": null
+  },
+  {
+    "id": "extra-co-driver",
+    "title": "Неожиданный пассажир",
+    "original": [
+      "Originals/W27.jpg"
+    ],
+    "image": "Art/extra-co-driver.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом.",
+    "proof": null
+  },
+  {
+    "id": "extra-curling",
+    "title": "Новогодний кёрлинг",
+    "original": [
+      "Originals/P14.jpg",
+      "Originals/P16.jpg"
+    ],
+    "image": "Art/extra-curling.jpg",
+    "width": 1672,
+    "height": 941,
+    "staged": true,
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом.",
+    "proof": null
+  },
+  {
+    "id": "more-winter-01",
+    "title": "Станция с пингвинами",
+    "original": [
+      "Originals/P31.jpg"
+    ],
+    "image": "Art/more-winter-01.jpg",
+    "width": 1448,
+    "height": 1086,
+    "staged": true,
+    "note": "Художественная постановка. Обстановка и наряды изменены.",
+    "proof": null
+  },
+  {
+    "id": "more-winter-02",
+    "title": "Кубок изо льда",
+    "original": [
+      "Originals/P11.jpg"
+    ],
+    "image": "Art/more-winter-02.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка. Обстановка и наряды изменены.",
+    "proof": null
+  },
+  {
+    "id": "more-winter-03",
+    "title": "Фуникулёр с подарками",
+    "original": [
+      "Originals/P06.jpg"
+    ],
+    "image": "Art/more-winter-03.jpg",
+    "width": 1536,
+    "height": 1024,
+    "staged": true,
+    "note": "Художественная постановка. Обстановка и наряды изменены.",
+    "proof": null
   }
 ]

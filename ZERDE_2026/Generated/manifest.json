@@ -1211,5 +1211,164 @@
       "../Photos/Originals/P03.jpg"
     ],
     "note": "Фотомонтаж. Сверить лица перед показом."
+  },
+  {
+    "id": 88,
+    "title": "Во дворце изо льда",
+    "image": "People/088-extra-ice-palace.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "3efae56339c5237db83ac2d5882555dc9c471e373e3b8b065d472c3aa925f449",
+    "preferred": "../Photos/Art/extra-ice-palace.jpg",
+    "originals": [
+      "../Photos/Originals/W10.jpg"
+    ],
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом."
+  },
+  {
+    "id": 89,
+    "title": "Один шарф на двоих",
+    "image": "People/089-extra-wrapped-up.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "f42d0060e67becc7f708f57b654a7b6e6cfc7f4622527796ba356a235ea74504",
+    "preferred": "../Photos/Art/extra-wrapped-up.jpg",
+    "originals": [
+      "../Photos/Originals/P05.jpg"
+    ],
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом."
+  },
+  {
+    "id": 90,
+    "title": "Воздушная ёлка",
+    "image": "People/090-extra-balloon.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "5fc64beed31b899a72550653a9d0e62390d981a0f455a2cc3f945e90d8dfdfd9",
+    "preferred": "../Photos/Art/extra-balloon.jpg",
+    "originals": [
+      "../Photos/Originals/W07.jpg",
+      "../Photos/Originals/W08.jpg"
+    ],
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом."
+  },
+  {
+    "id": 91,
+    "title": "Диспетчер новогодней ночи",
+    "image": "People/091-extra-control.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "2e3253824077535c002b6652df2798f7ff2b045554c82addfe17fe1b7a321698",
+    "preferred": "../Photos/Art/extra-control.jpg",
+    "originals": [
+      "../Photos/Originals/T09.jpg"
+    ],
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом."
+  },
+  {
+    "id": 92,
+    "title": "Незваный солист",
+    "image": "People/092-extra-quartet.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "f0139de8920db70ab847b527b3cdd5afe43d5a393330908d0e4a551c1b0368ee",
+    "preferred": "../Photos/Art/extra-quartet.jpg",
+    "originals": [
+      "../Photos/Originals/T12.jpg",
+      "../Photos/Originals/T15.jpg",
+      "../Photos/Originals/T16.jpg"
+    ],
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом."
+  },
+  {
+    "id": 93,
+    "title": "За гончарным кругом",
+    "image": "People/093-extra-pottery.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "f8a2189ca740db9aaf7f8b4df834044cba99fa3772cfae7b1f724746a4d69663",
+    "preferred": "../Photos/Art/extra-pottery.jpg",
+    "originals": [
+      "../Photos/Originals/T14.jpg",
+      "../Photos/Originals/T18.jpg"
+    ],
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом."
+  },
+  {
+    "id": 94,
+    "title": "Неожиданный пассажир",
+    "image": "People/094-extra-co-driver.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "e91f4514bb2ec76946dd57b29df4d1b5758dd5cb24a48e562e4bc3660532d804",
+    "preferred": "../Photos/Art/extra-co-driver.jpg",
+    "originals": [
+      "../Photos/Originals/W27.jpg"
+    ],
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом."
+  },
+  {
+    "id": 95,
+    "title": "Новогодний кёрлинг",
+    "image": "People/095-extra-curling.png",
+    "staged": true,
+    "width": 1672,
+    "height": 941,
+    "sha256": "7c2b3943873ab3c6609a6675aca0c69aba3314fcef8cd5b6696f5b4a76fd770b",
+    "preferred": "../Photos/Art/extra-curling.jpg",
+    "originals": [
+      "../Photos/Originals/P14.jpg",
+      "../Photos/Originals/P16.jpg"
+    ],
+    "note": "Постановка. Сохраняли ракурс и форму лица. Сверьте с оригиналом перед показом."
+  },
+  {
+    "id": 96,
+    "title": "Станция с пингвинами",
+    "image": "People/096-more-winter-01.png",
+    "staged": true,
+    "width": 1448,
+    "height": 1086,
+    "sha256": "1c4e24da610d77e88aa61d75e219b06842967babd58f9c358cb72eae430d5ced",
+    "preferred": "../Photos/Art/more-winter-01.jpg",
+    "originals": [
+      "../Photos/Originals/P31.jpg"
+    ],
+    "note": "Художественная постановка. Обстановка и наряды изменены."
+  },
+  {
+    "id": 97,
+    "title": "Кубок изо льда",
+    "image": "People/097-more-winter-02.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "53da85968fcdce1b04f27ce039bba7d09656a80e560fdb63ca3a1a77d5f28a50",
+    "preferred": "../Photos/Art/more-winter-02.jpg",
+    "originals": [
+      "../Photos/Originals/P11.jpg"
+    ],
+    "note": "Художественная постановка. Обстановка и наряды изменены."
+  },
+  {
+    "id": 98,
+    "title": "Фуникулёр с подарками",
+    "image": "People/098-more-winter-03.png",
+    "staged": true,
+    "width": 1536,
+    "height": 1024,
+    "sha256": "c71c45086ecf66e131b4fc4d57b356fc6dc8a2e08365cbc77c1d1a6da2ee019c",
+    "preferred": "../Photos/Art/more-winter-03.jpg",
+    "originals": [
+      "../Photos/Originals/P06.jpg"
+    ],
+    "note": "Художественная постановка. Обстановка и наряды изменены."
   }
 ]
